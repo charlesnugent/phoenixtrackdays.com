@@ -1,7 +1,7 @@
 // Phoenix Area Motorcycle Track Days: data file.
 // Refreshed daily. Window: past 6 months + next 12 months.
 // Fields: d start (YYYY-MM-DD), e end (optional), t track key, cfg, org, type (day|school|moto), price, url, note
-window.UPDATED = "2026-11-27";
+window.UPDATED = "2026-11-28";
 
 // Featured events: named special events (not regular track days or schools). An event is featured when its note starts with one of these names.
 window.FEATURED = ["Trackday Massacre", "MOTOFest"];
@@ -64,13 +64,17 @@ window.EVENTS = [
   { d: "2026-11-07", t: "willow", cfg: "CCW", org: "Compact Octane", type: "day", price: "$299" },
   { d: "2026-11-07", e: "2026-11-08", t: "whp", cfg: "West", org: "ASMA", type: "day", note: "Track days and advanced rider training" },
   { d: "2026-11-07", e: "2026-11-08", t: "inde", org: "IMR Riders Club", type: "day", price: "$300/day, $500 weekend" },
+  { d: "2026-11-08", t: "perris", org: "SoCal Supermoto", type: "school", note: "Supermoto school", url: "https://www.socalsupermoto.com/calendar" },
   { d: "2026-11-08", t: "pkra", org: "Southwest Supermoto", type: "moto", price: "$50" },
+  { d: "2026-11-10", t: "perris", org: "SoCal Supermoto", type: "school", note: "Semi private supermoto school", url: "https://www.socalsupermoto.com/calendar" },
   { d: "2026-11-11", e: "2026-11-12", t: "chuckwalla", org: "Racers Edge", type: "day" },
   { d: "2026-11-12", e: "2026-11-13", t: "lvms", org: "California Superbike School", type: "school" },
   { d: "2026-11-14", e: "2026-11-15", t: "lvms", org: "California Superbike School", type: "school" },
+  { d: "2026-11-15", t: "perris", org: "SoCal Supermoto", type: "school", note: "Supermoto school", url: "https://www.socalsupermoto.com/calendar" },
   { d: "2026-11-15", t: "whp", cfg: "East", org: "XCEL", type: "day" },
   { d: "2026-11-17", e: "2026-11-18", t: "inde", org: "Yamaha ChampSchool", type: "school", note: "ChampGrad" },
   { d: "2026-11-20", t: "chuckwalla", cfg: "CCW", org: "2 Wheels Track Days", type: "day", note: "9 AM to 5 PM", url: "https://www.2wheelstrackdays.com/events/nov-20-chuckwalla" },
+  { d: "2026-11-21", t: "perris", org: "SoCal Supermoto", type: "school", note: "Supermoto school", url: "https://www.socalsupermoto.com/calendar" },
   { d: "2026-11-21", t: "podium", org: "California Superbike School", type: "school", price: "$675 own bike / $875 rental", note: "Single day", url: CSS },
   { d: "2026-11-22", t: "podium", org: "California Superbike School", type: "school", price: "$675 own bike / $875 rental", note: "Single day", url: CSS },
   { d: "2026-11-22", t: "whp", cfg: "West", org: "XCEL", type: "day", price: "$169", note: "9 AM to 5 PM", url: "https://xceltrackdays.trackrabbit.com/event/details/10019611-XCEL-Motorcycle-Track-Day---Nov-22th-West-2026-11-22" },
