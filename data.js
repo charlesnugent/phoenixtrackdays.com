@@ -1,7 +1,7 @@
 // Phoenix Area Motorcycle Track Days: data file.
 // Refreshed daily. Window: past 6 months + next 12 months.
 // Fields: d start (YYYY-MM-DD), e end (optional), t track key, cfg, org, type (day|school|moto), price, url, note
-window.UPDATED = "2026-11-28";
+window.UPDATED = "2026-11-29";
 
 // Featured events: named special events (not regular track days or schools). An event is featured when its note starts with one of these names.
 window.FEATURED = ["Trackday Massacre", "MOTOFest"];
@@ -109,7 +109,7 @@ window.EVENTS = [
   { d: "2027-01-31", t: "pkra", org: "Southwest Supermoto", type: "moto", price: "$50", note: pkNote, url: PK },
   { d: "2027-02-07", t: "podium", org: "Brake Free", type: "day", note: "8 AM to 5 PM. Listed on Podium Club's calendar", url: "https://www.podiumclub.com/event-details/brake-free-track-time-feb-7" },
   { d: "2027-02-09", e: "2027-02-10", t: "chuckwalla", org: "Yamaha ChampSchool", type: "school", note: "Two day school", url: "https://ridelikeachampion.com/chuckwalla-2027/" },
-  { d: "2027-02-12", t: "chuckwalla", org: "Apex Assassins", type: "day", url: "https://apexassassins.com/?view=registration-2027#event-16431137128529" },
+  { d: "2027-02-12", t: "chuckwalla", cfg: "CCW", org: "Apex Assassins", type: "day", price: "$280", url: "https://apexassassins.com/?view=registration-2027#event-16431137128529" },
   { d: "2027-02-13", e: "2027-02-14", t: "chuckwalla", cfg: "CCW", org: "Race Pace", type: "day", price: "~$295/day", url: "https://racepace.motorsportreg.com/events/february-saturday-chuckwalla-ccw-valley-raceway-race-pace-track-days-388813" },
   { d: "2027-02-14", t: "pkra", org: "Southwest Supermoto", type: "moto", price: "$50", note: pkNote, url: PK },
   { d: "2027-02-17", e: "2027-02-18", t: "chuckwalla", org: "Racers Edge", type: "day", price: "$500 Wed / $350 Thu", note: "Thu with training $800", url: "https://racersedgeperformance.com/products/january-14th-ride-only-private-track-day-at-chuckwalla-valley-raceway-copy" },
@@ -119,13 +119,13 @@ window.EVENTS = [
   { d: "2027-03-05", t: "podium", cfg: "CCW", org: "Brake Free", type: "day", price: "$239", note: "ASMA race weekend practice day", url: BF },
   { d: "2027-03-06", e: "2027-03-07", t: "lvms", org: "California Superbike School", type: "school", price: "$2,935 own / $3,235 rental", note: "Two day camp", url: CSS },
   { d: "2027-03-13", e: "2027-03-14", t: "chuckwalla", cfg: "CW", org: "Race Pace", type: "day", price: "~$295/day", url: "https://racepace.motorsportreg.com/events/march-saturday-chuckwalla-cw-valley-raceway-race-pace-track-days-349612" },
-  { d: "2027-03-13", e: "2027-03-14", t: "lvms", org: "Apex Assassins", type: "day", url: "https://apexassassins.com/?view=registration-2027#event-16431137718353" },
+  { d: "2027-03-13", e: "2027-03-14", t: "lvms", org: "Apex Assassins", type: "day", price: "$285/day", url: "https://apexassassins.com/?view=registration-2027#event-16431137718353" },
   { d: "2027-03-14", t: "whp", cfg: "West", org: "XCEL", type: "day", note: "9 AM to 5 PM. Find the event on TrackRabbit", url: TR },
   { d: "2027-03-14", t: "pkra", org: "Southwest Supermoto", type: "moto", price: "$50", note: pkNote, url: PK },
   { d: "2027-03-17", e: "2027-03-18", t: "chuckwalla", org: "Racers Edge", type: "day", price: "$500 Wed / $350 Thu", note: "Thu with training $800", url: "https://racersedgeperformance.com/products/january-14th-ride-only-private-track-day-at-chuckwalla-valley-raceway-copy-1" },
   { d: "2027-03-26", e: "2027-03-27", t: "lvms", org: "Yamaha ChampSchool", type: "school", note: "ChampSchool, ChampStreet or ChampPrecision", url: "https://ridelikeachampion.com/veg-march-2027/" },
   { d: "2027-03-28", t: "pkra", org: "Southwest Supermoto", type: "moto", price: "$50", note: pkNote, url: PK },
-  { d: "2027-04-02", t: "chuckwalla", org: "Apex Assassins", type: "day", url: "https://apexassassins.com/?view=registration-2027#event-16431137521745" },
+  { d: "2027-04-02", t: "chuckwalla", cfg: "CW", org: "Apex Assassins", type: "day", price: "$280", url: "https://apexassassins.com/?view=registration-2027#event-16431137521745" },
   { d: "2027-04-03", t: "whp", cfg: "Main", org: "XCEL", type: "day", note: "8 AM to 4 PM", url: TR },
   { d: "2027-04-03", e: "2027-04-04", t: "chuckwalla", cfg: "CCW", org: "Race Pace", type: "day", price: "~$295/day", url: "https://racepace.motorsportreg.com/events/april-saturday-chuckwalla-ccw-valley-raceway-race-pace-track-days-404051" },
   { d: "2027-04-03", e: "2027-04-04", t: "lvms", org: "California Superbike School", type: "school", price: "$2,935 own / $3,235 rental", note: "Two day camp", url: CSS },
@@ -176,7 +176,7 @@ window.EVENTS = [
   { d: "2027-10-10", t: "pkra", org: "Southwest Supermoto", type: "moto", price: "$50", note: pkNote, url: PK },
   { d: "2027-10-12", e: "2027-10-13", t: "inde", org: "Yamaha ChampSchool", type: "school", note: "Two day school", url: "https://ridelikeachampion.com/inde-oct-2027/" },
   { d: "2027-10-13", e: "2027-10-14", t: "chuckwalla", org: "California Superbike School", type: "school", price: "$2,935 own / $3,235 rental", note: "Two day camp", url: CSS },
-  { d: "2027-10-15", t: "chuckwalla", org: "Apex Assassins", type: "day", url: "https://apexassassins.com/?view=registration-2027#event-16431139225681" },
+  { d: "2027-10-15", t: "chuckwalla", cfg: "CW", org: "Apex Assassins", type: "day", price: "$280", url: "https://apexassassins.com/?view=registration-2027#event-16431139225681" },
   { d: "2027-10-16", t: "podium", org: "California Superbike School", type: "school", price: "$695 own / $895 rental", note: "Single day", url: CSS },
   { d: "2027-10-16", e: "2027-10-17", t: "chuckwalla", cfg: "CW", org: "Race Pace", type: "day", price: "~$295/day", url: "https://racepace.motorsportreg.com/events/october-saturday-chuckwalla-cw-valley-raceway-race-pace-track-days-291573" },
   { d: "2027-10-17", t: "podium", org: "California Superbike School", type: "school", price: "$695 own / $895 rental", note: "Single day", url: CSS },
@@ -187,7 +187,7 @@ window.EVENTS = [
   { d: "2027-10-25", t: "chuckwalla", org: "2 Wheels Track Days", type: "day", note: "Chuckwalla Bike Week. Registration not open yet", url: "https://chuckwalla.com/chuckwalla-bike-weeks/" },
   { d: "2027-10-29", e: "2027-10-31", t: "podium", org: "Apex Assassins", type: "day", note: "Trackday Massacre with Brake Free and Legion Moto", url: "https://trackdaymassacre.com/" },
   { d: "2027-10-31", t: "pkra", org: "Southwest Supermoto", type: "moto", price: "$50", note: pkNote, url: PK },
-  { d: "2027-11-05", t: "chuckwalla", org: "Apex Assassins", type: "day", url: "https://apexassassins.com/?view=registration-2027#event-16448069599313" },
+  { d: "2027-11-05", t: "chuckwalla", cfg: "CCW", org: "Apex Assassins", type: "day", price: "$280", url: "https://apexassassins.com/?view=registration-2027#event-16448069599313" },
   { d: "2027-11-06", e: "2027-11-07", t: "chuckwalla", cfg: "CCW", org: "Race Pace", type: "day", price: "~$295/day", url: "https://racepace.motorsportreg.com/events/november-saturday-chuckwalla-ccw-valley-raceway-race-pace-track-days-418682" },
   { d: "2027-11-07", t: "pkra", org: "Southwest Supermoto", type: "moto", price: "$50", note: pkNote, url: PK },
   { d: "2027-11-09", e: "2027-11-10", t: "inde", org: "Yamaha ChampSchool", type: "school", note: "ChampGrad, for returning students", url: "https://ridelikeachampion.com/inde-nov-grad-2027/" },
@@ -201,7 +201,7 @@ window.EVENTS = [
   { d: "2027-12-05", t: "pkra", org: "Southwest Supermoto", type: "moto", price: "$50", note: pkNote, url: PK },
   { d: "2027-12-11", e: "2027-12-12", t: "lvms", org: "Yamaha ChampSchool", type: "school", note: "Two day school", url: "https://ridelikeachampion.com/veg-december-2027/" },
   { d: "2027-12-12", t: "pkra", org: "Southwest Supermoto", type: "moto", price: "$50", note: pkNote, url: PK },
-  { d: "2027-12-18", e: "2027-12-19", t: "podium", org: "Apex Assassins", type: "day", url: "https://apexassassins.com/?view=registration-2027#event-16431139455057" },
+  { d: "2027-12-18", e: "2027-12-19", t: "podium", org: "Apex Assassins", type: "day", price: "$260/day", url: "https://apexassassins.com/?view=registration-2027#event-16431139455057" },
   { d: "2027-12-19", t: "pkra", org: "Southwest Supermoto", type: "moto", price: "$50", note: pkNote, url: PK },
   { d: "2027-12-26", t: "pkra", org: "Southwest Supermoto", type: "moto", price: "$50", note: pkNote, url: PK }
 ];

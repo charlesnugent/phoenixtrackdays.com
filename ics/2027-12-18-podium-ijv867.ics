@@ -9,14 +9,14 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:2027-12-18-podium-ijv867@phoenixtrackdays.com
-DTSTAMP:20261128T134548Z
+DTSTAMP:20261129T134710Z
 DTSTART;VALUE=DATE:20271218
 DTEND;VALUE=DATE:20271220
 SUMMARY:Podium Club: Apex Assassins
 LOCATION:Podium Club\, Casa Grande\, AZ
-DESCRIPTION:All levels · 3 or 4 groups\nBook: https://apexassassins.com/?v
- iew=registration-2027#event-16431139455057\nMore dates: https://phoenixtr
- ackdays.com/
+DESCRIPTION:All levels · 3 or 4 groups\n$260/day\nBook: https://apexassass
+ ins.com/?view=registration-2027#event-16431139455057\nMore dates: https:/
+ /phoenixtrackdays.com/
 URL:https://apexassassins.com/?view=registration-2027#event-16431139455057
 END:VEVENT
 END:VCALENDAR

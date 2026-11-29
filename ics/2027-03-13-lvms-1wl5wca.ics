@@ -9,14 +9,14 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:2027-03-13-lvms-1wl5wca@phoenixtrackdays.com
-DTSTAMP:20261128T134548Z
+DTSTAMP:20261129T134710Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270315
 SUMMARY:Las Vegas Motor Speedway: Apex Assassins
 LOCATION:Las Vegas Motor Speedway\, Las Vegas\, NV
-DESCRIPTION:All levels · 3 or 4 groups\nBook: https://apexassassins.com/?v
- iew=registration-2027#event-16431137718353\nMore dates: https://phoenixtr
- ackdays.com/
+DESCRIPTION:All levels · 3 or 4 groups\n$285/day\nBook: https://apexassass
+ ins.com/?view=registration-2027#event-16431137718353\nMore dates: https:/
+ /phoenixtrackdays.com/
 URL:https://apexassassins.com/?view=registration-2027#event-16431137718353
 END:VEVENT
 END:VCALENDAR
