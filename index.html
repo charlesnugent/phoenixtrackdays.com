@@ -961,6 +961,22 @@ function initNav(){ (() => {
   document.getElementById("orgs").addEventListener("click", ev => { const b = ev.target.closest(".otog"); if (!b) return; const tr = b.closest("tr"); tr.classList.toggle("open"); b.setAttribute("aria-expanded", tr.classList.contains("open")); });
 })(); }
 renderHero(); renderFeatured(); renderMap(); initFilters(); renderPast(); renderOrgs(); syncAll(); initNav();
+// Reload once a day after the morning refresh if the page or app was left open.
+// Daily refresh publishes about 6:50 AM Arizona; reload on the next view after 7:30 AM (14:30 UTC, Arizona has no DST).
+(() => {
+  const LOADED = Date.now(), DAY = 86400000, MARK = 14.5 * 3600000;
+  const lastMark = t => Math.floor((t - MARK) / DAY) * DAY + MARK;
+  const check = () => {
+    if (document.visibilityState !== "visible") return;
+    if (lastMark(Date.now()) <= LOADED) return;
+    if (document.querySelector("dialog[open]")) return; // don't wipe a form someone is filling in
+    location.reload();
+  };
+  document.addEventListener("visibilitychange", check);
+  addEventListener("pageshow", e => { if (e.persisted) check(); });
+  addEventListener("focus", check);
+  setInterval(check, 30 * 60000);
+})();
 </script>
 <dialog class="contact" id="contact" aria-labelledby="cf-title">
   <form class="cf" id="cf" novalidate>
