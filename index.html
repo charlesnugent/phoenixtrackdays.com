@@ -310,6 +310,11 @@ footer .fixes a{color:var(--chalk);text-underline-offset:3px}footer .fixes a:hov
 .row.flash{animation:flash 2.2s ease-out}
 @keyframes flash{0%,35%{box-shadow:0 0 0 2px var(--chalk),0 0 28px rgba(242,241,236,.35)}100%{box-shadow:0 0 0 1px rgba(242,241,236,.2),0 0 18px rgba(242,241,236,.1)}}
 .row.feat{border-color:rgba(242,241,236,.55);box-shadow:0 0 0 1px rgba(242,241,236,.2),0 0 18px rgba(242,241,236,.1)}
+.ntag{font-family:var(--data);font-size:11px;font-weight:700;font-style:normal;letter-spacing:.1em;text-transform:uppercase;color:#111;background:var(--green);padding:2px 6px;line-height:1.2;align-self:center}
+.ntag.upd{background:none;color:var(--green);box-shadow:inset 0 0 0 1px var(--green)}
+.chip-btn.newchip{color:var(--green);border-color:rgba(206,255,0,.55)}
+.chip-btn.newchip[aria-pressed="true"]{background:var(--green);color:#111;border-color:var(--green)}
+#f-new[hidden]{display:none}
 .featb{font-family:var(--display);font-weight:700;font-style:italic;font-size:15px;letter-spacing:.06em;text-transform:uppercase;color:var(--chalk);line-height:1}
 .date .len{font-family:var(--data);font-size:10px;letter-spacing:.12em;color:var(--green);margin-top:4px;text-transform:uppercase}
 
@@ -570,10 +575,12 @@ dialog.contact::backdrop{background:rgba(0,0,0,.72)}
     <div class="legend key">
       <span><i style="background:var(--note)"></i>Bike or rider limit</span>
       <span>★ Featured</span>
+      <span><b class="ntag">New</b> <b class="ntag upd">Updated</b> Added or changed in the last 7 days</span>
       <span><i style="background:repeating-linear-gradient(90deg,var(--heat) 0 3px,#5a260f 3px 6px)"></i>Desert heat, May to Sep</span>
     </div>
 
     <div class="toolbar" role="toolbar" aria-label="Filter schedule">
+      <div class="grp" id="f-new" hidden><button class="chip-btn newchip" aria-pressed="false" title="Dates added or changed in the last 7 days"></button></div>
       <div class="grp" id="f-type">
         <button class="chip-btn" data-v="all" aria-pressed="true">All</button>
         <button class="chip-btn" data-v="day" aria-pressed="false"><i class="sw" style="background:var(--green)"></i>Track days</button>
@@ -667,7 +674,11 @@ const upcoming = EV.filter(e => endOf(e) >= TODAY && parse(e.d) <= END);
 const past = EV.filter(e => endOf(e) < TODAY && parse(e.d) >= START).reverse();
 const TYPE = { day: "Track day", school: "School", moto: "Kart track" };
 
-const state = { type: "all", drive: "all", track: "all", org: "all" };
+const state = { type: "all", drive: "all", track: "all", org: "all", fresh: false };
+// NEW / UPDATED tags: data.js stamps added / changed dates (stamp.js in the daily refresh); show them for 7 days
+const freshOf = e => { const ago = x => x ? Math.round((TODAY - parse(x)) / 86400000) : 99;
+  return ago(e.added) >= -1 && ago(e.added) < 7 ? "new" : ago(e.changed) >= -1 && ago(e.changed) < 7 ? "upd" : ""; };
+const freshTag = e => { const f = freshOf(e); return f === "new" ? `<span class="ntag">New</span>` : f === "upd" ? `<span class="ntag upd">Updated</span>` : ""; };
 try { const s = JSON.parse(localStorage.getItem("phx-td-f") || "{}"); if (s.type) state.type = s.type; if (s.drive) state.drive = s.drive; } catch(e) {}
 const save = () => { try { localStorage.setItem("phx-td-f", JSON.stringify({type: state.type, drive: state.drive})); } catch(e) {} };
 
@@ -704,7 +715,7 @@ function renderHero(){
     <a class="stat" href="#orgs-block"><b>${new Set(EV.map(e => e.org)).size}</b><span>Organizers</span></a>`;
   document.querySelectorAll("#stats .stat").forEach(a => a.addEventListener("click", ev => {
     ev.preventDefault();
-    if (a.dataset.go === "all" && (state.type !== "all" || state.drive !== "all" || state.track !== "all" || state.org !== "all")) { state.type = "all"; state.drive = "all"; state.track = "all"; state.org = "all"; syncAll(); }
+    if (a.dataset.go === "all" && (state.type !== "all" || state.drive !== "all" || state.track !== "all" || state.org !== "all" || state.fresh)) { state.type = "all"; state.drive = "all"; state.track = "all"; state.org = "all"; state.fresh = false; syncAll(); }
     document.querySelector(a.getAttribute("href")).scrollIntoView({ behavior: "smooth", block: "start" });
   }));
 }
@@ -750,7 +761,7 @@ function renderFeatured(){
 function jumpTo(k, o){
   const find = () => [...document.querySelectorAll(".row")].find(r => r.dataset.k === k && (!o || r.dataset.o === o));
   let r = find();
-  if (!r) { state.type = "all"; state.drive = "all"; state.track = "all"; state.org = "all"; syncAll(); r = find(); }
+  if (!r) { state.type = "all"; state.drive = "all"; state.track = "all"; state.org = "all"; state.fresh = false; syncAll(); r = find(); }
   if (!r) return;
   r.scrollIntoView({ behavior: "smooth", block: "center" });
   r.classList.remove("flash"); void r.offsetWidth; r.classList.add("flash");
@@ -813,6 +824,7 @@ function renderMap(){
 
 /* ---------- Schedule ---------- */
 function matches(e){
+  if (state.fresh && !freshOf(e)) return false;
   if (state.type !== "all" && e.type !== state.type) return false;
   if (state.drive === "1" && T[e.t].hr > 1) return false;
   if (state.drive === "3" && T[e.t].hr > 3.5) return false;
@@ -833,7 +845,7 @@ function row(e){
     <div class="date"><div class="dow">${dow}</div>${dt}${nd > 1 ? `<div class="len">${nd} days</div>` : ""}</div>
     <div class="body">
       ${e.feat ? `<div class="featb">★ ${esc(e.feat)}</div>` : ""}
-      <div class="track">${esc(tr.name)}${e.cfg ? `<span class="cfg">${esc(e.cfg)}</span>` : ""}<span class="drive">${esc(tr.city)} · ${fmtHr(tr.hr)}</span></div>
+      <div class="track">${esc(tr.name)}${e.cfg ? `<span class="cfg">${esc(e.cfg)}</span>` : ""}${freshTag(e)}<span class="drive">${esc(tr.city)} · ${fmtHr(tr.hr)}</span></div>
       <div class="sub">
         <span class="type ${e.type}">${TYPE[e.type]}</span>
         <span class="org">${esc(e.feat ? andList(orgsOf(e)) : e.org)}</span>
@@ -895,12 +907,13 @@ document.getElementById("of-type").addEventListener("click", ev => {
 function syncAll(){
   document.querySelectorAll("#f-type .chip-btn").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === state.type));
   document.querySelectorAll("#f-drive .chip-btn").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === state.drive));
+  document.querySelector("#f-new .chip-btn").setAttribute("aria-pressed", state.fresh);
   const sel = document.getElementById("f-track"); sel.value = state.track; sel.classList.toggle("set", state.track !== "all");
   const os = document.getElementById("f-org"); os.value = state.org; os.classList.toggle("set", state.org !== "all");
   document.querySelectorAll("#mapsvg .pin, #maplist tr[data-t]").forEach(n => n.classList.toggle("on", n.dataset.t === state.track));
   document.getElementById("share").classList.toggle("on", state.track !== "all");
   document.getElementById("copied").textContent = "";
-  try { const want = state.track === "all" ? "" : "#" + state.track; if (location.hash !== want) history.replaceState(null, "", want || location.pathname + location.search); } catch(e) {}
+  try { const want = state.track !== "all" ? "#" + state.track : state.fresh ? "#new" : ""; if (location.hash !== want) history.replaceState(null, "", want || location.pathname + location.search); } catch(e) {}
   renderSchedule(); save();
 }
 function initFilters(){
@@ -914,7 +927,12 @@ function initFilters(){
     const url = SHARE_BASE + "#" + state.track, out = document.getElementById("copied");
     try { await navigator.clipboard.writeText(url); out.textContent = "Copied"; } catch(e) { out.textContent = url; }
   });
-  const fromHash = () => { const k = location.hash.slice(1); if (T[k]) { state.track = k; return true; } return false; };
+  const freshN = upcoming.filter(e => freshOf(e)).length, freshUpd = upcoming.some(e => freshOf(e) === "upd");
+  const nb = document.querySelector("#f-new .chip-btn");
+  if (freshN) { document.getElementById("f-new").hidden = false; nb.textContent = `${freshUpd ? "New and updated" : "New this week"} (${freshN})`; }
+  nb.addEventListener("click", () => { state.fresh = !state.fresh; syncAll(); });
+  const fromHash = () => { const k = location.hash.slice(1); if (T[k]) { state.track = k; return true; }
+    if (k === "new" && freshN) { state.fresh = true; setTimeout(() => document.getElementById("schedule-block").scrollIntoView(), 300); return true; } return false; };
   fromHash();
   window.addEventListener("hashchange", () => { if (fromHash()) syncAll(); });
   document.getElementById("f-type").addEventListener("click", ev => { const b = ev.target.closest("button"); if (!b) return; state.type = b.dataset.v; syncAll(); });

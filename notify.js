@@ -53,7 +53,7 @@ for (const type of ["day", "school", "moto"]) {
   else heading = `${LABEL[type][0].toUpperCase() + LABEL[type].slice(1)} schedule update`;
   const body = parts.join("\n") + (more > 0 ? `\n+${more} more` : "");
   const tracks = new Set([...a, ...c, ...m.map(x => x.to)].map(e => e.t));
-  const url = SITE + "?app=1" + (tracks.size === 1 ? "#" + [...tracks][0] : "#schedule-block");
+  const url = SITE + "?app=1" + (tracks.size === 1 ? "#" + [...tracks][0] : (a.length || m.length) ? "#new" : "#schedule-block"); // #new opens the New this week filter
   msgs.push({ type, heading, body, url });
 }
 console.log(`Today ${today}. New ${added.length}, moved ${moved.length}, off the schedule ${gone.length}.`);
