@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-01T19:41:52.441Z",
+ "updated": "2026-12-02T01:41:36.284Z",
  "today": "2026-12-01",
  "since": "2026-11-20",
  "since30": "2026-11-20",
  "visits": {
-  "all": 264,
-  "last7": 119,
+  "all": 266,
+  "last7": 121,
   "prev7": 121,
-  "last30": 264
+  "last30": 266
  },
  "daily": [
   {
@@ -56,7 +56,7 @@
   },
   {
    "d": "2026-12-01",
-   "n": 5
+   "n": 7
   }
  ],
  "clicks": {
@@ -133,7 +133,7 @@
  "refs": [
   [
    "Direct or unknown",
-   238
+   240
   ],
   [
    "facebook.com",
@@ -145,14 +145,14 @@
   ]
  ],
  "devices": {
-  "phone": 145,
+  "phone": 147,
   "tablet": 17,
   "desktop": 102
  },
  "locations": [
   [
    "United States",
-   249
+   251
   ],
   [
    "Germany",
