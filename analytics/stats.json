@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-03T13:52:26.742Z",
+ "updated": "2026-12-03T19:42:06.190Z",
  "today": "2026-12-03",
  "since": "2026-11-20",
  "since30": "2026-11-20",
  "visits": {
-  "all": 270,
-  "last7": 50,
+  "all": 271,
+  "last7": 51,
   "prev7": 170,
-  "last30": 270
+  "last30": 271
  },
  "daily": [
   {
@@ -64,7 +64,7 @@
   },
   {
    "d": "2026-12-03",
-   "n": 0
+   "n": 1
   }
  ],
  "clicks": {
@@ -149,7 +149,7 @@
   ],
   [
    "Google",
-   4
+   5
   ],
   [
    "phoenixtrackdays.com",
@@ -159,12 +159,12 @@
  "devices": {
   "phone": 148,
   "tablet": 17,
-  "desktop": 105
+  "desktop": 106
  },
  "locations": [
   [
    "United States",
-   255
+   256
   ],
   [
    "Germany",
