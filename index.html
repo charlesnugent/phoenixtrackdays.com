@@ -307,6 +307,14 @@ footer .fixes a{color:var(--chalk);text-underline-offset:3px}footer .fixes a:hov
 .fcard .book{align-self:flex-start;margin-top:6px}
 .fcard{cursor:pointer}.fcard:hover{border-color:var(--dim);border-top-color:var(--chalk)}
 .fcard .jump{font-family:var(--data);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);margin-left:12px}
+/* Holiday cards (window.FESTIVE in data.js): candy stripe top edge, snowflakes, toy drive line */
+.fcard.fest{border-top:1px solid var(--line);padding-top:18px;background:radial-gradient(120% 80% at 100% 0,rgba(217,58,58,.14),transparent 60%),var(--tarmac)}
+.fcard.fest::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:repeating-linear-gradient(135deg,#d93a3a 0 9px,var(--chalk) 9px 18px)}
+.fcard.fest::after{content:"\2744";background:none;width:auto;height:auto;right:6px;top:10px;font-size:84px;line-height:1;color:var(--chalk);opacity:.13;transform:rotate(14deg)}
+.fcard.fest:hover{border-top-color:var(--dim)}
+.fcard .fsnow{position:absolute;left:58%;top:16px;font-size:22px;color:var(--chalk);opacity:.18;transform:rotate(-10deg);pointer-events:none}
+.fcard .ftoy{font-size:14px;font-weight:600;color:var(--chalk);line-height:1.3}
+.row .featb.fest::before{content:"\2744  "}
 .row.flash{animation:flash 2.2s ease-out}
 @keyframes flash{0%,35%{box-shadow:0 0 0 2px var(--chalk),0 0 28px rgba(242,241,236,.35)}100%{box-shadow:0 0 0 1px rgba(242,241,236,.2),0 0 18px rgba(242,241,236,.1)}}
 .row.feat{border-color:rgba(242,241,236,.55);box-shadow:0 0 0 1px rgba(242,241,236,.2),0 0 18px rgba(242,241,236,.1)}
@@ -723,6 +731,7 @@ function renderHero(){
 /* ---------- Featured ---------- */
 // Featured events: window.FEATURED in data.js lists event names; an event is featured when its note starts with one of them.
 const FEATURED = window.FEATURED || ["Trackday Massacre", "MOTOFest"];
+const FESTIVE = window.FESTIVE || [];
 EV.forEach(e => { if (!e.feat) { const f = FEATURED.find(n => (e.note || "").startsWith(n)); if (f) e.feat = f; } });
 // All organizers of a featured event: the main org plus any named right after its name, e.g. "MOTOFest with Apex Assassins".
 const orgsOf = e => { if (!e._orgs) { const m = e.feat && (e.note || "").startsWith(e.feat) && e.note.slice(e.feat.length).match(/\bwith (.+?)(?:[.;]|$)/), co = m ? m[1].split(/,\s*(?:and\s+)?|\s+and\s+|\s*&\s*/).map(x => x.trim()).filter(Boolean) : [];
@@ -742,13 +751,14 @@ function renderFeatured(){
   const f = upcoming.filter(e => e.feat), groups = [];
   f.forEach(e => { const g = groups.find(x => x.feat === e.feat && x.t === e.t && (parse(e.d) - parse(x.end)) <= 2*86400000);
     if (g) { if (endOf(e) > parse(g.end)) g.end = e.e || e.d; orgsOf(e).forEach(o => { if (!g.orgs.includes(o)) g.orgs.push(o); }); }
-    else groups.push({ feat: e.feat, t: e.t, d: e.d, end: e.e || e.d, orgs: [...orgsOf(e)], url: e.url }); });
+    else groups.push({ feat: e.feat, t: e.t, d: e.d, end: e.e || e.d, orgs: [...orgsOf(e)], url: e.url, note: e.note }); });
   if (!groups.length) { document.getElementById("feat-block").hidden = true; return; }
   document.getElementById("feats").innerHTML = groups.map(g => { const tr = T[g.t], s = parse(g.d), en = parse(g.end), days = Math.round((s - TODAY)/86400000);
     const n = Math.round((en - s)/86400000) + 1;
     const dates = n > 1 ? (s.getMonth() === en.getMonth() ? `${MONTHS[s.getMonth()]} ${s.getDate()}–${en.getDate()}` : `${MONTHS[s.getMonth()]} ${s.getDate()} – ${MONTHS[en.getMonth()]} ${en.getDate()}`) : `${DOW[s.getDay()]} ${MONTHS[s.getMonth()]} ${s.getDate()}`;
     const href = g.url || tr.site;
-    return `<div class="fcard" data-k="${g.d}|${g.t}" tabindex="0" role="button" aria-label="Show ${esc(g.feat)} in the schedule"><div class="fl">★ Featured${n > 1 ? ` · ${n} days` : ""}</div><h4>${esc(g.feat)}</h4>
+    const fest = FESTIVE.includes(g.feat), toy = fest && /toy drive/i.test(g.note || "") ? (g.note.match(/[^.]*toy drive[^.]*/i) || [""])[0].trim() : "";
+    return `<div class="fcard${fest ? " fest" : ""}" data-k="${g.d}|${g.t}" tabindex="0" role="button" aria-label="Show ${esc(g.feat)} in the schedule">${fest ? `<span class="fsnow" aria-hidden="true">❅</span>` : ""}<div class="fl">${fest ? "❄ Holiday · " : ""}★ Featured${n > 1 ? ` · ${n} days` : ""}</div><h4>${esc(g.feat)}</h4>${toy ? `<div class="ftoy">🎁 ${esc(toy)}</div>` : ""}
       <div class="fw">${esc(tr.name)}</div>${g.orgs.filter(o => o !== tr.name).length ? `<div class="forgs">${esc(andList(g.orgs.filter(o => o !== tr.name)))}</div>` : ""}<div class="fm">${esc(tr.city)} · ${fmtHr(tr.hr)}</div>
       <div class="fd"><b>${dates}, ${s.getFullYear()}</b><span>${days <= 0 ? "On now" : days === 1 ? "Tomorrow" : "In " + days + " days"}</span></div>
       ${href ? `<a class="book" href="${esc(tag(href))}" data-gc="feat" target="_blank" rel="noopener">Details <span aria-hidden="true">↗</span></a>` : ""}</div>`; }).join("");
@@ -844,7 +854,7 @@ function row(e){
   return `<article class="row ${e.type}${isToday ? " today" : ""}${e.feat ? " feat" : ""}" data-k="${e.d}|${e.t}" data-o="${esc(e.org)}">
     <div class="date"><div class="dow">${dow}</div>${dt}${nd > 1 ? `<div class="len">${nd} days</div>` : ""}</div>
     <div class="body">
-      ${e.feat ? `<div class="featb">★ ${esc(e.feat)}</div>` : ""}
+      ${e.feat ? `<div class="featb${FESTIVE.includes(e.feat) ? " fest" : ""}">★ ${esc(e.feat)}</div>` : ""}
       <div class="track">${esc(tr.name)}${e.cfg ? `<span class="cfg">${esc(e.cfg)}</span>` : ""}${freshTag(e)}<span class="drive">${esc(tr.city)} · ${fmtHr(tr.hr)}</span></div>
       <div class="sub">
         <span class="type ${e.type}">${TYPE[e.type]}</span>

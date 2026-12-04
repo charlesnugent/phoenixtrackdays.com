@@ -5,7 +5,9 @@
 window.UPDATED = "2026-12-04";
 
 // Featured events: named special events (not regular track days or schools). An event is featured when its note starts with one of these names.
-window.FEATURED = ["Trackday Massacre", "MOTOFest"];
+window.FEATURED = ["Trackday Massacre", "MOTOFest", "End of Year Track Day"];
+// Featured names that get the holiday card style (snowflakes, candy stripe).
+window.FESTIVE = ["End of Year Track Day"];
 
 window.TRACKS = {
   pkra:      { name: "PKRA",                     city: "Glendale, AZ",       lat: 33.69, lon: -112.15, mi: 25,  hr: 0.5, facts: "0.75 mi · 12 turns · kart track, CW/CCW",  site: "https://pkra.com/calendar/" },
@@ -89,8 +91,8 @@ window.EVENTS = [
   { d: "2026-12-06", t: "whp", cfg: "West", org: "XCEL", type: "day", price: "$169", note: "9 AM to 5 PM", url: "https://xceltrackdays.trackrabbit.com/event/details/10019612-XCEL-Motorcycle-Track-Day---Dec-6th-West-2026-12-06" },
   { d: "2026-12-06", t: "perris", org: "SoCal Supermoto", type: "school", note: "Supermoto school", url: "https://www.socalsupermoto.com/calendar", added: "2026-11-23" },
   { d: "2026-12-09", e: "2026-12-10", t: "chuckwalla", org: "Racers Edge", type: "day", price: "$500 Wed / $350 Thu", note: "Ride only", url: "https://racersedgeperformance.com/products/december-9th-2026-ride-only-private-track-day-at-chuckwalla-valley-raceway-copy" },
-  { d: "2026-12-12", t: "podium", cfg: "CCW", org: "Brake Free", type: "day", price: "$259", url: BF },
-  { d: "2026-12-13", t: "podium", cfg: "CW", org: "Brake Free", type: "day", price: "$259", url: BF },
+  { d: "2026-12-12", t: "podium", cfg: "CCW", org: "Brake Free", type: "day", price: "$259", note: "End of Year Track Day. Holiday toy drive for kids, all toys go to a local nonprofit. Season finale, 8 AM to 5 PM, camping Fri and Sat nights", url: BF },
+  { d: "2026-12-13", t: "podium", cfg: "CW", org: "Brake Free", type: "day", price: "$259", note: "End of Year Track Day. Holiday toy drive for kids, all toys go to a local nonprofit. Season finale, 8 AM to 5 PM, camping Fri and Sat nights", url: BF },
   { d: "2026-12-13", t: "pkra", org: "Southwest Supermoto", type: "moto", price: "$50", note: pkNote, url: PK },
   { d: "2026-12-13", t: "perris", org: "SoCal Supermoto", type: "school", note: "Supermoto school", url: "https://www.socalsupermoto.com/calendar", added: "2026-11-23" },
   { d: "2026-12-14", t: "chuckwalla", cfg: "CW", org: "2 Wheels Track Days", type: "day", price: "$245", note: "9 AM to 5 PM", url: "https://www.2wheelstrackdays.com/events/dec-14-chuckwalla" },
