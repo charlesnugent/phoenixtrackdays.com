@@ -6,7 +6,9 @@ window.UPDATED = "2026-12-04";
 
 // Featured events: named special events (not regular track days or schools). An event is featured when its note starts with one of these names.
 window.FEATURED = ["Trackday Massacre", "MOTOFest", "End of Year Track Day"];
-// Featured names that get the holiday card style (snowflakes, candy stripe).
+// Charlie's manual picks: always featured. The daily refresh must keep every name here in FEATURED and never remove or rename them; only Charlie adds or removes names.
+window.FEATURED_PINNED = ["End of Year Track Day"];
+// Featured names that get the holiday card style (snowflakes, candy stripe). Set by Charlie.
 window.FESTIVE = ["End of Year Track Day"];
 
 window.TRACKS = {
