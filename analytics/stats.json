@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-04T19:41:46.820Z",
+ "updated": "2026-12-05T01:41:36.397Z",
  "today": "2026-12-04",
  "since": "2026-11-20",
  "since30": "2026-11-20",
  "visits": {
-  "all": 271,
-  "last7": 49,
+  "all": 276,
+  "last7": 54,
   "prev7": 200,
-  "last30": 271
+  "last30": 276
  },
  "daily": [
   {
@@ -68,19 +68,19 @@
   },
   {
    "d": "2026-12-04",
-   "n": 0
+   "n": 5
   }
  ],
  "clicks": {
-  "booking": 6,
+  "booking": 7,
   "book": 5,
-  "featured": 1,
+  "featured": 2,
   "org": 2,
-  "sent": 8,
+  "sent": 9,
   "byOrg": [
    [
     "Brake Free",
-    3
+    4
    ],
    [
     "2 Wheels Track Days",
@@ -112,9 +112,9 @@
   "top": [
    {
     "org": "Brake Free",
-    "track": "Podium Club",
+    "track": "End of Year Track Day at Podium Club",
     "d": "2026-12-12",
-    "n": 2
+    "n": 3
    },
    {
     "org": "2 Wheels Track Days",
@@ -145,7 +145,7 @@
  "refs": [
   [
    "Direct or unknown",
-   241
+   246
   ],
   [
    "facebook.com",
@@ -163,12 +163,12 @@
  "devices": {
   "phone": 148,
   "tablet": 17,
-  "desktop": 106
+  "desktop": 111
  },
  "locations": [
   [
    "United States",
-   256
+   261
   ],
   [
    "Germany",
