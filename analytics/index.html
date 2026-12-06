@@ -59,7 +59,7 @@ section{padding-block:8px 26px}
 .bar i::after{content:attr(data-n);position:absolute;top:-18px;left:50%;transform:translateX(-50%);font-family:var(--data);font-size:12px;color:var(--soft)}
 .bar small{font-family:var(--data);font-size:11px;color:var(--dim);white-space:nowrap}
 .bar.today i{background:var(--chalk)}
-.many .bar small{font-size:0}.many .bar:nth-child(5n+1) small{font-size:11px}
+.many .bar small{visibility:hidden}.many .bar:nth-child(5n+1) small{visibility:visible}
 .many .bar i::after{display:none}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 @media (max-width:720px){.grid2{grid-template-columns:1fr}}
@@ -161,7 +161,7 @@ fetch("stats.json", { cache: "no-store" }).then(r => r.json()).then(S => {
   document.getElementById("range").textContent = days ? `${md(S.daily[0].d)} to ${md(S.daily[days - 1].d)}` : "";
   const mx = Math.max(1, ...S.daily.map(d => d.n)), ch = document.getElementById("chart");
   if (days > 14) ch.classList.add("many");
-  ch.innerHTML = S.daily.map(d => `<div class="bar${d.d === S.today ? " today" : ""}" title="${md(d.d)}: ${d.n} visits"><i data-n="${d.n}" style="height:${Math.max(1, d.n / mx * 100)}%"></i><small>${DOW[pd(d.d).getDay()]} ${pd(d.d).getDate()}</small></div>`).join("");
+  ch.innerHTML = S.daily.map(d => `<div class="bar${d.d === S.today ? " today" : ""}" title="${md(d.d)}: ${d.n} visits"><i data-n="${d.n}" style="height:calc((100% - 20px) * ${Math.max(0.01, d.n / mx)})"></i><small>${DOW[pd(d.d).getDay()]} ${pd(d.d).getDate()}</small></div>`).join("");
   rows(document.getElementById("byorg"), c.byOrg);
   rows(document.getElementById("siteorg"), c.site || [], "alt");
   const evd = d => { if (!d) return ""; const x = pd(d); return `${DOW[x.getDay()]} ${MON[x.getMonth()]} ${x.getDate()}${x.getFullYear() !== pd(S.today).getFullYear() ? ", " + x.getFullYear() : ""}`; };
