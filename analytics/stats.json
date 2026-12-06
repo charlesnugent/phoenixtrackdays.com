@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-06T13:47:45.111Z",
+ "updated": "2026-12-06T19:41:44.048Z",
  "today": "2026-12-06",
  "since": "2026-11-20",
  "since30": "2026-11-20",
  "visits": {
-  "all": 283,
-  "last7": 43,
+  "all": 287,
+  "last7": 47,
   "prev7": 152,
-  "last30": 283
+  "last30": 287
  },
  "daily": [
   {
@@ -76,19 +76,19 @@
   },
   {
    "d": "2026-12-06",
-   "n": 3
+   "n": 7
   }
  ],
  "clicks": {
-  "booking": 7,
+  "booking": 8,
   "book": 5,
-  "featured": 2,
+  "featured": 3,
   "org": 2,
-  "sent": 9,
+  "sent": 10,
   "byOrg": [
    [
     "Brake Free",
-    4
+    5
    ],
    [
     "2 Wheels Track Days",
@@ -122,7 +122,7 @@
     "org": "Brake Free",
     "track": "End of Year Track Day at Podium Club",
     "d": "2026-12-12",
-    "n": 3
+    "n": 4
    },
    {
     "org": "2 Wheels Track Days",
@@ -153,7 +153,7 @@
  "refs": [
   [
    "Direct or unknown",
-   250
+   253
   ],
   [
    "facebook.com",
@@ -161,7 +161,7 @@
   ],
   [
    "phoenixtrackdays.com",
-   6
+   7
   ],
   [
    "Google",
@@ -169,14 +169,14 @@
   ]
  ],
  "devices": {
-  "phone": 148,
+  "phone": 151,
   "tablet": 19,
-  "desktop": 116
+  "desktop": 117
  },
  "locations": [
   [
    "United States",
-   268
+   272
   ],
   [
    "Germany",
