@@ -60,7 +60,7 @@ section{padding-block:8px 26px}
 .bar small{font-family:var(--data);font-size:11px;color:var(--dim);white-space:nowrap}
 .bar.today i{background:var(--chalk)}
 .many .bar small{visibility:hidden}.many .bar:nth-child(5n+1) small{visibility:visible}
-.many .bar i::after{display:none}
+.many{gap:3px}.many .bar i::after{font-size:10px}.crowded .bar i::after{display:none}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 @media (max-width:720px){.grid2{grid-template-columns:1fr}}
 .rows{display:grid;gap:10px}
@@ -161,6 +161,7 @@ fetch("stats.json", { cache: "no-store" }).then(r => r.json()).then(S => {
   document.getElementById("range").textContent = days ? `${md(S.daily[0].d)} to ${md(S.daily[days - 1].d)}` : "";
   const mx = Math.max(1, ...S.daily.map(d => d.n)), ch = document.getElementById("chart");
   if (days > 14) ch.classList.add("many");
+  if (days > 31) ch.classList.add("crowded");
   ch.innerHTML = S.daily.map(d => `<div class="bar${d.d === S.today ? " today" : ""}" title="${md(d.d)}: ${d.n} visits"><i data-n="${d.n}" style="height:calc((100% - 20px) * ${Math.max(0.01, d.n / mx)})"></i><small>${DOW[pd(d.d).getDay()]} ${pd(d.d).getDate()}</small></div>`).join("");
   rows(document.getElementById("byorg"), c.byOrg);
   rows(document.getElementById("siteorg"), c.site || [], "alt");
