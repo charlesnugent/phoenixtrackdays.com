@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//phoenixtrackdays.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Inde Motorsports Ranch: IMR Riders Club
+X-WR-TIMEZONE:America/Phoenix
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:2027-09-11-inde-1fhzbet@phoenixtrackdays.com
+DTSTAMP:20261209T134542Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270913
+SUMMARY:Inde Motorsports Ranch: IMR Riders Club
+LOCATION:Inde Motorsports Ranch\, Willcox\, AZ
+DESCRIPTION:All levels\n$300/day\, $500 weekend\n9 AM to 5 PM. Lunch inclu
+ ded\, Sat dinner with weekend\nBook: https://www.trackrabbit.com/event/de
+ tails/10026588-IMR-Riders-Club-2027-09-11\nMore dates: https://phoenixtra
+ ckdays.com/
+URL:https://www.trackrabbit.com/event/details/10026588-IMR-Riders-Club-202
+ 7-09-11
+END:VEVENT
+END:VCALENDAR
