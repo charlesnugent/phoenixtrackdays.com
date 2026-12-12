@@ -2,7 +2,7 @@
 // Refreshed daily. Window: past 6 months + next 12 months.
 // Fields: d start (YYYY-MM-DD), e end (optional), t track key, cfg, org, type (day|school|moto), price, url, note
 // added: date first listed on the site (omitted for launch, Nov 20, 2026). changed: date the event last moved or changed config or end date. Both drive the NEW / UPDATED tags (7 days).
-window.UPDATED = "2026-12-11";
+window.UPDATED = "2026-12-12";
 
 // Featured events: named special events (not regular track days or schools). An event is featured when its note starts with one of these names.
 window.FEATURED = ["Trackday Massacre", "MOTOFest", "End of Year Track Day"];
@@ -103,7 +103,7 @@ window.EVENTS = [
   { d: "2026-12-27", t: "pkra", org: "Southwest Supermoto", type: "moto", price: "$50", note: pkNote, url: PK },
   { d: "2026-12-27", t: "perris", org: "SoCal Supermoto", type: "school", note: "Supermoto school", url: "https://www.socalsupermoto.com/calendar", added: "2026-11-23" },
   { d: "2027-01-03", t: "pkra", org: "Southwest Supermoto", type: "moto", price: "$50", note: pkNote, url: PK },
-  { d: "2027-01-06", e: "2027-01-07", t: "chuckwalla", org: "Racers Edge", type: "day", price: "$500 Wed / $350 Thu", note: "Thu with training $800", url: "https://racersedgeperformance.com/products/dec-4-ride-only-private-track-day-at-chuckwalla-valley-raceway" },
+  { d: "2027-01-06", e: "2027-01-07", t: "chuckwalla", org: "Racers Edge", type: "day", price: "$500 Wed / $350 Thu", note: "Ride only", url: "https://racersedgeperformance.com/products/dec-4-ride-only-private-track-day-at-chuckwalla-valley-raceway" },
   { d: "2027-01-09", t: "whp", cfg: "West CCW", org: "Brake Free", type: "day", price: "$179", url: BF, added: "2026-11-22" },
   { d: "2027-01-10", t: "whp", cfg: "West CCW", org: "Brake Free", type: "day", price: "$179", url: BF, added: "2026-11-22" },
   { d: "2027-01-16", e: "2027-01-17", t: "chuckwalla", cfg: "CW", org: "Race Pace", type: "day", price: "~$295/day", url: "https://racepace.motorsportreg.com/events/january-saturday-chuckwalla-cw-valley-raceway-race-pace-track-days-089119" },
@@ -125,7 +125,7 @@ window.EVENTS = [
   { d: "2027-03-06", e: "2027-03-07", t: "lvms", org: "California Superbike School", type: "school", price: "$2,935 own / $3,235 rental", note: "Two day camp", url: CSS },
   { d: "2027-03-13", e: "2027-03-14", t: "chuckwalla", cfg: "CW", org: "Race Pace", type: "day", price: "~$295/day", url: "https://racepace.motorsportreg.com/events/march-saturday-chuckwalla-cw-valley-raceway-race-pace-track-days-349612" },
   { d: "2027-03-13", e: "2027-03-14", t: "lvms", org: "Apex Assassins", type: "day", price: "$285/day", url: "https://apexassassins.com/?view=registration-2027#event-16431137718353" },
-  { d: "2027-03-14", t: "whp", cfg: "West", org: "XCEL", type: "day", note: "9 AM to 5 PM. Find the event on TrackRabbit", url: TR },
+  { d: "2027-03-14", t: "whp", cfg: "West", org: "XCEL", type: "day", price: "$179", note: "9 AM to 5 PM", url: "https://xceltrackdays.trackrabbit.com/event/details/10023381-XCEL-Motorcycle-Track-Day---Mar-14th-West-2027-03-14" },
   { d: "2027-03-14", t: "pkra", org: "Southwest Supermoto", type: "moto", price: "$50", note: pkNote, url: PK },
   { d: "2027-03-17", e: "2027-03-18", t: "chuckwalla", org: "Racers Edge", type: "day", price: "$500 Wed / $350 Thu", note: "Thu with training $800", url: "https://racersedgeperformance.com/products/january-14th-ride-only-private-track-day-at-chuckwalla-valley-raceway-copy-1" },
   { d: "2027-03-20", e: "2027-03-21", t: "spring", cfg: "North/South 2.4", org: "TrackXperience", type: "day", note: "Registration opens Jan 1, 2027", url: "https://www.txptrackdays.com/event-pages", added: "2026-12-01" },

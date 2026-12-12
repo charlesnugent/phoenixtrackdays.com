@@ -9,14 +9,16 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:2027-03-14-whp-1x0a82r@phoenixtrackdays.com
-DTSTAMP:20261211T134610Z
+DTSTAMP:20261212T134601Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Wild Horse Pass West: XCEL
 LOCATION:Wild Horse Pass\, Chandler\, AZ
-DESCRIPTION:All levels · groups by pace\n9 AM to 5 PM. Find the event on T
- rackRabbit\nBook: https://xceltrackdays.trackrabbit.com/\nMore dates: htt
- ps://phoenixtrackdays.com/
-URL:https://xceltrackdays.trackrabbit.com/
+DESCRIPTION:All levels · groups by pace\n$179\n9 AM to 5 PM\nBook: https:/
+ /xceltrackdays.trackrabbit.com/event/details/10023381-XCEL-Motorcycle-Tra
+ ck-Day---Mar-14th-West-2027-03-14\nMore dates: https://phoenixtrackdays.c
+ om/
+URL:https://xceltrackdays.trackrabbit.com/event/details/10023381-XCEL-Moto
+ rcycle-Track-Day---Mar-14th-West-2027-03-14
 END:VEVENT
 END:VCALENDAR
