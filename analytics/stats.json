@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-14T19:41:46.302Z",
+ "updated": "2026-12-15T01:41:59.070Z",
  "today": "2026-12-14",
  "since": "2026-11-20",
  "since30": "2026-11-20",
  "visits": {
-  "all": 322,
-  "last7": 29,
+  "all": 323,
+  "last7": 30,
   "prev7": 33,
-  "last30": 322
+  "last30": 323
  },
  "daily": [
   {
@@ -108,15 +108,15 @@
   },
   {
    "d": "2026-12-14",
-   "n": 4
+   "n": 5
   }
  ],
  "clicks": {
   "booking": 15,
   "book": 12,
   "featured": 3,
-  "org": 4,
-  "sent": 19,
+  "org": 5,
+  "sent": 20,
   "byOrg": [
    [
     "Brake Free",
@@ -147,6 +147,10 @@
    [
     "Southwest Supermoto",
     2
+   ],
+   [
+    "ASMA",
+    1
    ],
    [
     "IMR Riders Club",
@@ -207,7 +211,7 @@
   ],
   [
    "Google",
-   19
+   20
   ],
   [
    "phoenixtrackdays.com",
@@ -217,12 +221,12 @@
  "devices": {
   "phone": 168,
   "tablet": 21,
-  "desktop": 133
+  "desktop": 134
  },
  "locations": [
   [
    "United States",
-   306
+   307
   ],
   [
    "Germany",
