@@ -2,7 +2,7 @@
 // Refreshed daily. Window: past 6 months + next 12 months.
 // Fields: d start (YYYY-MM-DD), e end (optional), t track key, cfg, org, type (day|school|moto), price, url, note
 // added: date first listed on the site (omitted for launch, Nov 20, 2026). changed: date the event last moved or changed config or end date. Both drive the NEW / UPDATED tags (7 days).
-window.UPDATED = "2026-12-14";
+window.UPDATED = "2026-12-15";
 
 // Featured events: named special events (not regular track days or schools). An event is featured when its note starts with one of these names.
 window.FEATURED = ["Trackday Massacre", "MOTOFest", "End of Year Track Day"];
@@ -36,8 +36,6 @@ const pkNote = "1 to 6 PM. Pay at gate";
 
 window.EVENTS = [
   // ---------- PAST 6 MONTHS ----------
-  { d: "2026-06-14", t: "podium", cfg: "CCW", org: "Brake Free", type: "day", price: "$199", note: "Beat the Heat, 7 AM to 1 PM" },
-  { d: "2026-06-14", t: "spring", cfg: "North/South", org: "TrackXperience", type: "day" },
   { d: "2026-07-20", t: "chuckwalla", cfg: "Oakland Valley", org: "HVMC Motard Monday", type: "moto" },
   { d: "2026-08-10", t: "chuckwalla", cfg: "Oakland Valley", org: "HVMC Motard Monday", type: "moto" },
   { d: "2026-08-23", t: "spring", cfg: "North/South", org: "TrackXperience", type: "day" },
@@ -213,6 +211,7 @@ window.EVENTS = [
   { d: "2027-11-28", t: "pkra", org: "Southwest Supermoto", type: "moto", price: "$50", note: pkNote, url: PK },
   { d: "2027-12-04", e: "2027-12-05", t: "chuckwalla", cfg: "CW", org: "Race Pace", type: "day", price: "~$295/day", url: "https://racepace.motorsportreg.com/events/december-saturday-chuckwalla-cw-valley-raceway-race-pace-track-days-873591", added: "2026-11-22" },
   { d: "2027-12-05", t: "pkra", org: "Southwest Supermoto", type: "moto", price: "$50", note: pkNote, url: PK, added: "2026-11-22" },
+  { d: "2027-12-08", e: "2027-12-09", t: "chuckwalla", org: "Racers Edge", type: "day", note: "Chuckwalla Bike Week. Registration not open yet", url: "https://chuckwalla.com/chuckwalla-bike-weeks/", added: "2026-12-15" },
   { d: "2027-12-11", e: "2027-12-12", t: "lvms", org: "Yamaha ChampSchool", type: "school", note: "Two day school", url: "https://ridelikeachampion.com/veg-december-2027/", added: "2026-11-22" },
   { d: "2027-12-12", t: "pkra", org: "Southwest Supermoto", type: "moto", price: "$50", note: pkNote, url: PK, added: "2026-11-22" },
   { d: "2027-12-18", e: "2027-12-19", t: "podium", org: "Apex Assassins", type: "day", price: "$260/day", url: "https://apexassassins.com/?view=registration-2027#event-16431139455057", added: "2026-11-22" },
