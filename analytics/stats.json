@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-17T01:41:52.094Z",
- "today": "2026-12-16",
+ "updated": "2026-12-17T07:41:52.467Z",
+ "today": "2026-12-17",
  "since": "2026-11-20",
  "since30": "2026-11-20",
  "visits": {
-  "all": 334,
+  "all": 338,
   "last7": 38,
   "prev7": 25,
-  "last30": 334
+  "last30": 338
  },
  "daily": [
   {
@@ -116,15 +116,19 @@
   },
   {
    "d": "2026-12-16",
-   "n": 4
+   "n": 5
+  },
+  {
+   "d": "2026-12-17",
+   "n": 3
   }
  ],
  "clicks": {
-  "booking": 15,
-  "book": 12,
+  "booking": 17,
+  "book": 14,
   "featured": 3,
   "org": 5,
-  "sent": 20,
+  "sent": 22,
   "byOrg": [
    [
     "Brake Free",
@@ -132,6 +136,10 @@
    ],
    [
     "TrackXperience",
+    3
+   ],
+   [
+    "Apex Assassins",
     2
    ],
    [
@@ -144,10 +152,6 @@
    ],
    [
     "Racers Edge",
-    1
-   ],
-   [
-    "Apex Assassins",
     1
    ]
   ],
@@ -180,7 +184,13 @@
     "org": "TrackXperience",
     "track": "Chuckwalla",
     "d": "2026-11-28",
-    "n": 2
+    "n": 3
+   },
+   {
+    "org": "Apex Assassins",
+    "track": "Chuckwalla",
+    "d": "2027-02-12",
+    "n": 1
    },
    {
     "org": "Musselman Honda Circuit",
@@ -211,7 +221,7 @@
  "refs": [
   [
    "Direct or unknown",
-   281
+   285
   ],
   [
    "facebook.com",
@@ -227,21 +237,21 @@
   ]
  ],
  "devices": {
-  "phone": 174,
+  "phone": 179,
   "tablet": 21,
   "desktop": 138
  },
  "locations": [
   [
    "United States",
-   317
-  ],
-  [
-   "Germany",
-   3
+   321
   ],
   [
    "Netherlands",
+   4
+  ],
+  [
+   "Germany",
    3
   ],
   [
