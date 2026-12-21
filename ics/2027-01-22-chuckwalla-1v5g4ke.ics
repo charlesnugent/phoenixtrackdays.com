@@ -9,13 +9,13 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:2027-01-22-chuckwalla-1v5g4ke@phoenixtrackdays.com
-DTSTAMP:20261220T135237Z
+DTSTAMP:20261221T135309Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Chuckwalla CCW: 2 Wheels Track Days
 LOCATION:Chuckwalla\, Desert Center\, CA
-DESCRIPTION:$255\n9 AM to 5 PM\nBook: https://www.2wheelstrackdays.com/eve
- nts/jan-22-chuckwalla-fri-ccw\nMore dates: https://phoenixtrackdays.com/
-URL:https://www.2wheelstrackdays.com/events/jan-22-chuckwalla-fri-ccw
+DESCRIPTION:$255\n9 AM to 5 PM\nBook: https://www.2wheelstrackdays.com/cal
+ endar\nMore dates: https://phoenixtrackdays.com/
+URL:https://www.2wheelstrackdays.com/calendar
 END:VEVENT
 END:VCALENDAR
