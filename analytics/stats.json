@@ -1,19 +1,15 @@
 {
- "updated": "2026-12-21T01:42:00.754Z",
- "today": "2026-12-20",
+ "updated": "2026-12-21T07:42:03.007Z",
+ "today": "2026-12-21",
  "since": "2026-11-20",
- "since30": "2026-11-21",
+ "since30": "2026-11-22",
  "visits": {
-  "all": 343,
-  "last7": 28,
-  "prev7": 22,
-  "last30": 323
+  "all": 344,
+  "last7": 21,
+  "prev7": 23,
+  "last30": 287
  },
  "daily": [
-  {
-   "d": "2026-11-21",
-   "n": 51
-  },
   {
    "d": "2026-11-22",
    "n": 17
@@ -128,7 +124,11 @@
   },
   {
    "d": "2026-12-20",
-   "n": 2
+   "n": 3
+  },
+  {
+   "d": "2026-12-21",
+   "n": 0
   }
  ],
  "clicks": {
@@ -229,49 +229,49 @@
  "refs": [
   [
    "Direct or unknown",
-   269
+   248
   ],
   [
    "Google",
-   23
-  ],
-  [
-   "facebook.com",
-   23
+   24
   ],
   [
    "phoenixtrackdays.com",
    8
+  ],
+  [
+   "facebook.com",
+   7
   ]
  ],
  "devices": {
-  "phone": 181,
-  "tablet": 21,
-  "desktop": 141
+  "phone": 171,
+  "tablet": 20,
+  "desktop": 133
  },
  "locations": [
   [
    "United States",
-   326
-  ],
-  [
-   "Netherlands",
-   4
+   313
   ],
   [
    "Germany",
-   3
+   2
   ],
   [
    "United Kingdom",
    2
   ],
   [
-   "Austria",
+   "Netherlands",
+   2
+  ],
+  [
+   "France",
    1
   ],
   [
-   "Canada",
+   "Israel",
    1
   ]
  ]
