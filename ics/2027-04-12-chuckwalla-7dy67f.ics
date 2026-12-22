@@ -8,13 +8,13 @@ X-WR-TIMEZONE:America/Phoenix
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2027-04-12-chuckwalla-rsrqd3@phoenixtrackdays.com
-DTSTAMP:20261221T135309Z
+UID:2027-04-12-chuckwalla-7dy67f@phoenixtrackdays.com
+DTSTAMP:20261222T135138Z
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270413
-SUMMARY:Chuckwalla: 2 Wheels Track Days
+SUMMARY:Chuckwalla CW: 2 Wheels Track Days
 LOCATION:Chuckwalla\, Desert Center\, CA
-DESCRIPTION:$255\nChuckwalla Bike Week. 9 AM to 5 PM\nBook: https://www.2w
+DESCRIPTION:$265\nChuckwalla Bike Week. 9 AM to 5 PM\nBook: https://www.2w
  heelstrackdays.com/calendar\nMore dates: https://phoenixtrackdays.com/
 URL:https://www.2wheelstrackdays.com/calendar
 END:VEVENT

@@ -2,7 +2,7 @@
 // Refreshed daily. Window: past 6 months + next 12 months.
 // Fields: d start (YYYY-MM-DD), e end (optional), t track key, cfg, org, type (day|school|moto), price, url, note
 // added: date first listed on the site (omitted for launch, Nov 20, 2026). changed: date the event last moved or changed config or end date. Both drive the NEW / UPDATED tags (7 days).
-window.UPDATED = "2026-12-21";
+window.UPDATED = "2026-12-22";
 
 // Featured events: named special events (not regular track days or schools). An event is featured when its note starts with one of these names.
 window.FEATURED = ["Trackday Massacre", "MOTOFest", "End of Year Track Day"];
@@ -104,7 +104,7 @@ window.EVENTS = [
   { d: "2027-01-09", t: "whp", cfg: "West CCW", org: "Brake Free", type: "day", price: "$179", url: BF, added: "2026-11-22" },
   { d: "2027-01-10", t: "whp", cfg: "West CCW", org: "Brake Free", type: "day", price: "$179", url: BF, added: "2026-11-22" },
   { d: "2027-01-16", e: "2027-01-17", t: "chuckwalla", cfg: "CW", org: "Race Pace", type: "day", price: "~$295/day", url: "https://racepace.motorsportreg.com/events/january-saturday-chuckwalla-cw-valley-raceway-race-pace-track-days-089119" },
-  { d: "2027-01-22", t: "chuckwalla", cfg: "CCW", org: "2 Wheels Track Days", type: "day", price: "$255", note: "9 AM to 5 PM", url: "https://www.2wheelstrackdays.com/calendar", added: "2026-12-18" },
+  { d: "2027-01-22", t: "chuckwalla", cfg: "CCW", org: "2 Wheels Track Days", type: "day", price: "$265", note: "9 AM to 5 PM", url: "https://www.2wheelstrackdays.com/calendar", added: "2026-12-18" },
   { d: "2027-01-24", t: "whp", cfg: "West", org: "XCEL", type: "day", price: "$179", note: "9 AM to 5 PM", url: "https://xceltrackdays.trackrabbit.com/event/details/10023379-XCEL-Motorcycle-Track-Day---Jan-24th-West-2027-01-24" },
   { d: "2027-01-24", t: "pkra", org: "Southwest Supermoto", type: "moto", price: "$50", note: pkNote, url: PK },
   { d: "2027-01-31", t: "pkra", org: "Southwest Supermoto", type: "moto", price: "$50", note: pkNote, url: PK },
@@ -127,7 +127,7 @@ window.EVENTS = [
   { d: "2027-03-14", t: "pkra", org: "Southwest Supermoto", type: "moto", price: "$50", note: pkNote, url: PK },
   { d: "2027-03-17", e: "2027-03-18", t: "chuckwalla", org: "Racers Edge", type: "day", price: "$500 Wed / $350 Thu", note: "Thu with training $800", url: "https://racersedgeperformance.com/products/january-14th-ride-only-private-track-day-at-chuckwalla-valley-raceway-copy-1" },
   { d: "2027-03-20", e: "2027-03-21", t: "spring", cfg: "North/South 2.4", org: "TrackXperience", type: "day", note: "Registration opens Jan 1, 2027", url: "https://www.txptrackdays.com/event-pages", added: "2026-12-01" },
-  { d: "2027-03-26", t: "chuckwalla", cfg: "CCW", org: "2 Wheels Track Days", type: "day", price: "$255", note: "9 AM to 5 PM", url: "https://www.2wheelstrackdays.com/calendar", added: "2026-12-21" },
+  { d: "2027-03-26", t: "chuckwalla", cfg: "CCW", org: "2 Wheels Track Days", type: "day", price: "$265", note: "9 AM to 5 PM", url: "https://www.2wheelstrackdays.com/calendar", added: "2026-12-21" },
   { d: "2027-03-26", e: "2027-03-27", t: "lvms", org: "Yamaha ChampSchool", type: "school", note: "ChampSchool, ChampStreet or ChampPrecision", url: "https://ridelikeachampion.com/veg-march-2027/" },
   { d: "2027-03-28", t: "pkra", org: "Southwest Supermoto", type: "moto", price: "$50", note: pkNote, url: PK },
   { d: "2027-04-02", t: "chuckwalla", cfg: "CW", org: "Apex Assassins", type: "day", price: "$280", url: "https://apexassassins.com/?view=registration-2027#event-16431137521745", changed: "2026-11-29" },
@@ -138,7 +138,7 @@ window.EVENTS = [
   { d: "2027-04-04", t: "whp", cfg: "Main", org: "XCEL", type: "day", note: "8 AM to 4 PM", url: TR },
   { d: "2027-04-04", t: "pkra", org: "Southwest Supermoto", type: "moto", price: "$50", note: pkNote, url: PK },
   { d: "2027-04-07", e: "2027-04-08", t: "chuckwalla", org: "Racers Edge", type: "day", price: "$500 Wed / $350 Thu", note: "Thu with training $800", url: "https://racersedgeperformance.com/products/february-17th-ride-only-private-track-day-at-chuckwalla-valley-raceway-copy" },
-  { d: "2027-04-12", t: "chuckwalla", org: "2 Wheels Track Days", type: "day", price: "$255", note: "Chuckwalla Bike Week. 9 AM to 5 PM", url: "https://www.2wheelstrackdays.com/calendar", added: "2026-11-23" },
+  { d: "2027-04-12", t: "chuckwalla", cfg: "CW", org: "2 Wheels Track Days", type: "day", price: "$265", note: "Chuckwalla Bike Week. 9 AM to 5 PM", url: "https://www.2wheelstrackdays.com/calendar", added: "2026-11-23", changed: "2026-12-22" },
   { d: "2027-04-15", e: "2027-04-16", t: "willow", cfg: "CCW", org: "California Superbike School", type: "school", price: "$2,935 own / $3,235 rental", note: "Two day camp", url: CSS },
   { d: "2027-04-17", t: "willow", cfg: "CCW", org: "California Superbike School", type: "school", price: "$695 own / $895 rental", note: "Single day", url: CSS },
   { d: "2027-04-17", e: "2027-04-18", t: "spring", cfg: "North/South 2.4", org: "TrackXperience", type: "day", note: "Registration opens Jan 1, 2027", url: "https://www.txptrackdays.com/event-pages", added: "2026-12-01" },
@@ -156,6 +156,7 @@ window.EVENTS = [
   { d: "2027-05-15", e: "2027-05-16", t: "chuckwalla", cfg: "Sat CW, Sun CCW", org: "TrackXperience", type: "day", note: "Registration opens Jan 1, 2027", url: "https://www.txptrackdays.com/event-pages", added: "2026-12-01" },
   { d: "2027-05-16", t: "pkra", org: "Southwest Supermoto", type: "moto", price: "$50", note: pkNote, url: PK },
   { d: "2027-05-23", t: "pkra", org: "Southwest Supermoto", type: "moto", price: "$50", note: pkNote, url: PK },
+  { d: "2027-05-29", e: "2027-05-30", t: "chuckwalla", cfg: "Sat CW, Sun CCW", org: "2 Wheels Track Days", type: "day", price: "$280/day, $480 weekend", note: "9 AM to 5 PM", url: "https://www.2wheelstrackdays.com/calendar", added: "2026-12-22" },
   { d: "2027-05-30", t: "pkra", org: "Southwest Supermoto", type: "moto", price: "$50", note: pkNote, url: PK },
   { d: "2027-06-05", t: "inde", cfg: "CW", org: "Brake Free", type: "day", price: "$249", url: BF, added: "2026-11-22" },
   { d: "2027-06-06", t: "pkra", org: "Southwest Supermoto", type: "moto", price: "$50", note: pkNote, url: PK },
@@ -178,6 +179,7 @@ window.EVENTS = [
   { d: "2027-09-18", e: "2027-09-19", t: "chuckwalla", cfg: "CCW", org: "Race Pace", type: "day", price: "~$295/day", note: "Beat the Heat", url: "https://racepace.motorsportreg.com/events/september-saturday-chuckwalla-ccw-beat-heat-valley-raceway-race-pace-880631" },
   { d: "2027-09-19", t: "pkra", org: "Southwest Supermoto", type: "moto", price: "$50", note: pkNote, url: PK },
   { d: "2027-09-25", e: "2027-09-26", t: "spring", cfg: "North/South 2.4", org: "TrackXperience", type: "day", note: "Registration opens Jan 1, 2027", url: "https://www.txptrackdays.com/event-pages", added: "2026-12-01" },
+  { d: "2027-09-25", e: "2027-09-26", t: "chuckwalla", cfg: "Sat CW, Sun CCW", org: "2 Wheels Track Days", type: "day", price: "$280/day, $480 weekend", note: "9 AM to 5 PM", url: "https://www.2wheelstrackdays.com/calendar", added: "2026-12-22" },
   { d: "2027-09-26", t: "pkra", org: "Southwest Supermoto", type: "moto", price: "$50", note: pkNote, url: PK },
   { d: "2027-10-02", t: "willow", cfg: "CCW", org: "California Superbike School", type: "school", price: "$695 own / $895 rental", note: "Single day", url: CSS },
   { d: "2027-10-03", t: "willow", cfg: "CCW", org: "California Superbike School", type: "school", price: "$695 own / $895 rental", note: "Single day", url: CSS },
@@ -195,7 +197,7 @@ window.EVENTS = [
   { d: "2027-10-23", e: "2027-10-24", t: "lvms", org: "California Superbike School", type: "school", price: "$2,935 own / $3,235 rental", note: "Two day camp", url: CSS },
   { d: "2027-10-23", e: "2027-10-24", t: "spring", cfg: "North/South 2.4", org: "TrackXperience", type: "day", note: "Registration opens Jan 1, 2027", url: "https://www.txptrackdays.com/event-pages", added: "2026-12-01", changed: "2026-12-11" },
   { d: "2027-10-24", t: "pkra", org: "Southwest Supermoto", type: "moto", price: "$50", note: pkNote, url: PK },
-  { d: "2027-10-25", t: "chuckwalla", org: "2 Wheels Track Days", type: "day", note: "Chuckwalla Bike Week. Registration not open yet", url: "https://chuckwalla.com/chuckwalla-bike-weeks/", added: "2026-11-23" },
+  { d: "2027-10-25", t: "chuckwalla", cfg: "CCW", org: "2 Wheels Track Days", type: "day", price: "$265", note: "Chuckwalla Bike Week. 9 AM to 5 PM", url: "https://www.2wheelstrackdays.com/calendar", added: "2026-11-23", changed: "2026-12-22" },
   { d: "2027-10-29", e: "2027-10-31", t: "podium", org: "Apex Assassins", type: "day", note: "Trackday Massacre with Brake Free and Legion Moto", url: "https://trackdaymassacre.com/" },
   { d: "2027-10-31", t: "pkra", org: "Southwest Supermoto", type: "moto", price: "$50", note: pkNote, url: PK },
   { d: "2027-11-05", t: "chuckwalla", cfg: "CCW", org: "Apex Assassins", type: "day", price: "$280", url: "https://apexassassins.com/?view=registration-2027#event-16448069599313", added: "2026-11-23", changed: "2026-11-29" },
@@ -215,6 +217,7 @@ window.EVENTS = [
   { d: "2027-12-08", e: "2027-12-09", t: "chuckwalla", org: "Racers Edge", type: "day", note: "Chuckwalla Bike Week. Registration not open yet", url: "https://chuckwalla.com/chuckwalla-bike-weeks/", added: "2026-12-15" },
   { d: "2027-12-11", e: "2027-12-12", t: "lvms", org: "Yamaha ChampSchool", type: "school", note: "Two day school", url: "https://ridelikeachampion.com/veg-december-2027/", added: "2026-11-22" },
   { d: "2027-12-12", t: "pkra", org: "Southwest Supermoto", type: "moto", price: "$50", note: pkNote, url: PK, added: "2026-11-22" },
+  { d: "2027-12-13", t: "chuckwalla", cfg: "CW", org: "2 Wheels Track Days", type: "day", price: "$265", note: "9 AM to 5 PM", url: "https://www.2wheelstrackdays.com/calendar", added: "2026-12-22" },
   { d: "2027-12-18", e: "2027-12-19", t: "podium", org: "Apex Assassins", type: "day", price: "$260/day", url: "https://apexassassins.com/?view=registration-2027#event-16431139455057", added: "2026-11-22" },
   { d: "2027-12-19", t: "pkra", org: "Southwest Supermoto", type: "moto", price: "$50", note: pkNote, url: PK, added: "2026-11-22" },
   { d: "2027-12-26", t: "pkra", org: "Southwest Supermoto", type: "moto", price: "$50", note: pkNote, url: PK, added: "2026-11-22" }
