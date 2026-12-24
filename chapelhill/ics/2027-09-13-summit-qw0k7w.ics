@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//phoenixtrackdays.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Summit Point: N2 Track Days
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:2027-09-13-summit-qw0k7w@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270914
+SUMMARY:Summit Point Main: N2 Track Days
+LOCATION:Summit Point\, Summit Point\, WV
+DESCRIPTION:All levels · 3 groups\nBook: https://www.n2td.org/events/summi
+ t-point-motorsports-park-main-11/\nMore dates: https://phoenixtrackdays.c
+ om/chapelhill/
+URL:https://www.n2td.org/events/summit-point-motorsports-park-main-11/
+END:VEVENT
+END:VCALENDAR

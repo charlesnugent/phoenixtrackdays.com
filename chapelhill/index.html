@@ -1,0 +1,1104 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Chapel Hill Area Motorcycle Track Days</title>
+<meta name="description" content="Every public motorcycle track day and school we can find within a 6 hour drive of Chapel Hill, NC, with direct booking links.">
+<meta property="og:title" content="Chapel Hill Area Motorcycle Track Days">
+<meta property="og:description" content="Motorcycle track days and schools within 6 hours of Chapel Hill, NC. VIR, NCBike, CMP, Summit Point and more.">
+<meta property="og:url" content="https://phoenixtrackdays.com/chapelhill/">
+<link rel="canonical" href="https://phoenixtrackdays.com/chapelhill/">
+<meta property="og:image" content="https://phoenixtrackdays.com/chapelhill/og-image.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="/chapelhill/favicon-32.png?v=1">
+<link rel="icon" type="image/png" sizes="192x192" href="/chapelhill/icon-192.png?v=1">
+<link rel="icon" type="image/svg+xml" href="/chapelhill/favicon.svg?v=1">
+<link rel="apple-touch-icon" href="/chapelhill/apple-touch-icon.png?v=1">
+<link rel="manifest" href="/chapelhill/manifest.webmanifest">
+<meta name="theme-color" content="#0b0b0b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="CH Track Days">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Extra+Condensed:wght@500;700;900&family=Barlow:wght@400;500;600&family=Chakra+Petch:wght@500;600&display=swap">
+<style>
+:root{
+  --asphalt:#0b0b0b; --tarmac:#262626; --kerb:#333333; --line:#4a4a4a;
+  --chalk:#f2f1ec; --dim:#a9a99f; --soft:#e4e4da;
+  --accent:#4da3ff; --note:#ff8cc6; --school:#5fe3a1; --kart:#b49cff; --heat:#ff6a2b;
+  --display:"Saira Extra Condensed","Arial Narrow",Impact,sans-serif;
+  --body:"Barlow","Helvetica Neue",Arial,sans-serif;
+  --data:"Chakra Petch",ui-monospace,Menlo,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 62px)}
+body{margin:0;background:var(--asphalt);color:var(--chalk);font-family:var(--body);font-size:15px;line-height:1.45;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--asphalt)}
+a{color:inherit}
+.checker{height:28px;background:conic-gradient(var(--chalk) 25%,#111 0 50%,var(--chalk) 0 75%,#111 0) 0 0/28px 28px}
+.checker.thin{height:14px;background-size:14px 14px}
+.wrap{max-width:1040px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header .wrap{padding-block:28px 20px;display:grid;gap:8px}
+.eyebrow{font-family:var(--data);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+h1{font-family:var(--display);font-weight:900;font-size:clamp(42px,8.5vw,88px);line-height:.88;margin:0;text-transform:uppercase;font-style:italic;text-wrap:balance}
+h1 span{color:var(--accent)}
+.lede{margin:4px 0 0;color:var(--soft);max-width:62ch;font-size:15px}
+
+.hero{display:grid;grid-template-columns:1.4fr 1fr;gap:16px;padding-block:8px 28px}
+@media (max-width:720px){.hero{grid-template-columns:1fr}}
+.next{position:relative;overflow:hidden;background:var(--tarmac);border:1px solid var(--line);padding:20px 22px 22px;display:grid;gap:10px;min-width:0}
+.next::after{content:"";position:absolute;right:-40px;top:-40px;width:180px;height:180px;transform:rotate(18deg);background:conic-gradient(var(--chalk) 25%,transparent 0 50%,var(--chalk) 0 75%,transparent 0) 0 0/30px 30px;opacity:.1;pointer-events:none}
+.next .label{font-family:var(--data);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);display:flex;align-items:center;gap:8px}
+.next .label i{width:10px;height:10px;background:var(--accent);border-radius:50%;box-shadow:0 0 0 4px rgba(77,163,255,.18)}
+.count{font-family:var(--display);font-weight:900;font-size:clamp(64px,12vw,120px);line-height:.8;font-style:italic;font-variant-numeric:tabular-nums}
+.count small{font-size:.32em;font-weight:700;color:var(--dim);letter-spacing:.06em;margin-left:6px;font-style:normal}
+.next .what{font-family:var(--display);font-weight:700;font-size:26px;text-transform:uppercase;line-height:1}
+.next .meta{color:var(--dim);font-size:14px}
+.next .what.big{font-size:clamp(34px,6vw,52px);font-style:italic;font-weight:900;line-height:.95}
+.live1{display:grid;gap:6px;align-content:center}
+.next .mrow{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.next .hjump{background:none;cursor:pointer;position:relative;z-index:1;flex:none;padding:3px 10px;font-size:11px}
+.nxbody{display:grid;gap:10px;align-content:center;min-width:0}
+@media (min-width:721px){.hero .next{min-height:234px;grid-template-rows:auto 1fr}}
+.nxsplit{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center}
+.nxl{position:relative;z-index:1;display:grid;max-height:170px;overflow-y:auto;min-width:0}
+.nxr{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:6px 0;border-top:1px solid var(--line)}
+.nxr:first-child{border-top:0;padding-top:0}
+.nxn{font-family:var(--display);font-weight:700;font-size:21px;text-transform:uppercase;line-height:1}
+.nxm{color:var(--dim);font-size:13px;margin-top:3px}
+@media (max-width:520px){.nxsplit{grid-template-columns:1fr;gap:12px}.nxl{max-height:none}}
+.next .hjump:hover{background:var(--chalk);color:#111}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line)}
+.stat{background:var(--tarmac);padding:14px 16px;display:grid;gap:2px;align-content:start}
+.stat b{font-family:var(--display);font-size:40px;line-height:1;font-weight:700;font-variant-numeric:tabular-nums}
+.stat span{font-family:var(--data);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
+a.stat{color:inherit;text-decoration:none;cursor:pointer;position:relative}a.stat::after{content:"↓";position:absolute;right:14px;top:10px;font-family:-apple-system,"Helvetica Neue",Arial,sans-serif;font-size:18px;color:var(--soft);opacity:0;transition:opacity .15s}a.stat:hover{background:var(--kerb)}a.stat:hover::after,a.stat:focus-visible::after{opacity:1}
+.stat.g b{color:var(--accent)}.stat.y b{color:var(--chalk)}
+
+section.block{padding-block:26px 8px}
+.block-h{display:flex;align-items:end;justify-content:space-between;gap:12px;border-bottom:2px solid var(--accent);padding-bottom:6px;margin-bottom:14px;flex-wrap:wrap}
+.block-h h3{margin:0;font-family:var(--display);font-weight:900;font-style:italic;font-size:36px;line-height:.9;text-transform:uppercase}
+.block-h p{margin:0;color:var(--soft);font-size:13px}
+
+/* Map */
+.mapgrid{display:grid;grid-template-columns:1fr;gap:12px}
+.maplist{display:grid;grid-template-columns:1fr 1fr;gap:0 1px;background:var(--line)!important}
+.maplist table{background:var(--tarmac)}
+@media (max-width:820px){.maplist{grid-template-columns:1fr}}
+.mapbox{background:var(--tarmac);border:1px solid var(--line);padding:8px;min-width:0}
+.mapbox svg{display:block;width:100%;height:auto}
+.mapbox .st{fill:none;stroke:#3e3e3e;stroke-width:1.2;stroke-linejoin:round}
+.mapbox .coast{fill:none;stroke:#3a5a7a;stroke-width:1.4}
+.mapbox .ring{fill:none;stroke:var(--chalk);stroke-opacity:.4;stroke-width:1.1;stroke-dasharray:4 5}
+.mapbox .ringlbl{font-family:var(--data);font-weight:600;font-size:11.5px;fill:var(--chalk);fill-opacity:.85;letter-spacing:.08em;paint-order:stroke;stroke:var(--tarmac);stroke-width:6px;stroke-linejoin:round}
+.mapbox .spoke{stroke:var(--accent);stroke-width:1.2;stroke-opacity:.55}
+.mapbox .stlbl{font-family:var(--display);font-weight:700;font-size:15px;fill:#5c5c5c;letter-spacing:.12em}
+.mapbox .pin{cursor:pointer}
+.mapbox .pin circle.dot{fill:var(--chalk);stroke:#111;stroke-width:2}
+.mapbox .pin text{font-family:var(--display);font-weight:700;font-size:14px;fill:var(--chalk);text-transform:uppercase;paint-order:stroke;stroke:#121212;stroke-width:3.5px}
+.mapbox .pin text.sub{font-family:var(--data);font-weight:500;font-size:10.5px;fill:var(--soft);letter-spacing:.04em}
+.mapbox .pin:hover circle.dot,.mapbox .pin.on circle.dot{fill:var(--accent)}
+.mapbox .pin.on text{fill:var(--accent)}
+.mapbox .home-pin circle{fill:var(--accent);stroke:#111;stroke-width:2.5}
+.mapbox .home-pin text{font-family:var(--display);font-weight:900;font-style:italic;font-size:20px;fill:var(--chalk);paint-order:stroke;stroke:#121212;stroke-width:4px}
+.maplist{background:var(--tarmac);border:1px solid var(--line);overflow:hidden}
+.maplist table{break-inside:avoid}
+.maplist table{width:100%;border-collapse:collapse;font-size:14px}
+.maplist th{font-family:var(--data);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);text-align:left;font-weight:500;padding:9px 12px;border-bottom:1px solid var(--line)}
+.maplist td{padding:7px 12px;border-bottom:1px solid var(--line);vertical-align:middle}
+.maplist tr:last-child td{border-bottom:0}
+.maplist tr{cursor:pointer}
+.maplist tr:hover td,.maplist tr.on td{background:var(--kerb)}
+.maplist tr.on .tn{color:var(--accent)}
+.maplist .tn{font-family:var(--display);font-weight:700;font-size:18px;text-transform:uppercase;line-height:1}
+.maplist .tc{display:block;font-size:12px;color:var(--dim)}
+.maplist .num{font-family:var(--data);font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
+.maplist .cnt{font-family:var(--data);font-size:12px;color:var(--dim);text-align:right}
+.mapnote{font-size:12.5px;color:var(--soft);margin:8px 0 0}
+/* Toolbar */
+.toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding-block:2px 10px}
+.toolbar .grp{display:flex;flex-wrap:wrap;gap:6px}
+.toolbar .sep{width:1px;height:22px;background:var(--chalk);opacity:.4;margin-inline:4px}
+.chip-btn{font-family:var(--data);font-size:12px;letter-spacing:.08em;text-transform:uppercase;background:var(--tarmac);color:var(--dim);border:1px solid var(--line);padding:7px 11px;cursor:pointer}
+.chip-btn:hover{color:var(--chalk);border-color:var(--dim)}
+.chip-btn[aria-pressed="true"]{background:var(--chalk);color:#111;border-color:var(--chalk)}
+.chip-btn:focus-visible,a:focus-visible,select:focus-visible{outline:2px solid var(--chalk);outline-offset:2px}
+select.chip-btn{appearance:none;padding-right:26px;background-image:linear-gradient(45deg,transparent 50%,var(--dim) 50%),linear-gradient(135deg,var(--dim) 50%,transparent 50%);background-position:calc(100% - 13px) 50%,calc(100% - 8px) 50%;background-size:5px 5px;background-repeat:no-repeat}
+select.chip-btn.set{background-color:var(--chalk);color:#111}
+.chip-btn .sw{display:inline-block;width:9px;height:9px;margin-right:7px;vertical-align:0}
+.chip-btn[aria-pressed="true"] .sw{outline:1px solid #111}
+select.chip-btn{border-radius:0;-webkit-appearance:none;max-width:200px;text-overflow:ellipsis}
+.toolbar .sels{margin-left:0}
+@media (max-width:600px){
+  .toolbar{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .toolbar .grp{grid-column:1/-1;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:0}
+  .toolbar .grp .chip-btn{padding:9px 4px;font-size:11px;letter-spacing:.05em;line-height:1.15;min-height:42px}
+  .toolbar .grp .chip-btn+.chip-btn{border-left:0}
+  .toolbar .sep{display:none}
+  .toolbar .sels{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-left:0}
+  .toolbar select.chip-btn{max-width:none}
+  .chip-btn .sw{display:block;width:14px;height:4px;margin:0 auto 5px}
+  .toolbar select.chip-btn{width:100%;min-width:0;font-size:16px;letter-spacing:.02em;padding:8px 26px 8px 10px;min-height:42px;text-overflow:ellipsis}
+  .toolbar .share,.toolbar .copied{grid-column:1/-1}
+}
+
+/* Schedule rows */
+.month{display:grid;grid-template-columns:74px 1fr;gap:0 14px;margin-bottom:18px}
+.month h2{margin:0;font-family:var(--display);font-weight:900;font-size:34px;line-height:.9;text-transform:uppercase;writing-mode:vertical-rl;transform:rotate(180deg);justify-self:end;align-self:start;color:var(--accent);letter-spacing:.04em}
+.month h2 em{font-style:normal;color:var(--soft);font-size:.55em}
+.rows{display:grid;gap:6px;min-width:0}
+@media (max-width:560px){.month{grid-template-columns:1fr}.month h2{writing-mode:horizontal-tb;transform:none;justify-self:start;font-size:26px;margin-bottom:6px}}
+.row{display:grid;grid-template-columns:78px 1fr auto;align-items:stretch;background:var(--tarmac);border:1px solid var(--line);position:relative;min-width:0}
+.row::before{content:"";position:absolute;left:-1px;top:-1px;bottom:-1px;width:5px;background:var(--flag,var(--line))}
+.row.day{--flag:var(--accent)}.row.school{--flag:var(--school)}.row.moto{--flag:var(--kart)}
+.row.today{border-color:rgba(77,163,255,.6);background:linear-gradient(90deg,rgba(77,163,255,.16),rgba(77,163,255,0) 45%),var(--tarmac)}
+.date{display:grid;place-content:center;text-align:center;padding:10px 4px 10px 10px;border-right:1px solid var(--line)}
+.date .dow{font-family:var(--data);font-size:11px;letter-spacing:.14em;color:var(--dim);text-transform:uppercase}
+.date .d{font-family:var(--display);font-weight:900;font-size:34px;line-height:.95;font-variant-numeric:tabular-nums}
+.date .d.range{font-size:25px}
+.body{padding:10px 14px;display:grid;gap:5px;min-width:0}
+.track{font-family:var(--display);font-weight:700;font-size:23px;line-height:1;text-transform:uppercase;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+.cfg{font-family:var(--data);font-size:12px;font-weight:600;letter-spacing:.08em;color:#121212;background:var(--chalk);padding:1px 6px}
+.drive{font-family:var(--data);font-size:11.5px;letter-spacing:.06em;color:var(--dim);font-weight:500}
+.sub{display:flex;flex-wrap:wrap;gap:4px 12px;color:var(--dim);font-size:13.5px;align-items:center}
+.sub .org{color:var(--chalk);font-weight:600}
+.type{font-family:var(--data);font-size:11px;letter-spacing:.1em;text-transform:uppercase;padding:2px 7px;border:1px solid var(--line)}
+.type.day{border-color:#2f6399;color:#b5d8ff}.type.school{border-color:#2f8c5c;color:#b0f5d0}.type.moto{border-color:#6a5a9c;color:#d3c7ff}
+.limit{font-family:var(--data);font-size:11.5px;letter-spacing:.04em;color:#111;background:var(--note);padding:2px 7px;font-weight:600}
+.heat{font-family:var(--data);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--heat);display:inline-flex;align-items:center;gap:5px}
+.heat::before{content:"";width:12px;height:9px;background:repeating-linear-gradient(90deg,var(--heat) 0 3px,#5a260f 3px 6px)}
+.right{display:grid;align-content:center;justify-items:end;gap:7px;padding:10px 14px;text-align:right;max-width:210px}
+.price{font-family:var(--data);font-size:14px;font-weight:600;font-variant-numeric:tabular-nums}
+.book{font-family:var(--data);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--chalk);text-decoration:none;border:1px solid var(--chalk);padding:5px 12px;white-space:nowrap}
+.book:hover{background:var(--chalk);color:#111}
+@media (max-width:560px){.row{grid-template-columns:66px 1fr}.right{grid-column:1/-1;grid-template-columns:1fr auto auto;gap:14px;align-items:center;border-top:1px solid var(--line);padding:8px 12px;max-width:none;text-align:left}.right .price{font-size:13px}.track{font-size:20px}}
+.lvl{color:var(--chalk);font-size:13px}
+.lvl::before{content:"◆ ";color:var(--accent);font-size:10px}
+.cal{font-family:var(--data);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);text-decoration:none;white-space:nowrap}
+.cal{position:relative}
+.cal summary{list-style:none;cursor:pointer;padding:4px 2px}
+.cal summary::-webkit-details-marker{display:none}
+.cal summary:hover,.cal[open] summary{color:var(--chalk)}
+.calpop{position:absolute;right:0;top:100%;z-index:5;background:#0b0b0b;border:1px solid var(--chalk);display:grid;min-width:120px}
+.calpop a{color:var(--chalk);text-decoration:none;padding:9px 12px;font-family:var(--data);font-size:12px;letter-spacing:.08em;text-transform:uppercase;text-align:left}
+.calpop a+a{border-top:1px solid var(--line)}
+.calpop a:hover{background:var(--chalk);color:#111}
+.share{display:none}.share.on{display:inline-block}
+.copied{font-family:var(--data);font-size:11.5px;color:var(--accent)}
+details.newbie{background:var(--tarmac);border:1px solid var(--line);margin:0 0 6px}
+details.past .log{border:0;border-top:1px solid var(--line)}
+details.newbie summary{cursor:pointer;list-style:none;padding:14px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+details.newbie summary::-webkit-details-marker{display:none}
+details.newbie summary b{font-family:var(--display);font-weight:900;font-style:italic;font-size:26px;text-transform:uppercase;line-height:1}
+details.newbie summary span{font-family:var(--data);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
+details.newbie summary::after{content:"+";font-family:var(--display);font-size:32px;line-height:1;color:var(--accent)}
+details.newbie[open] summary::after{content:"–"}
+.nb{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1px;background:var(--line);border-top:1px solid var(--line)}
+.nb div{background:var(--tarmac);padding:14px 18px}
+.nb h4{margin:0 0 6px;font-family:var(--display);font-weight:700;font-size:19px;text-transform:uppercase;color:var(--accent)}
+.nb ul{margin:0;padding-left:18px;font-size:14px;color:var(--chalk)}
+.nb li{margin:3px 0}
+.nb p{margin:0;padding:12px 18px;font-size:12.5px;color:var(--dim);background:var(--tarmac);grid-column:1/-1}
+.ftd-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1px;background:var(--line);border-top:1px solid var(--line)}
+.ftd-steps li{background:var(--tarmac)}
+.ftd-steps a{display:flex;align-items:center;gap:10px;padding:12px 14px;color:var(--chalk);text-decoration:none;font-family:var(--display);font-weight:700;font-size:17px;text-transform:uppercase;line-height:1.05;min-height:44px}
+.ftd-steps a:hover{background:var(--kerb)}
+.ftd-steps i{font-style:italic;font-weight:900;font-size:30px;color:var(--accent);line-height:.8}
+.ftd-sec{border-top:1px solid var(--line);padding:14px 18px 4px}
+.ftd h4{margin:0 0 6px;font-family:var(--display);font-weight:700;font-size:19px;text-transform:uppercase;color:var(--accent)}
+.ftd-lede{margin:0 0 10px;color:var(--soft);font-size:14px}
+.ftd-tbl table{width:100%;border-collapse:collapse;font-size:13.5px}
+.ftd-tbl th{font-family:var(--data);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);text-align:left;font-weight:500;padding:8px 10px;border-bottom:1px solid var(--line)}
+.ftd-tbl td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+.ftd-tbl td:first-child b{font-family:var(--display);font-size:18px;text-transform:uppercase;font-weight:700;line-height:1}
+.ftd-tbl td.c{font-family:var(--data);white-space:nowrap;font-variant-numeric:tabular-nums}
+.ftd-tbl .type{white-space:nowrap}
+.ftd-tbl .limit{display:inline-block;margin-top:4px}
+.ftd-wait{margin:10px 0;font-size:13px;color:var(--soft)}
+.ftd .nb{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.ftd-time{margin:0;padding-left:20px;font-size:14px}.ftd-time li{margin:3px 0}
+.ftd-flags{list-style:none;padding-left:0!important}.ftd-flags li{display:flex;gap:8px;align-items:flex-start}
+.ftd-flags i{flex:none;width:16px;height:12px;margin-top:4px;border:1px solid #666}
+.f-g{background:#2fbf4a}.f-y{background:#ffd400}.f-r{background:#e02424}.f-b{background:#000}.f-c{background:conic-gradient(#fff 25%,#000 0 50%,#fff 0 75%,#000 0) 0 0/6px 6px}
+.ftd-src{margin:0;padding:12px 18px;font-size:12.5px;color:var(--dim);border-top:1px solid var(--line)}
+.ftd-src a{color:var(--accent);text-decoration:none;font-family:var(--data);font-size:11px;letter-spacing:.06em;text-transform:uppercase;margin-left:10px;white-space:nowrap}
+@media(max-width:760px){.ftd-steps{grid-template-columns:1fr 1fr}.ftd-steps li:last-child{grid-column:1/-1}}
+@media(max-width:640px){.ftd-tbl thead{display:none}.ftd-tbl tr{display:grid;padding:10px 0;border-bottom:1px solid var(--line)}.ftd-tbl td{border:0;padding:3px 0}.ftd-tbl td:nth-child(2){color:var(--dim);font-size:12.5px}}
+.maplist .facts{display:block;font-size:12px;color:var(--chalk);opacity:.8}
+.maplist .facts a{color:var(--accent);text-decoration:none;margin-left:6px;font-family:var(--data);font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+.empty{color:var(--soft);padding:18px;border:1px dashed #555;text-align:center;font-family:var(--data);font-size:13px}
+
+.alts{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+.alt{background:var(--tarmac);border:1px solid var(--line);padding:12px 14px;display:grid;gap:6px;align-content:start}
+.alt h4{margin:0;font-family:var(--display);font-weight:700;font-size:21px;text-transform:uppercase;line-height:1}
+.alt .org{font-size:12.5px;color:var(--dim)}
+.alt .kv{font-size:13px;color:var(--chalk)}
+.alt .book{justify-self:start;margin-top:4px}
+
+.log{background:var(--tarmac);border:1px solid var(--line);overflow-x:auto}
+.log table{width:100%;border-collapse:collapse;font-size:14px;min-width:560px}
+.log th{font-family:var(--data);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);text-align:left;font-weight:500;padding:10px 14px;border-bottom:1px solid var(--line)}
+.log td{padding:8px 14px;border-bottom:1px solid var(--line);vertical-align:middle}
+.log tr:last-child td{border-bottom:0}
+.log td.d{font-family:var(--data);font-variant-numeric:tabular-nums;white-space:nowrap}
+.log td.t{font-family:var(--display);font-weight:700;font-size:18px;text-transform:uppercase}
+.log td.n{color:var(--dim)}
+.log tr.yr td{background:var(--kerb);font-family:var(--display);font-weight:900;font-style:italic;font-size:20px;padding:4px 14px}
+
+.links{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:6px}
+.links a{color:var(--chalk);text-decoration:none;border:1px solid var(--line);background:var(--tarmac);padding:10px 12px;display:flex;justify-content:space-between;gap:8px;font-size:14px}
+.links a:hover{border-color:var(--chalk)}
+.links a span{color:var(--dim);font-family:var(--data);font-size:11.5px;text-align:right}
+.of-bar{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}
+.of{width:100%;border-collapse:collapse;font-size:13.5px;background:var(--tarmac);border:1px solid var(--line)}
+.of th{font-family:var(--data);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);text-align:left;font-weight:500;padding:9px 10px;border-bottom:1px solid var(--line)}
+.of td{padding:11px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.of tr:last-child td{border-bottom:0}
+.of td:first-child{width:21%}
+.of .onm{font-family:var(--display);font-size:19px;text-transform:uppercase;font-weight:700;line-height:1;text-decoration:none;display:inline-block}
+.of .onm:hover{color:var(--accent)}
+.of .onm::after{content:" \2197";font-size:13px;color:var(--dim)}
+.of .owh{display:block;color:var(--dim);font-family:var(--data);font-size:11.5px;margin-top:5px}
+.of .type{display:inline-block;margin-top:7px;white-space:nowrap}
+.of .limit{display:inline-block;margin-top:5px}
+.of .opr{font-family:var(--data);font-size:12.5px;font-variant-numeric:tabular-nums}
+.of .onp{color:var(--dim);font-style:italic}
+.of-foot{margin:10px 0 0;color:var(--dim);font-size:12.5px}
+@media (max-width:760px){
+  .of,.of tbody,.of tr,.of td{display:block;width:100%!important}
+  .of thead{display:none}
+  .of{background:none;border:0}
+  .of tr{background:var(--tarmac);border:1px solid var(--line);margin-bottom:8px;padding:4px 0}
+  .of td{border:0;padding:6px 14px}
+  .of td:has(>.onp:only-child){display:none}
+  .of td[data-l]::before{content:attr(data-l);display:block;font-family:var(--data);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);margin-bottom:1px}
+}
+
+.sponsor{margin-top:30px;background:var(--tarmac);border:1px dashed #555;padding:18px 18px 20px;display:grid;gap:8px;max-width:560px}
+.sponsor .eyebrow{color:var(--soft)}
+.sponsor h4{margin:0;font-family:var(--display);font-style:italic;font-weight:900;font-size:30px;line-height:.95;text-transform:uppercase}
+.sponsor p{margin:0;color:var(--dim);font-size:14px}
+.sponsor a{justify-self:start;margin-top:4px;display:inline-flex;align-items:center;gap:8px;background:var(--chalk);color:#121212;text-decoration:none;font-family:var(--data);font-size:12px;letter-spacing:.1em;text-transform:uppercase;padding:9px 14px}
+.sponsor a:hover{background:#fff}
+.sponsor .sp-alt{font-size:12.5px;color:var(--dim);margin:2px 0 0}.sponsor .sp-alt a.plain{display:inline;background:none;color:var(--chalk);padding:0;margin:0;font:inherit;letter-spacing:0;text-transform:none;text-decoration:underline;text-underline-offset:3px}
+footer{padding-block:30px 24px;color:var(--soft);font-size:12.5px;font-family:var(--data);letter-spacing:.04em}
+.legend{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:10px}
+.legend.key{font-family:var(--data);font-size:12px;letter-spacing:.04em;color:var(--soft);gap:8px 16px;margin:-4px 0 12px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:14px;height:10px;display:inline-block}
+footer p{margin:6px 0;max-width:80ch}
+footer .cbtn{display:inline-block;margin:6px 0 4px 8px;font-family:var(--data);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--chalk);text-decoration:none;border:1px solid var(--chalk);padding:7px 14px}footer .cbtn:hover{background:var(--chalk);color:#111}
+footer .fixes a{color:var(--chalk);text-underline-offset:3px}footer .fixes a:hover{color:var(--accent)}
+/* Featured */
+.feats{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(250px,1fr);gap:10px;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x mandatory}
+.fcard{scroll-snap-align:start;position:relative;background:var(--tarmac);border:1px solid var(--line);border-top:3px solid var(--chalk);padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;overflow:hidden}
+.fcard::after{content:"";position:absolute;right:-30px;top:-30px;width:110px;height:110px;transform:rotate(18deg);background:conic-gradient(var(--chalk) 25%,transparent 0 50%,var(--chalk) 0 75%,transparent 0) 0 0/22px 22px;opacity:.07;pointer-events:none}
+.fcard .fl{font-family:var(--data);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--chalk)}
+.fcard h4{margin:0;font-family:var(--display);font-weight:900;font-style:italic;font-size:32px;line-height:.92;text-transform:uppercase}
+.fcard .fw{font-family:var(--display);font-weight:700;font-size:19px;text-transform:uppercase;line-height:1}
+.fcard .fm{color:var(--dim);font-size:13.5px}
+.fcard .fd{display:flex;justify-content:space-between;align-items:end;gap:10px;margin-top:auto;padding-top:8px}
+.fcard .fd b{font-family:var(--data);font-size:14px;font-weight:600}
+.fcard .fd span{font-family:var(--data);font-size:12px;color:var(--accent);letter-spacing:.06em;text-transform:uppercase}
+.fcard .forgs{font-size:14px;font-weight:600;color:var(--chalk);line-height:1.3}
+.fcard .book{align-self:flex-start;margin-top:6px}
+.fcard{cursor:pointer}.fcard:hover{border-color:var(--dim);border-top-color:var(--chalk)}
+.fcard .jump{font-family:var(--data);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);margin-left:12px}
+/* Holiday cards (window.FESTIVE in data.js): candy stripe top edge, snowflakes, toy drive line */
+.fcard.fest{border-top:1px solid var(--line);padding-top:18px;background:radial-gradient(120% 80% at 100% 0,rgba(217,58,58,.14),transparent 60%),var(--tarmac)}
+.fcard.fest::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:repeating-linear-gradient(135deg,#d93a3a 0 9px,var(--chalk) 9px 18px)}
+.fcard.fest::after{content:"\2744";background:none;width:auto;height:auto;right:6px;top:10px;font-size:84px;line-height:1;color:var(--chalk);opacity:.13;transform:rotate(14deg)}
+.fcard.fest:hover{border-top-color:var(--dim)}
+.fcard .fsnow{position:absolute;left:58%;top:16px;font-size:22px;color:var(--chalk);opacity:.18;transform:rotate(-10deg);pointer-events:none}
+.fcard .ftoy{font-size:14px;font-weight:600;color:var(--chalk);line-height:1.3}
+.row .featb.fest::before{content:"\2744  "}
+.row.flash{animation:flash 2.2s ease-out}
+@keyframes flash{0%,35%{box-shadow:0 0 0 2px var(--chalk),0 0 28px rgba(242,241,236,.35)}100%{box-shadow:0 0 0 1px rgba(242,241,236,.2),0 0 18px rgba(242,241,236,.1)}}
+.row.feat{border-color:rgba(242,241,236,.55);box-shadow:0 0 0 1px rgba(242,241,236,.2),0 0 18px rgba(242,241,236,.1)}
+.ntag{font-family:var(--data);font-size:11px;font-weight:700;font-style:normal;letter-spacing:.1em;text-transform:uppercase;color:#111;background:var(--accent);padding:2px 6px;line-height:1.2;align-self:center}
+.ntag.upd{background:none;color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.chip-btn.newchip{color:var(--accent);border-color:rgba(77,163,255,.55)}
+.chip-btn.newchip[aria-pressed="true"]{background:var(--accent);color:#111;border-color:var(--accent)}
+#f-new[hidden]{display:none}
+.featb{font-family:var(--display);font-weight:700;font-style:italic;font-size:15px;letter-spacing:.06em;text-transform:uppercase;color:var(--chalk);line-height:1}
+.date .len{font-family:var(--data);font-size:10px;letter-spacing:.12em;color:var(--accent);margin-top:4px;text-transform:uppercase}
+
+@media (prefers-reduced-motion:no-preference){.count{animation:pulse 2.4s ease-in-out infinite}@keyframes pulse{50%{text-shadow:0 0 22px rgba(77,163,255,.35)}}}
+.brand{display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:center}
+.brandtxt{display:grid;gap:8px;min-width:0}
+.logo{width:150px;height:150px;flex:none;filter:drop-shadow(0 6px 14px rgba(0,0,0,.35))}
+@media (max-width:560px){.brand{grid-template-columns:1fr;gap:14px}.logo{width:104px;height:104px}}
+
+/* Contact form */
+dialog.contact{width:min(560px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto;background:var(--tarmac);color:var(--chalk);border:1px solid var(--line);border-top:3px solid var(--accent);padding:0}
+dialog.contact::backdrop{background:rgba(0,0,0,.72)}
+.cf{display:grid;gap:12px;padding:20px 20px 22px}
+.cf-h{display:flex;justify-content:space-between;align-items:start;gap:12px}
+.cf-h h4{margin:0;font-family:var(--display);font-weight:900;font-style:italic;font-size:32px;line-height:.95;text-transform:uppercase}
+.cf-x{background:none;border:0;color:var(--dim);font-size:28px;line-height:1;cursor:pointer;padding:0 4px}.cf-x:hover{color:var(--chalk)}
+.cf-topic{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line)}
+.cf-topic label{position:relative;text-align:center;font-family:var(--data);font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:10px 4px;cursor:pointer;color:var(--dim)}
+.cf-topic label+label{border-left:1px solid var(--line)}
+.cf-topic input{position:absolute;opacity:0;pointer-events:none}
+.cf-topic label:has(input:checked){background:var(--accent);color:#111;font-weight:600}
+.cf-topic label:has(input:focus-visible){outline:2px solid var(--accent);outline-offset:2px}
+.cf-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media (max-width:520px){.cf-row{grid-template-columns:1fr}}
+.cf label.f{display:grid;gap:4px;font-family:var(--data);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
+.cf input.t,.cf textarea{font:16px var(--body);color:var(--chalk);background:var(--asphalt);border:1px solid var(--line);padding:9px 10px;width:100%;border-radius:0}
+.cf input.t:focus,.cf textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.cf textarea{min-height:110px;resize:vertical}
+.cf .grp[hidden]{display:none}
+.cf-send{justify-self:start;font-family:var(--data);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;background:var(--accent);color:#111;border:0;padding:11px 18px;cursor:pointer}
+.cf-send:hover{background:#86c1ff}.cf-send:disabled{opacity:.5;cursor:wait}
+.cf-note{font-size:12.5px;color:var(--dim);margin:0}
+.cf-msg{font-family:var(--data);font-size:13px;margin:0}.cf-msg.ok{color:var(--accent)}.cf-msg.err{color:var(--heat)}
+.cf .hp{position:absolute;left:-9999px}
+
+/* ---- Section bar ---- */
+.snav{position:sticky;top:0;z-index:20;background:rgba(11,11,11,.96);border-bottom:2px solid var(--accent);padding-top:env(safe-area-inset-top,0px);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.snav:not(.on) .home{display:none}
+@media (max-width:600px){.snav:not(.on) select,.snav:not(.on) .top{display:none}.snav:not(.on) .links2{-webkit-mask-image:none;mask-image:none;justify-content:space-between}.snav:not(.on) .links2 a{padding:0 2px;font-size:11px;letter-spacing:.03em}}
+@media (prefers-reduced-motion:reduce){.snav{transition:none}}
+.snav .in{max-width:1040px;margin:0 auto;display:flex;align-items:center;gap:10px;height:50px;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.snav .home{flex:none;display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--chalk);font-family:var(--display);font-weight:900;font-style:italic;font-size:20px;text-transform:uppercase;line-height:1;white-space:nowrap}
+.snav .home i{width:22px;height:22px;border-radius:50%;background:conic-gradient(var(--accent) 0 25%,#111 0 50%,var(--accent) 0 75%,#111 0) 0 0/8px 8px;border:2px solid var(--chalk);flex:none}
+.snav .home b{color:var(--accent);font-weight:900}
+.snav .links2{flex:1;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;min-width:0;justify-content:center}
+.snav .links2::-webkit-scrollbar{display:none}
+.snav .links2 a{flex:none;font-family:var(--data);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);text-decoration:none;padding:0 11px;height:50px;display:flex;align-items:center;border-bottom:3px solid transparent;margin-bottom:-2px}
+.snav .links2 a:hover{color:var(--chalk)}
+.snav .links2 a.cur{color:var(--accent);border-bottom-color:var(--accent)}
+.snav select{flex:none;font-family:var(--data);font-size:12px;letter-spacing:.08em;text-transform:uppercase;background:var(--tarmac);color:var(--chalk);border:1px solid var(--line);border-radius:0;height:34px;padding:0 26px 0 10px;-webkit-appearance:none;appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--dim) 50%),linear-gradient(135deg,var(--dim) 50%,transparent 50%);background-position:calc(100% - 13px) 50%,calc(100% - 8px) 50%;background-size:5px 5px;background-repeat:no-repeat;cursor:pointer}
+.snav .top{flex:none;width:34px;height:34px;display:grid;place-items:center;border:1px solid var(--line);color:var(--chalk);text-decoration:none;font-size:15px;background:var(--tarmac)}
+.snav .top:hover,.snav select:hover{border-color:var(--chalk)}
+@media (max-width:900px){.snav .home span{display:none}.snav .links2{justify-content:flex-start}}
+@media (max-width:600px){
+  .snav .in{gap:6px;height:46px}
+  .snav .home{display:none}
+  .snav .links2 a{padding:0 9px;font-size:11.5px;letter-spacing:.06em;height:46px}
+  .snav select{font-size:11.5px;padding:0 22px 0 8px;max-width:96px;height:32px;background-position:calc(100% - 11px) 50%,calc(100% - 6px) 50%}
+  .snav .top{width:32px;height:32px}
+  .snav .links2{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
+}
+/* ---- Phone: tighter schedule rows ---- */
+@media (max-width:560px){
+  .row{grid-template-columns:62px 1fr;grid-template-rows:auto auto}
+  .row .date{grid-row:1/3;padding:8px 2px 8px 8px}
+  .body{padding:9px 12px 4px;gap:4px}
+  .right{grid-column:2;border-top:0;padding:2px 12px 10px;gap:12px;grid-template-columns:1fr auto auto}
+  .right .book{padding:4px 10px;font-size:11.5px}
+  .sub{gap:3px 10px;font-size:13px}
+}
+/* ---- Phone: organizer cards open on tap ---- */
+.otog{display:none}
+@media (max-width:760px){
+  .of tr{padding:0}
+  .of td:first-child{position:relative;padding:12px 14px}
+  .otog{display:block;position:absolute;inset:0;background:none;border:0;cursor:pointer;color:var(--dim);font-family:var(--data);font-size:11px;letter-spacing:.1em;text-transform:uppercase;text-align:right;padding:14px 14px 0 0}
+  .otog::after{content:"Details \25BE"}
+  .of tr.open .otog::after{content:"Close \25B4"}
+  .of .onm{position:relative;z-index:1}
+  .of .owh{padding-right:84px}
+  .of tr:not(.open) td:not(:first-child){display:none}
+  .of tr.open td:first-child{border-bottom:1px solid var(--line)}
+  .of tr.open td:last-child{padding-bottom:12px}
+}
+
+/* Get the app */
+.getapp{justify-self:start;display:inline-flex;align-items:center;gap:8px;margin-top:6px;font-family:var(--data);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--chalk);background:transparent;border:1px solid var(--accent);padding:8px 14px;cursor:pointer}
+.getapp svg{width:14px;height:14px;color:var(--accent)}
+.getapp:hover{background:var(--accent);color:#111}.getapp:hover svg{color:#111}
+.getapp[hidden]{display:none}
+.linkbtn{background:none;border:0;padding:0;color:var(--accent);font:inherit;text-decoration:underline;cursor:pointer}
+.appbtns{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}.appbtns .getapp{margin-top:0}
+.al label.ck{display:flex;align-items:center;gap:10px;font-size:15px;padding:10px 12px;border:1px solid var(--line);cursor:pointer}
+.al label.ck input{width:18px;height:18px;accent-color:#4da3ff}
+.al .row2{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.al .off{background:none;border:0;color:var(--dim);text-decoration:underline;cursor:pointer;font:inherit;font-size:13px;padding:0}
+.al[hidden]{display:none}
+.appbar{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px));z-index:30;background:var(--tarmac);border:1px solid var(--line);border-top:3px solid var(--accent);padding:12px 40px 12px 14px;display:flex;align-items:center;gap:12px;box-shadow:0 10px 30px rgba(0,0,0,.6);font-size:14px;max-width:520px;margin:0 auto}
+.appbar[hidden]{display:none}
+.appbar img{width:40px;height:40px;flex:none}
+.appbar b{display:block;font-family:var(--display);font-weight:900;font-style:italic;font-size:19px;text-transform:uppercase;line-height:1}
+.appbar .sh{display:inline-block;width:15px;height:15px;vertical-align:-2px;color:var(--accent)}
+.appbar .x{position:absolute;right:6px;top:6px;background:none;border:0;color:var(--dim);font-size:24px;line-height:1;cursor:pointer;padding:2px 6px}
+.ai{display:grid;gap:12px;padding:20px 20px 22px}
+.ai ol[hidden]{display:none}
+.ai ol{margin:0;padding-left:20px;display:grid;gap:8px;font-size:15px}
+.ai .sh{display:inline-block;width:16px;height:16px;vertical-align:-3px;color:var(--accent)}
+.ai p{margin:0;color:var(--dim);font-size:13px}
+.ai .tabs{display:grid;grid-template-columns:1fr 1fr 1fr;border:1px solid var(--line)}
+.ai .tabs button{font-family:var(--data);font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:10px 4px;background:none;border:0;color:var(--dim);cursor:pointer}
+.ai .tabs button+button{border-left:1px solid var(--line)}
+.ai .tabs button[aria-pressed="true"]{background:var(--accent);color:#111;font-weight:600}
+</style>
+</head>
+<body>
+<div class="checker"></div>
+<nav class="snav" id="snav" aria-label="Sections">
+  <div class="in">
+    <a class="home" href="#" data-top><i></i><span>Chapel Hill <b>Track Days</b></span></a>
+    <div class="links2" id="snav-links">
+      <a href="#ftd" data-s="ftd">Beginners</a>
+      <a href="#map" data-s="map">Map</a>
+      <a href="#schedule-block" data-s="schedule-block">Schedule</a>
+      <a href="#orgs-block" data-s="orgs-block">Organizers</a>
+      <a href="mailto:events@phoenixtrackdays.com?subject=Chapel%20Hill%20track%20days" data-contact="other">Contact</a>
+    </div>
+    <select id="snav-month" aria-label="Jump to month"></select>
+    <a class="top" href="#" data-top aria-label="Back to top">&uarr;</a>
+  </div>
+</nav>
+<header>
+  <div class="wrap brand">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="-210 -210 420 420" class="logo" role="img" aria-label="Chapel Hill Track Days pine tree logo"><circle r="200" fill="#121212"/><circle r="190" fill="none" stroke="#f2f1ec" stroke-width="4"/><clipPath id="scIn"><circle r="128"/></clipPath><g clip-path="url(#scIn)"><rect x="-130" y="-130" width="260" height="260" fill="#f2f1ec"/><clipPath id="scs"><circle cx="0" cy="-6" r="96"/></clipPath><g clip-path="url(#scs)"><circle cx="0" cy="-6" r="96" fill="#4da3ff"/><rect x="-96" y="2" width="192" height="3" fill="#f2f1ec"/><rect x="-96" y="18" width="192" height="5" fill="#f2f1ec"/><rect x="-96" y="38" width="192" height="7" fill="#f2f1ec"/><rect x="-96" y="62" width="192" height="9" fill="#f2f1ec"/><rect x="-96" y="90" width="192" height="11" fill="#f2f1ec"/><rect x="-96" y="122" width="192" height="13" fill="#f2f1ec"/></g><path d="M-130 100 Q0 74 130 100 V130 H-130Z" fill="#121212"/><g transform="translate(0,96) scale(0.9) skewX(-8)" fill="#121212"><path d="M-7 0 L-5 -170 L5 -170 L7 0Z"/><path d="M0 -222 L26 -176 L12 -180 L44 -132 L20 -138 L62 -80 L18 -92 L0 -86 L-18 -92 L-62 -80 L-20 -138 L-44 -132 L-12 -180 L-26 -176Z"/></g><g transform="translate(-68,96) scale(0.52) skewX(-8)" fill="#121212"><path d="M-7 0 L-5 -170 L5 -170 L7 0Z"/><path d="M0 -222 L26 -176 L12 -180 L44 -132 L20 -138 L62 -80 L18 -92 L0 -86 L-18 -92 L-62 -80 L-20 -138 L-44 -132 L-12 -180 L-26 -176Z"/></g><g transform="translate(70,96) scale(0.6) skewX(-8)" fill="#121212"><path d="M-7 0 L-5 -170 L5 -170 L7 0Z"/><path d="M0 -222 L26 -176 L12 -180 L44 -132 L20 -138 L62 -80 L18 -92 L0 -86 L-18 -92 L-62 -80 L-20 -138 L-44 -132 L-12 -180 L-26 -176Z"/></g></g><defs><path id="scTop" d="M -152 0 A 152 152 0 0 1 152 0"/><path id="scBot" d="M -166 0 A 166 166 0 0 0 166 0"/></defs><text font-family="Saira Extra Condensed" font-weight="900" font-size="40" letter-spacing="5" fill="#f2f1ec"><textPath href="#scTop" startOffset="50%" text-anchor="middle">CHAPEL HILL</textPath></text><text font-family="Chakra Petch" font-weight="600" font-size="22" letter-spacing="8" fill="#f2f1ec"><textPath href="#scBot" startOffset="50%" text-anchor="middle">TRACK DAYS · NC</textPath></text></svg>
+    <div class="brandtxt">
+    <div class="eyebrow">Within 6 hours of Chapel Hill, NC</div>
+    <h1>Chapel Hill Area <span>Motorcycle</span> Track Days</h1>
+    <p class="lede">Every public motorcycle track day and school we can find at tracks within a 6 hour drive of Chapel Hill. Tap Book to register directly with the organizer.</p>
+    <div class="appbtns">
+      <button class="getapp" id="getapp" type="button" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg>Get the app</button>
+    </div>
+  </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <div class="next" id="next"></div>
+    <div class="stats" id="stats"></div>
+  </div>
+
+  <details class="newbie ftd" id="ftd">
+    <summary><div><b>First track day?</b><br><span>Where to start, gear, bike prep, the day, flags</span></div></summary>
+
+    <ol class="ftd-steps">
+      <li><a href="#ftd-start"><i>1</i>Pick a beginner day</a></li>
+      <li><a href="#ftd-gear"><i>2</i>Get the right gear</a></li>
+      <li><a href="#ftd-bike"><i>3</i>Prep the bike</a></li>
+      <li><a href="#ftd-day"><i>4</i>Arrive, tech, rider meeting</a></li>
+      <li><a href="#ftd-flags"><i>5</i>Ride your own pace</a></li>
+    </ol>
+
+    <div class="ftd-sec" id="ftd-start">
+      <h4>Where first timers start</h4>
+      <p class="ftd-lede">Book the beginner option even if you've ridden the street for years. Coaches can move you up during the day.</p>
+      <div class="ftd-tbl">
+      <table class="stack">
+        <thead><tr><th>Organizer</th><th>Tracks</th><th>Sign up for</th><th>Cost</th><th>Good to know</th></tr></thead>
+        <tbody>
+          <tr><td><b>N2 Track Days</b></td><td>VIR, NCBike, CMP, Summit Point, Roebling, Road Atlanta</td><td><span class="type day">Intro or Novice</span></td><td class="c">Intro free<br>Days vary</td><td>Intro is a classroom session plus two 20 minute morning rides, usually limited to 5 riders a day and one time only. Novice adds classroom and small groups with a control rider.</td></tr>
+          <tr><td><b>Evolve GT</b></td><td>NCBike, CMP, Summit Point</td><td><span class="type day">E1 with GT1</span></td><td class="c">From $195</td><td>GT1 is the mandatory first timer class. The first E1 rotation is two coach led laps with no passing. Suit, boot and glove rentals are limited, so reserve 10 or more days ahead.</td></tr>
+          <tr><td><b>Precision Track Days</b></td><td>CMP, VIR, Roebling, Road Atlanta, AMP</td><td><span class="type day">New rider group</span></td><td class="c">$225 to $299</td><td>Everyone new signs up for Novice, including experienced street riders. Group coaching is free; an all day 1 on 1 coach costs extra.</td></tr>
+          <tr><td><b>PRE</b></td><td>VIR, CMP, Road Atlanta</td><td><span class="type day">Novice</span></td><td class="c">$250 to $335</td><td>You should already be a proficient street rider. Booking more than 10 days ahead saves $30 a day.</td></tr>
+          <tr><td><b>California Superbike School</b></td><td>VIR</td><td><span class="type school">One day school</span></td><td class="c">From $675 own bike<br>$875 on theirs</td><td>The most structured option. Everyone starts at Level 1. Not for brand new riders.</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </div>
+
+    <div class="nb">
+      <div id="ftd-gear"><h4>Gear</h4><ul>
+        <li><b>Helmet:</b> full face, undamaged, DOT or Snell. Precision wants it 5 years old or newer. PRE and Evolve GT ban modular (flip up) helmets.</li>
+        <li><b>Suit:</b> leather, one piece or two piece zipped together all the way around. No mesh, and no textile at PRE.</li>
+        <li><b>Gloves:</b> gauntlet style, covering the wrist.</li>
+        <li><b>Boots:</b> motorcycle boots, over the ankle.</li>
+        <li><b>Back protector:</b> strongly recommended. Precision requires back and front protectors in Group A.</li>
+      </ul></div>
+      <div id="ftd-bike"><h4>Bike prep</h4><ul>
+        <li><b>Tires:</b> PRE and Precision want at least 50% life left.</li>
+        <li><b>Tape:</b> cover or remove lights and mirrors. Precision also wants the plate and wheel weights done.</li>
+        <li><b>Coolant:</b> novices can run regular coolant. Faster groups can't, and rules differ: N2 Advanced wants water and doesn't allow Engine Ice, while Precision A and B do allow it.</li>
+        <li><b>Tech checks:</b> no leaks, throttle snaps shut, kill switch works, chain and brakes in good shape.</li>
+        <li><b>Safety wire</b> is recommended for novices and required in the fastest groups at PRE, Precision and Evolve GT.</li>
+      </ul></div>
+      <div id="ftd-day"><h4>How the day runs</h4><ol class="ftd-time">
+        <li><b>7 AM:</b> gates, registration and tech open at most days. Bring the bike and your gear to tech early.</li>
+        <li><b>8 AM:</b> tech closes at Evolve GT and PRE, so don't cut it close.</li>
+        <li><b>Rider meeting:</b> mandatory.</li>
+        <li><b>9 AM:</b> track goes hot. Groups rotate about every 20 minutes.</li>
+        <li><b>Midday:</b> lunch, about an hour.</li>
+        <li><b>5 PM:</b> done.</li>
+      </ol></div>
+      <div id="ftd-flags"><h4>Flags</h4><ul class="ftd-flags">
+        <li><i class="f-g"></i><span><b>Green:</b> track is open.</span></li>
+        <li><i class="f-y"></i><span><b>Yellow:</b> trouble ahead. Roll off, no passing.</span></li>
+        <li><i class="f-r"></i><span><b>Red:</b> session stopped. Hand up, slow down, follow the instructions from the rider meeting.</span></li>
+        <li><i class="f-b"></i><span><b>Black:</b> pointed at you (if unsure, assume it is). Hand up, get off the line, pit in.</span></li>
+        <li><i class="f-c"></i><span><b>Checkered:</b> session over. Finish the lap at an easy pace and pit in.</span></li>
+      </ul><p style="padding:8px 0 0;background:none">Flag rules vary a little by organizer. The rider meeting has the final word.</p></div>
+      <div><h4>What to bring</h4><ul>
+        <li>Canopy with weights, chairs, cooler, lots of water and electrolytes, snacks.</li>
+        <li>Fuel, stands, basic tools, tire gauge, painter's and duct tape, zip ties.</li>
+        <li>Rain gear. Most days run rain or shine.</li>
+        <li>ID, health insurance card, cash, sunscreen. And the bike key.</li>
+        <li>June to August: heat and humidity add up. Drink before you're thirsty.</li>
+      </ul></div>
+      <div><h4>Before you book</h4><ul>
+        <li><b>Rain:</b> N2 gives full credit only if the day is called before anyone rides. Precision gives none unless the track closes.</li>
+        <li><b>Cancelling:</b> cutoffs run from 11 days (PRE) to 30 (N2 and Precision) for money back. See Organizers below.</li>
+        <li><b>Cameras:</b> bike mounted and tethered. PRE and Evolve GT don't allow them on helmets.</li>
+        <li><b>Age:</b> 16 and up at PRE, 14 and up at Precision, with a parent there.</li>
+      </ul></div>
+    </div>
+    <p class="ftd-src">Checked Dec 24, 2026 against each organizer's pages. Rules change; read the event page before you go.
+      <a href="https://www.n2td.org/faq/" target="_blank" rel="noopener">N2</a>
+      <a href="https://evolvegt.com/manual/" target="_blank" rel="noopener">Evolve GT</a>
+      <a href="https://precisiontrackday.org/motorcycle-requirements/" target="_blank" rel="noopener">Precision</a>
+      <a href="https://ridepre.com/policies/" target="_blank" rel="noopener">PRE</a>
+      <a href="https://superbikeschool.com/schedule/" target="_blank" rel="noopener">Superbike School</a></p>
+  </details>
+
+  <section class="block" id="feat-block">
+    <div class="block-h"><h3>Featured Events</h3><p>Special weekends worth planning around</p></div>
+    <div class="feats" id="feats"></div>
+  </section>
+
+  <section class="block" id="map">
+    <div class="block-h"><h3>The Map</h3><p>Chapel Hill at center. Rings are straight line miles; drive times are approximate.</p></div>
+    <div class="mapgrid">
+      <div class="mapbox" id="mapsvg"></div>
+      <div class="maplist" id="maplist"></div>
+    </div>
+    <p class="mapnote">Tap a track on the map or in the list to filter the schedule. Tap it again to clear.</p>
+  </section>
+
+  <section class="block" id="schedule-block">
+    <div class="block-h"><h3>Next 12 Months</h3><p id="range"></p></div>
+    <div class="legend key">
+      <span><b class="ntag">New</b> <b class="ntag upd">Updated</b> Added or changed in the last 7 days</span>
+      <span><i style="background:repeating-linear-gradient(90deg,var(--heat) 0 3px,#5a260f 3px 6px)"></i>Summer heat, Jun to Aug</span>
+    </div>
+
+    <div class="toolbar" role="toolbar" aria-label="Filter schedule">
+      <div class="grp" id="f-new" hidden><button class="chip-btn newchip" aria-pressed="false" title="Dates added or changed in the last 7 days"></button></div>
+      <div class="grp" id="f-type">
+        <button class="chip-btn" data-v="all" aria-pressed="true">All</button>
+        <button class="chip-btn" data-v="day" aria-pressed="false"><i class="sw" style="background:var(--accent)"></i>Track days</button>
+        <button class="chip-btn" data-v="school" aria-pressed="false"><i class="sw" style="background:var(--school)"></i>Schools</button>
+      </div>
+      <div class="sep"></div>
+      <div class="grp" id="f-drive">
+        <button class="chip-btn" data-v="all" aria-pressed="true">Any drive</button>
+        <button class="chip-btn" data-v="2" aria-pressed="false">Up to 2 hr</button>
+        <button class="chip-btn" data-v="3" aria-pressed="false">Up to 3 hr</button>
+      </div>
+      <div class="grp sels">
+      <select class="chip-btn" id="f-track" aria-label="Track"></select>
+      <select class="chip-btn" id="f-org" aria-label="Organizer"></select>
+      </div>
+      <button class="chip-btn share" id="share">Copy link to this track</button><span class="copied" id="copied" aria-live="polite"></span>
+    </div>
+    <div id="schedule"></div>
+  </section>
+
+  <section class="block">
+    <details class="newbie past">
+      <summary><div><b>Last 6 Months</b><br><span id="pastcount">Recent events, for reference on what runs when</span></div></summary>
+      <div class="log" id="past"></div>
+    </details>
+  </section>
+
+  <section class="block" id="orgs-block">
+    <div class="block-h"><h3>Organizers</h3><p>How each one runs its days, from their own pages</p></div>
+    <div class="of-bar" id="of-type">
+      <button class="chip-btn" data-v="all" aria-pressed="true">All</button>
+      <button class="chip-btn" data-v="day" aria-pressed="false"><i class="sw" style="background:var(--accent)"></i>Track days</button>
+      <button class="chip-btn" data-v="school" aria-pressed="false"><i class="sw" style="background:var(--school)"></i>Schools</button>
+    </div>
+    <div id="orgs"></div>
+    <p class="of-foot" id="of-foot"></p>
+  </section>
+
+  <aside class="sponsor" aria-label="Sponsor this page">
+    <div class="eyebrow">Supported by</div>
+    <h4>Your shop here</h4>
+    <p>Reach Chapel Hill area track riders every time they check the schedule. Dealers, tire, suspension and trackside services welcome.</p>
+    <a href="mailto:sponsor@phoenixtrackdays.com?subject=Sponsor%20Chapel%20Hill%20track%20days" data-contact="sponsor">Sponsor this page</a>
+  </aside>
+
+  <footer>
+    <p>Compiled from organizer websites and calendars. Dates, prices and track configs change: always confirm with the organizer before you book or drive.</p>
+    <p class="fixes">Run track days, spotted a missing event or a wrong date, or want to sponsor? <a class="cbtn" href="mailto:events@phoenixtrackdays.com?subject=Chapel%20Hill%20track%20days" data-contact="event">Contact</a></p>
+    <p>Subscribe to every date in Apple Calendar, Google or Outlook: <a href="webcal://phoenixtrackdays.com/chapelhill/calendar.ics" style="color:var(--chalk)">webcal://phoenixtrackdays.com/chapelhill/calendar.ics</a></p>
+    <p>Riding out west? See <a href="/" style="color:var(--chalk)">Phoenix Area Track Days</a>.</p>
+    <p id="updated"></p>
+  </footer>
+</main>
+<div class="checker thin"></div>
+
+<script src="/chapelhill/data.js?v=1"></script>
+<script>
+const T = window.TRACKS, EV = window.EVENTS || [], RULES = window.BIKE_RULES || {}, LV = window.LEVELS || {};
+const SHARE_BASE = "https://phoenixtrackdays.com/chapelhill/";
+const ymd = d => `${d.getFullYear()}${String(d.getMonth()+1).padStart(2,"0")}${String(d.getDate()).padStart(2,"0")}`;
+function evId(e){ let s = [e.d, e.t, e.org, e.cfg || ""].join("|"), h = 0; for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) >>> 0; return e.d + "-" + e.t + "-" + h.toString(36); }
+function ocal(e){
+  const tr = T[e.t], s = parse(e.d), en = parse(e.e || e.d); en.setDate(en.getDate()+1);
+  const iso = d => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+  const title = `${tr.name}${e.cfg ? " " + e.cfg : ""}: ${e.org}`;
+  const body = [e.price, e.note, RULES[e.org], e.url || tr.site].filter(Boolean).join("\n");
+  return "https://outlook.live.com/calendar/0/deeplink/compose?path=/calendar/action/compose&rru=addevent&allday=true&subject=" + encodeURIComponent(title) + "&startdt=" + iso(s) + "&enddt=" + iso(en) + "&location=" + encodeURIComponent(tr.name + ", " + tr.city) + "&body=" + encodeURIComponent(body);
+}
+function gcal(e){
+  const tr = T[e.t], s = parse(e.d), en = parse(e.e || e.d); en.setDate(en.getDate()+1);
+  const title = `${tr.name}${e.cfg ? " " + e.cfg : ""}: ${e.org}`;
+  const details = [e.price, e.note, RULES[e.org], e.url || tr.site].filter(Boolean).join("\n");
+  return "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + encodeURIComponent(title) + "&dates=" + ymd(s) + "/" + ymd(en) + "&location=" + encodeURIComponent(tr.name + ", " + tr.city) + "&details=" + encodeURIComponent(details);
+}
+const MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const DOW = ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
+const parse = s => { const [y,m,d] = s.split("-").map(Number); return new Date(y, m-1, d); };
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const todayET = () => parse(new Intl.DateTimeFormat("en-CA",{timeZone:"America/New_York",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date()));
+const TODAY = todayET();
+const addMonths = (d, n) => new Date(d.getFullYear(), d.getMonth()+n, d.getDate());
+const END = addMonths(TODAY, 12), START = addMonths(TODAY, -6);
+const endOf = e => parse(e.e || e.d);
+const fmtD = d => `${DOW[d.getDay()]} ${MONTHS[d.getMonth()]} ${d.getDate()}`;
+const fmtHr = h => h < 1 ? Math.round(h*60) + " min" : (Math.round(h*4)/4).toString().replace(".25","¼").replace(".5","½").replace(".75","¾") + " hr";
+const isHeat = e => { const m = parse(e.d).getMonth(); return m >= 5 && m <= 7; };
+EV.sort((a,b) => parse(a.d) - parse(b.d) || T[a.t].hr - T[b.t].hr);
+
+const upcoming = EV.filter(e => endOf(e) >= TODAY && parse(e.d) <= END);
+const past = EV.filter(e => endOf(e) < TODAY && parse(e.d) >= START).reverse();
+const TYPE = { day: "Track day", school: "School", moto: "Kart track" };
+
+const state = { type: "all", drive: "all", track: "all", org: "all", fresh: false };
+// NEW / UPDATED tags: data.js stamps added / changed dates (stamp.js in the daily refresh); show them for 7 days
+const freshOf = e => { const ago = x => x ? Math.round((TODAY - parse(x)) / 86400000) : 99;
+  return ago(e.added) >= -1 && ago(e.added) < 7 ? "new" : ago(e.changed) >= -1 && ago(e.changed) < 7 ? "upd" : ""; };
+const freshTag = e => { const f = freshOf(e); return f === "new" ? `<span class="ntag">New</span>` : f === "upd" ? `<span class="ntag upd">Updated</span>` : ""; };
+try { const s = JSON.parse(localStorage.getItem("ch-td-f") || "{}"); if (s.type) state.type = s.type; if (s.drive) state.drive = s.drive; } catch(e) {}
+const save = () => { try { localStorage.setItem("ch-td-f", JSON.stringify({type: state.type, drive: state.drive})); } catch(e) {} };
+
+/* ---------- Hero ---------- */
+function renderHero(){
+  const n = upcoming[0], el = document.getElementById("next");
+  if (n) {
+    const d = parse(n.d), days = Math.round((d - TODAY)/86400000), tr = T[n.t];
+    const live = days <= 0;
+    const btn = e => `<button type="button" class="book hjump" data-k="${esc(e.d + "|" + e.t)}" data-o="${esc(e.org)}">Details <span aria-hidden="true">↓</span></button>`;
+    const nm = e => `${esc(T[e.t].name)}${e.cfg ? " " + esc(e.cfg) : ""}`;
+    const list = arr => `<div class="nxl">${arr.map(e => `<div class="nxr"><div><div class="nxn">${nm(e)}</div><div class="nxm">${esc(e.org)} · ${fmtHr(T[e.t].hr)}</div></div>${btn(e)}</div>`).join("")}</div>`;
+    if (live) {
+      const now = upcoming.filter(e => parse(e.d) <= TODAY);
+      el.innerHTML = `<div class="label"><i></i>On track today${now.length > 1 ? ` · ${now.length} events` : ""}</div><div class="nxbody">` + (now.length === 1
+        ? `<div class="what big">${nm(now[0])}</div><div class="mrow"><div class="meta">${esc(now[0].org)} · ${TYPE[now[0].type]} · ${fmtHr(T[now[0].t].hr)} from Chapel Hill</div>${btn(now[0])}</div>`
+        : list(now)) + `</div>`;
+    } else {
+      const same = upcoming.filter(e => e.d === n.d);
+      const cnt = `<div class="count">${days}<small>${days === 1 ? "DAY" : "DAYS"}</small></div>`;
+      el.innerHTML = `<div class="label"><i></i>Next up${same.length > 1 ? ` · ${fmtD(d)} · ${same.length} events` : ""}</div><div class="nxbody">` + (same.length === 1
+        ? `${cnt}<div class="what">${nm(n)}</div><div class="mrow"><div class="meta">${fmtD(d)} · ${esc(n.org)} · ${fmtHr(tr.hr)} from Chapel Hill</div>${btn(n)}</div>`
+        : `<div class="nxsplit">${cnt}${list(same)}</div>`) + `</div>`;
+    }
+    el.querySelectorAll(".hjump").forEach(b => b.addEventListener("click", () => jumpTo(b.dataset.k, b.dataset.o)));
+  } else el.innerHTML = `<div class="label"><i></i>Next up</div><div class="what">No dates posted yet</div>`;
+  const thisMonth = upcoming.filter(e => { const d = parse(e.d); return d.getMonth() === TODAY.getMonth() && d.getFullYear() === TODAY.getFullYear(); }).length
+    + upcoming.filter(e => { const d = parse(e.d); return d.getMonth() === (TODAY.getMonth()+1)%12; }).length * 0;
+  const next90 = upcoming.filter(e => parse(e.d) - TODAY <= 90*86400000).length;
+  document.getElementById("stats").innerHTML = `
+    <a class="stat g" href="#schedule-block" data-go="all"><b>${upcoming.length}</b><span>Events next 12 mo</span></a>
+    <a class="stat y" href="#schedule-block" data-go="all"><b>${next90}</b><span>Next 90 days</span></a>
+    <a class="stat" href="#map"><b>${Object.keys(T).length}</b><span>Tracks in range</span></a>
+    <a class="stat" href="#orgs-block"><b>${new Set(EV.map(e => e.org)).size}</b><span>Organizers</span></a>`;
+  document.querySelectorAll("#stats .stat").forEach(a => a.addEventListener("click", ev => {
+    ev.preventDefault();
+    if (a.dataset.go === "all" && (state.type !== "all" || state.drive !== "all" || state.track !== "all" || state.org !== "all" || state.fresh)) { state.type = "all"; state.drive = "all"; state.track = "all"; state.org = "all"; state.fresh = false; syncAll(); }
+    document.querySelector(a.getAttribute("href")).scrollIntoView({ behavior: "smooth", block: "start" });
+  }));
+}
+
+/* ---------- Featured ---------- */
+// Featured events: window.FEATURED in data.js lists event names; an event is featured when its note starts with one of them.
+const FEATURED = window.FEATURED || ["Trackday Massacre", "MOTOFest"];
+const FESTIVE = window.FESTIVE || [];
+EV.forEach(e => { if (!e.feat) { const f = FEATURED.find(n => (e.note || "").startsWith(n)); if (f) e.feat = f; } });
+// All organizers of a featured event: the main org plus any named right after its name, e.g. "MOTOFest with Apex Assassins".
+const orgsOf = e => { if (!e._orgs) { const m = e.feat && (e.note || "").startsWith(e.feat) && e.note.slice(e.feat.length).match(/\bwith (.+?)(?:[.;]|$)/), co = m ? m[1].split(/,\s*(?:and\s+)?|\s+and\s+|\s*&\s*/).map(x => x.trim()).filter(Boolean) : [];
+  e._orgs = [e.org, ...co.filter(o => o !== e.org)]; } return e._orgs; };
+const andList = a => a.length < 2 ? (a[0] || "") : a.slice(0, -1).join(", ") + " and " + a[a.length - 1];
+const noteShown = e => { if (!e.note) return ""; if (!e.feat || !e.note.startsWith(e.feat)) return e.note;
+  return e.note.slice(e.feat.length).replace(/^\s*with .+?(?:[.;]|$)/, "").replace(/^[\s.,;]+/, ""); };
+const tag = u => { try { const x = new URL(u); if (!/^https?:$/.test(x.protocol)) return u; x.searchParams.set("utm_source", "phoenixtrackdays"); x.searchParams.set("utm_medium", "referral"); return x.toString(); } catch (_) { return u; } };
+document.addEventListener("click", ev => { const a = ev.target.closest("a[data-gc]"); if (!a || !window.goatcounter || !window.goatcounter.count) return;
+  let path, title; const kind = a.dataset.gc;
+  if (kind === "org") { path = "ch-org: " + a.firstChild.textContent.trim(); title = path; }
+  else { const box = a.closest("[data-k]"), k = ((box && box.dataset.k) || "|").split("|"), tr = T[k[1]] || {}, o = box && box.dataset.o;
+    const fn = kind === "feat" && box && box.querySelector("h4") ? box.querySelector("h4").textContent.trim() : "";
+    path = (kind === "feat" ? "ch-featured: " + (fn ? fn + " · " : "") : "ch-book: ") + (o ? o + " · " : "") + (tr.name || k[1]); title = path + " · " + k[0]; }
+  try { window.goatcounter.count({ path, title, event: true }); } catch (_) {} });
+function renderFeatured(){
+  const f = upcoming.filter(e => e.feat), groups = [];
+  f.forEach(e => { const g = groups.find(x => x.feat === e.feat && x.t === e.t && (parse(e.d) - parse(x.end)) <= 2*86400000);
+    if (g) { if (endOf(e) > parse(g.end)) g.end = e.e || e.d; orgsOf(e).forEach(o => { if (!g.orgs.includes(o)) g.orgs.push(o); }); }
+    else groups.push({ feat: e.feat, t: e.t, d: e.d, end: e.e || e.d, orgs: [...orgsOf(e)], url: e.url, note: e.note }); });
+  if (!groups.length) { document.getElementById("feat-block").hidden = true; return; }
+  document.getElementById("feats").innerHTML = groups.map(g => { const tr = T[g.t], s = parse(g.d), en = parse(g.end), days = Math.round((s - TODAY)/86400000);
+    const n = Math.round((en - s)/86400000) + 1;
+    const dates = n > 1 ? (s.getMonth() === en.getMonth() ? `${MONTHS[s.getMonth()]} ${s.getDate()}–${en.getDate()}` : `${MONTHS[s.getMonth()]} ${s.getDate()} – ${MONTHS[en.getMonth()]} ${en.getDate()}`) : `${DOW[s.getDay()]} ${MONTHS[s.getMonth()]} ${s.getDate()}`;
+    const href = g.url || tr.site;
+    const fest = FESTIVE.includes(g.feat), toy = fest && /toy drive/i.test(g.note || "") ? (g.note.match(/[^.]*toy drive[^.]*/i) || [""])[0].trim() : "";
+    return `<div class="fcard${fest ? " fest" : ""}" data-k="${g.d}|${g.t}" tabindex="0" role="button" aria-label="Show ${esc(g.feat)} in the schedule">${fest ? `<span class="fsnow" aria-hidden="true">❅</span>` : ""}<div class="fl">${fest ? "❄ Holiday · " : ""}★ Featured${n > 1 ? ` · ${n} days` : ""}</div><h4>${esc(g.feat)}</h4>${toy ? `<div class="ftoy">🎁 ${esc(toy)}</div>` : ""}
+      <div class="fw">${esc(tr.name)}</div>${g.orgs.filter(o => o !== tr.name).length ? `<div class="forgs">${esc(andList(g.orgs.filter(o => o !== tr.name)))}</div>` : ""}<div class="fm">${esc(tr.city)} · ${fmtHr(tr.hr)}</div>
+      <div class="fd"><b>${dates}, ${s.getFullYear()}</b><span>${days <= 0 ? "On now" : days === 1 ? "Tomorrow" : "In " + days + " days"}</span></div>
+      ${href ? `<a class="book" href="${esc(tag(href))}" data-gc="feat" target="_blank" rel="noopener">Details <span aria-hidden="true">↗</span></a>` : ""}</div>`; }).join("");
+  document.querySelectorAll(".fcard").forEach(c => {
+    const go = () => jumpTo(c.dataset.k);
+    c.addEventListener("click", ev => { if (!ev.target.closest("a")) go(); });
+    c.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); go(); } });
+  });
+}
+function jumpTo(k, o){
+  const find = () => [...document.querySelectorAll(".row")].find(r => r.dataset.k === k && (!o || r.dataset.o === o));
+  let r = find();
+  if (!r) { state.type = "all"; state.drive = "all"; state.track = "all"; state.org = "all"; state.fresh = false; syncAll(); r = find(); }
+  if (!r) return;
+  r.scrollIntoView({ behavior: "smooth", block: "center" });
+  r.classList.remove("flash"); void r.offsetWidth; r.classList.add("flash");
+}
+
+/* ---------- Map ---------- */
+const HOME = { lat: 35.913, lon: -79.056 };
+const B = { w: -86.9, e: -71.6, n: 40.45, s: 31.25 }, W = 900, K = Math.cos(35.9 * Math.PI/180);
+const H = Math.round(W * (B.n - B.s) / ((B.e - B.w) * K));
+const px = (lat, lon) => [ (lon - B.w) / (B.e - B.w) * W, (B.n - lat) / (B.n - B.s) * H ];
+const pathOf = pts => pts.map((p,i) => (i ? "L" : "M") + px(p[0],p[1]).map(v => v.toFixed(1)).join(" ")).join(" ");
+// State lines and coast simplified from us-atlas (US Census Bureau, public domain)
+const BORDERS = [[[30.37,-88.4],[31.89,-88.47],[33.89,-88.23],[34.89,-88.1],[35,-88.2],[35.01,-88.2],[34.98,-85.61],[34.33,-85.47],[32.87,-85.19],[32.65,-85.1],[32.42,-84.96],[32.32,-85],[32.26,-84.89],[32.14,-85.06],[31.84,-85.14],[31.52,-85.05],[31.19,-85.11],[31,-85],[30.99,-85.89],[31,-87.6],[30.87,-87.63],[30.67,-87.4],[30.53,-87.45],[30.44,-87.37]],[[31,-85],[30.71,-84.86],[30.64,-83.44],[30.57,-82.21],[30.36,-82.17],[30.37,-82.04],[30.78,-82.02],[30.83,-81.95],[30.74,-81.72],[30.71,-81.44]],[[34.98,-85.61],[34.99,-84.32],[35,-83.11],[34.79,-83.32],[34.68,-83.34],[34.47,-83],[34.48,-82.88],[34.15,-82.72],[33.94,-82.56],[33.75,-82.25],[33.63,-82.2],[33.44,-81.91],[33.34,-81.94],[33.14,-81.74],[33.01,-81.49],[32.62,-81.41],[32.55,-81.28],[32.28,-81.12],[32.11,-81.11],[32.03,-80.89]],[[41.7,-84.81],[40.3,-84.8],[39.11,-84.82],[39.05,-84.9],[38.87,-84.78],[38.79,-84.81],[38.78,-84.98],[38.69,-85.15],[38.71,-85.45],[38.54,-85.42],[38.44,-85.61],[38.3,-85.67],[38.28,-85.83],[38.03,-85.92],[37.99,-86.03],[38.06,-86.27],[38.15,-86.32],[38.04,-86.52],[37.93,-86.51],[37.91,-86.75],[37.99,-86.79],[37.89,-87.05],[37.78,-87.13],[37.94,-87.38],[37.97,-87.6],[37.9,-87.68],[37.89,-87.94],[37.8,-88.03],[37.9,-88.1],[38.28,-87.85],[38.74,-87.49],[38.95,-87.51],[39.17,-87.64],[39.35,-87.53],[41.71,-87.52]],[[39.69,-75.51],[39.8,-75.42],[39.9,-75.13],[39.96,-75.13],[40.15,-74.72],[40.42,-75.06],[40.54,-75.06],[40.58,-75.19],[40.69,-75.2],[40.87,-75.05],[40.97,-75.14],[41.09,-74.97]],[[41.36,-74.7],[41,-73.91],[40.69,-74.05]],[[40.66,-74.07],[40.63,-74.2],[40.5,-74.26]],[[39.61,-75.56],[39.63,-75.56]],[[34.99,-84.32],[35.22,-84.29],[35.3,-84.02],[35.41,-84.02],[35.56,-83.77],[35.57,-83.49],[35.73,-83.24],[35.77,-82.99],[35.95,-82.88],[35.92,-82.82],[36.07,-82.63],[35.97,-82.61],[36.16,-82.21],[36.13,-82.03],[36.3,-81.91],[36.4,-81.74],[36.59,-81.68],[36.54,-80.29],[36.54,-76.92],[36.55,-75.87]],[[33.85,-78.54],[34.8,-79.67],[34.82,-80.8],[34.94,-80.78],[35.11,-80.93],[35.15,-81.04],[35.2,-82.29],[35.16,-82.55],[35,-83.11]],[[39.8,-75.42],[39.84,-75.58],[39.72,-75.79],[39.72,-79.48],[39.72,-80.52],[40.64,-80.52],[41.98,-80.52]],[[40.98,-73.66],[41.1,-73.73]],[[37.96,-90],[37.91,-89.85],[37.69,-89.52],[37.54,-89.52],[37.4,-89.42],[37.29,-89.52],[36.99,-89.29],[36.98,-89.13],[36.67,-89.16],[36.56,-89.26],[36.62,-89.37],[36.5,-89.42],[36.5,-89.49],[36.5,-89.54],[36.28,-89.54],[36.24,-89.71],[36.17,-89.61],[36,-89.73],[36,-90.38]],[[39.72,-79.48],[39.21,-79.49],[39.47,-79.1],[39.44,-78.96],[39.62,-78.78],[39.53,-78.65],[39.52,-78.47],[39.64,-78.35],[39.7,-78.18],[39.56,-77.89],[39.32,-77.72],[39.13,-77.83],[39.47,-78.35],[39.17,-78.4],[38.76,-78.87],[38.85,-79],[38.49,-79.21],[38.41,-79.31],[38.46,-79.48],[38.59,-79.65],[38.43,-79.69],[38.18,-79.92],[37.99,-80.01],[37.85,-80.18],[37.69,-80.29],[37.63,-80.22],[37.51,-80.3],[37.42,-80.47],[37.48,-80.51],[37.37,-80.77],[37.43,-80.86],[37.31,-80.92],[37.24,-81.22],[37.34,-81.36],[37.21,-81.55],[37.2,-81.68],[37.36,-81.93],[37.54,-81.97],[37.56,-82.12],[37.67,-82.29],[37.93,-82.5],[37.98,-82.46],[38.14,-82.64],[38.26,-82.57],[38.42,-82.6],[38.45,-82.32],[38.58,-82.29],[38.62,-82.17],[38.8,-82.22],[39.03,-82.03],[38.87,-81.89],[39.02,-81.77],[39.18,-81.76],[39.27,-81.57],[39.4,-81.47],[39.34,-81.39],[39.39,-81.21],[39.71,-80.83],[40.08,-80.74],[40.32,-80.6],[40.57,-80.67],[40.64,-80.52]],[[37.8,-88.03],[37.66,-88.16],[37.47,-88.08],[37.39,-88.48],[37.28,-88.52],[37.07,-88.46],[37.22,-88.92],[37.17,-89.08],[37.03,-89.18],[36.98,-89.13]],[[36,-89.73],[35.89,-89.66],[35.76,-89.81],[35.72,-89.96],[35.64,-89.85],[35.42,-90.17]],[[38.45,-75.05],[38.46,-75.69],[39.72,-75.79]],[[39.11,-84.82],[39.07,-84.6],[39.11,-84.44],[39.03,-84.33],[38.81,-84.21],[38.75,-83.85],[38.63,-83.66],[38.7,-83.52],[38.6,-83.31],[38.62,-83.16],[38.76,-82.89],[38.59,-82.85],[38.42,-82.6]],[[37.54,-81.97],[37.27,-82.35],[37.12,-82.72],[36.89,-82.88],[36.85,-83.07],[36.74,-83.14],[36.6,-83.68],[36.58,-83.69],[36.6,-84.54],[36.63,-85.29],[36.61,-85.49],[36.65,-86.59],[36.63,-87.85],[36.68,-88.07],[36.5,-88.05],[36.5,-89.42]],[[36.5,-89.49],[36.5,-89.54]],[[37.95,-75.99],[37.95,-76.04]],[[38.03,-75.24],[37.99,-75.62],[37.95,-75.67]],[[38.64,-77.13],[38.79,-77.04]],[[38.93,-77.12],[38.99,-77.04],[38.89,-76.91],[38.79,-77.04],[38.93,-77.12],[39.03,-77.25],[39.12,-77.52],[39.23,-77.46],[39.32,-77.72]],[[35,-90.31],[35,-88.2]],[[30.45,-89.68],[30.66,-89.85],[31,-89.75],[31,-91.64]],[[36.6,-83.68],[36.59,-81.68]]];
+const COAST = [[[41.1,-73.37],[40.98,-73.66],[40.87,-73.72],[40.95,-73.49],[40.9,-73.23],[40.97,-73.14],[40.98,-72.64],[41.14,-72.36],[40.99,-72.1],[40.87,-72.39],[40.63,-73.21],[40.54,-73.94],[40.69,-74.05],[40.66,-74.07],[40.6,-74.05],[40.5,-74.26],[40.37,-73.97],[39.76,-74.1],[39.43,-74.34],[39.22,-74.64],[38.99,-74.79],[38.94,-74.97],[39.16,-74.89],[39.24,-75.18],[39.46,-75.54],[39.61,-75.56],[39.63,-75.56],[39.69,-75.51],[39.62,-75.61],[39.46,-75.59],[39.31,-75.44],[39.07,-75.4],[38.81,-75.19],[38.8,-75.1],[38.45,-75.05],[38.03,-75.24],[37.88,-75.35],[37.74,-75.56],[37.45,-75.66],[37.17,-75.83],[37.12,-75.96],[37.26,-76.03],[37.6,-75.93],[37.95,-75.67],[37.92,-75.89],[38.21,-75.85],[38.31,-76.01],[38.24,-76.17],[38.49,-76.34],[38.63,-76.24],[38.57,-76.03],[38.77,-76.34],[38.82,-76.19],[38.94,-76.23],[38.85,-76.38],[39.03,-76.3],[39.01,-76.2],[39.15,-76.28],[39.32,-76.18],[39.39,-76.04],[39.56,-75.97],[39.54,-76.1],[39.44,-76.1],[39.2,-76.44],[39.01,-76.39],[38.86,-76.52],[38.54,-76.52],[38.36,-76.39],[38.29,-76.44],[38.04,-76.32],[38.16,-76.44],[38.24,-76.8],[38.35,-76.97],[38.45,-77.02],[38.36,-77.21],[38.48,-77.28],[38.64,-77.13],[38.49,-77.31],[38.33,-77.27],[38.37,-77.01],[38.21,-76.96],[38.15,-76.62],[38.03,-76.52],[37.89,-76.24],[37.61,-76.36],[37.39,-76.25],[37.31,-76.27],[37.4,-76.41],[37.23,-76.39],[37.08,-76.27],[36.97,-76.43],[37.19,-76.76],[36.9,-76.48],[36.89,-76.32],[36.96,-76.33],[36.92,-75.99],[36.55,-75.87],[36.15,-75.74],[35.79,-75.53],[36,-75.73],[36.42,-75.85],[36.51,-76.04],[36.37,-75.92],[36.07,-75.8],[36.24,-75.92],[36.16,-76.06],[36.02,-76.46],[36.04,-76.68],[35.94,-76.67],[35.98,-76.4],[35.94,-76.36],[35.99,-76.06],[35.67,-76.01],[35.9,-75.98],[35.96,-75.81],[35.82,-75.73],[35.58,-75.78],[35.57,-75.89],[35.33,-76.14],[35.39,-76.58],[35.52,-77.02],[35.26,-76.47],[35.1,-76.57],[34.96,-76.8],[34.92,-76.76],[35.06,-76.44],[34.94,-76.29],[34.86,-76.41],[34.68,-76.53],[34.85,-76.31],[34.59,-76.54],[34.69,-76.68],[34.66,-77.03],[34.61,-77.21],[34.42,-77.56],[34.16,-77.83],[33.85,-77.96],[33.91,-78.18],[33.85,-78.54],[33.8,-78.72],[33.48,-79.09],[33.21,-79.17],[33.01,-79.36],[33.04,-79.52],[32.91,-79.58],[32.76,-79.85],[32.61,-80],[32.48,-80.33],[32.46,-80.48],[32.33,-80.46],[32.26,-80.64],[32.03,-80.89],[31.72,-81.13],[31.4,-81.26],[31.21,-81.29],[31.13,-81.4],[30.71,-81.44],[30.3,-81.39]],[[30.41,-87.91],[30.66,-87.94],[30.68,-88.01],[30.32,-88.14]]];
+function renderMap(){
+  const [cx, cy] = px(HOME.lat, HOME.lon), pxPerMile = (H / (B.n - B.s)) / 69;
+  let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Map of tracks around Chapel Hill">`;
+  s += `<defs><clipPath id="clip"><rect width="${W}" height="${H}"/></clipPath></defs><g clip-path="url(#clip)">`;
+  s += BORDERS.map(b => `<path class="st" d="${pathOf(b)}"/>`).join("") + COAST.map(c => `<path class="coast" d="${pathOf(c)}"/>`).join("");
+  [["NC",35.35,-78.3],["VA",37.35,-80.3],["SC",33.75,-80.1],["GA",32.7,-83.6],["TN",35.85,-86.1],["KY",37.5,-85.2],["WV",38.6,-81.0],["OH",40.0,-83.0],["PA",40.15,-77.4],["ATLANTIC",33.2,-75.2]].forEach(([l,la,lo]) => { const [x,y] = px(la,lo); s += `<text class="stlbl" x="${x}" y="${y}" text-anchor="middle">${l}</text>`; });
+  [100,200,300].forEach(mi => { const r = mi * pxPerMile; s += `<circle class="ring" cx="${cx}" cy="${cy}" r="${r}"/><text class="ringlbl" x="${cx + r*0.707}" y="${cy - r*0.707}" text-anchor="middle" dominant-baseline="central">${mi} MI</text>`; });
+  const keys = Object.keys(T);
+  keys.forEach(k => { const [x,y] = px(T[k].lat, T[k].lon); s += `<line class="spoke" x1="${cx}" y1="${cy}" x2="${x}" y2="${y}"/>`; });
+  // label offsets [dx, dy, anchor]; a leader line is drawn when the label sits away from the dot
+  const LBL = { vir:[-12,-4,"end"], ncbike:[12,2,"start"], cmp:[-12,2,"end"], summit:[0,-24,"middle"], roebling:[12,2,"start"], ratl:[0,24,"middle"], amp:[-6,-26,"middle"] };
+  keys.forEach(k => {
+    const t = T[k], [x,y] = px(t.lat, t.lon), [dx, dy, anchor] = LBL[k] || [10,4,"start"];
+    const short = t.name.replace("Carolina Motorsports Park","CMP").replace("Atlanta Motorsports Park","AMP").replace(" Raceway","");
+    const lead = Math.hypot(dx, dy) > 24 ? `<line x1="${x}" y1="${y}" x2="${x+dx*0.85}" y2="${y+dy*0.85 - 4}" stroke="#f2f1ec" stroke-opacity=".45" stroke-width="1"/>` : "";
+    s += `<g class="pin" data-t="${k}" tabindex="0" role="button" aria-label="${esc(t.name)}, ${t.mi} miles, ${fmtHr(t.hr)}">${lead}
+      <circle class="dot" cx="${x}" cy="${y}" r="6"/>
+      <text x="${x+dx}" y="${y+dy}" text-anchor="${anchor}">${esc(short)}</text>
+      <text class="sub" x="${x+dx}" y="${y+dy+13}" text-anchor="${anchor}">${t.mi} mi · ${fmtHr(t.hr)}</text></g>`;
+  });
+  s += `<g class="home-pin"><circle cx="${cx}" cy="${cy}" r="9"/><text x="${cx+12}" y="${cy+20}" text-anchor="start">CHAPEL HILL</text></g>`;
+  s += `</g></svg>`;
+  document.getElementById("mapsvg").innerHTML = s;
+  const counts = {}; upcoming.forEach(e => counts[e.t] = (counts[e.t]||0) + 1);
+  const rowsArr = keys.sort((a,b) => T[a].hr - T[b].hr).map(k => `<tr data-t="${k}"><td><span class="tn">${esc(T[k].name)}</span><span class="tc">${esc(T[k].city)}</span>${T[k].facts ? `<span class="facts">${esc(T[k].facts)}${T[k].map ? `<a href="${esc(T[k].map)}" target="_blank" rel="noopener" data-stop>Map ↗</a>` : ""}</span>` : ""}</td>
+    <td class="num">${T[k].mi} mi</td><td class="num">${fmtHr(T[k].hr)}</td><td class="cnt">${counts[k] ? counts[k] + " dates" : "none posted"}</td></tr>`);
+  const half = Math.ceil(rowsArr.length / 2);
+  document.getElementById("maplist").innerHTML = `<table><tbody>${rowsArr.slice(0,half).join("")}</tbody></table><table><tbody>${rowsArr.slice(half).join("")}</tbody></table>`;
+  const pick = k => { state.track = state.track === k ? "all" : k; syncAll(); document.getElementById("schedule-block").scrollIntoView({behavior:"smooth"}); };
+  document.querySelectorAll("[data-stop]").forEach(a => a.addEventListener("click", ev => ev.stopPropagation()));
+  document.querySelectorAll("[data-t]").forEach(n => { n.addEventListener("click", () => pick(n.dataset.t)); n.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); pick(n.dataset.t); } }); });
+}
+
+/* ---------- Schedule ---------- */
+function matches(e){
+  if (state.fresh && !freshOf(e)) return false;
+  if (state.type !== "all" && e.type !== state.type) return false;
+  if (state.drive === "2" && T[e.t].hr > 2) return false;
+  if (state.drive === "3" && T[e.t].hr > 3) return false;
+  if (state.track !== "all" && e.t !== state.track) return false;
+  if (state.org !== "all" && !orgsOf(e).includes(state.org)) return false;
+  return true;
+}
+function row(e){
+  const d = parse(e.d), tr = T[e.t];
+  let dow, dt;
+  if (e.e) { const d2 = parse(e.e); dow = DOW[d.getDay()] + "–" + DOW[d2.getDay()]; dt = `<div class="d range">${d.getDate()}–${d2.getDate()}</div>`; }
+  else { dow = DOW[d.getDay()]; dt = `<div class="d">${d.getDate()}</div>`; }
+  const isToday = d <= TODAY && endOf(e) >= TODAY;
+  const limit = e.bike || RULES[e.org];
+  const href = e.url || tr.site;
+  const nd = e.e ? Math.round((parse(e.e) - d)/86400000) + 1 : 1;
+  return `<article class="row ${e.type}${isToday ? " today" : ""}${e.feat ? " feat" : ""}" data-k="${e.d}|${e.t}" data-o="${esc(e.org)}">
+    <div class="date"><div class="dow">${dow}</div>${dt}${nd > 1 ? `<div class="len">${nd} days</div>` : ""}</div>
+    <div class="body">
+      ${e.feat ? `<div class="featb${FESTIVE.includes(e.feat) ? " fest" : ""}">★ ${esc(e.feat)}</div>` : ""}
+      <div class="track">${esc(tr.name)}${e.cfg ? `<span class="cfg">${esc(e.cfg)}</span>` : ""}${freshTag(e)}<span class="drive">${esc(tr.city)} · ${fmtHr(tr.hr)}</span></div>
+      <div class="sub">
+        <span class="type ${e.type}">${TYPE[e.type]}</span>
+        <span class="org">${esc(e.feat ? andList(orgsOf(e)) : e.org)}</span>
+        ${LV[e.org] ? `<span class="lvl">${esc(LV[e.org])}</span>` : ""}
+        ${limit ? `<span class="limit">${esc(limit)}</span>` : ""}
+        ${noteShown(e) ? `<span>${esc(noteShown(e))}</span>` : ""}
+        ${isHeat(e) ? `<span class="heat">Heat and humidity: hydrate</span>` : ""}
+      </div>
+    </div>
+    <div class="right">${e.price ? `<div class="price">${esc(e.price)}</div>` : `<div class="price" style="color:var(--dim)">See site for price</div>`}
+      ${href ? `<a class="book" href="${esc(tag(href))}" data-gc="book" target="_blank" rel="noopener">Book <span aria-hidden="true">↗</span></a>` : ""}
+      <details class="cal"><summary aria-label="Add to calendar">+ Cal</summary><div class="calpop"><a href="${esc(gcal(e))}" target="_blank" rel="noopener">Google</a><a href="${esc(ocal(e))}" target="_blank" rel="noopener">Outlook</a><a href="/chapelhill/ics/${evId(e)}.ics">Apple / iCal</a></div></details></div>
+  </article>`;
+}
+function renderSchedule(){
+  const list = upcoming.filter(matches), out = document.getElementById("schedule");
+  if (!list.length) { out.innerHTML = `<div class="empty">No dates match these filters in the next 12 months.</div>`; navMonths(); return; }
+  const groups = [];
+  list.forEach(e => { const d = parse(e.d), key = d.getFullYear()+"-"+d.getMonth(); let g = groups.find(x => x.key === key); if (!g) groups.push(g = { key, m: MONTHS[d.getMonth()], y: d.getFullYear(), items: [] }); g.items.push(e); });
+  out.innerHTML = groups.map(g => `<div class="month" id="m-${g.y}-${g.key.split("-")[1]}" data-ml="${g.m} ${String(g.y).slice(2)}"><h2>${g.m} <em>${String(g.y).slice(2)}</em></h2><div class="rows">${g.items.map(row).join("")}</div></div>`).join("");
+  navMonths();
+}
+function renderPast(){
+  const pc = document.getElementById("pastcount"); if (pc) pc.textContent = `${past.length} events · tap to show`;
+  if (!past.length) { document.getElementById("past").innerHTML = `<div class="empty">Nothing logged yet.</div>`; return; }
+  let yr = null, rows = "";
+  past.forEach(e => { const d = parse(e.d), tr = T[e.t];
+    if (d.getFullYear() !== yr) { yr = d.getFullYear(); rows += `<tr class="yr"><td colspan="5">${yr}</td></tr>`; }
+    const dd = e.e ? `${fmtD(d)}–${parse(e.e).getDate()}` : fmtD(d);
+    rows += `<tr><td class="d">${dd}</td><td class="t">${esc(tr.name)}${e.cfg ? ` <span class="cfg">${esc(e.cfg)}</span>` : ""}</td>
+      <td><span class="type ${e.type}">${TYPE[e.type]}</span></td><td>${esc(e.org)}</td><td class="n">${[e.price, e.note].filter(Boolean).map(esc).join(" · ")}</td></tr>`; });
+  document.getElementById("past").innerHTML = `<table><thead><tr><th>Date</th><th>Track</th><th>Type</th><th>Organizer</th><th>Notes</th></tr></thead><tbody>${rows}</tbody></table>`;
+}
+let ofType = "all";
+function renderOrgs(){
+  const box = document.getElementById("orgs"), F = window.ORG_FACTS;
+  if (!F || !F.length) {
+    box.className = "links";
+    box.innerHTML = (window.ORGS || []).map(([n,u,w]) => `<a href="${esc(tag(u))}" data-gc="org" target="_blank" rel="noopener">${esc(n)} <span>${esc(w)}</span></a>`).join("");
+    document.getElementById("of-type").hidden = true;
+    return;
+  }
+  const v = x => x == null ? '<span class="onp">Not posted</span>' : esc(x);
+  const OT = { day: "Track days", school: "School", moto: "Supermoto" };
+  box.className = "";
+  box.innerHTML = `<table class="of"><thead><tr><th>Organizer</th><th>Format</th><th>Groups</th><th>Coaching and new riders</th><th>Price</th><th>If you cancel</th></tr></thead><tbody>` +
+    F.filter(o => ofType === "all" || o.t === ofType).map(o => `<tr>
+    <td><button class="otog" type="button" aria-expanded="false" aria-label="Show details for ${esc(o.n)}"></button><a class="onm" href="${esc(tag(o.u))}" data-gc="org" target="_blank" rel="noopener">${esc(o.n)}</a><span class="owh">${esc(o.w)}</span><span class="type ${esc(o.t)}">${OT[o.t] || ""}</span></td>
+    <td data-l="Format">${v(o.f)}${o.lim ? `<br><span class="limit">${esc(o.lim)}</span>` : ""}</td>
+    <td data-l="Groups">${v(o.g)}</td><td data-l="Coaching and new riders">${v(o.c)}</td><td data-l="Price" class="opr">${v(o.p)}</td><td data-l="If you cancel">${v(o.x)}</td></tr>`).join("") + `</tbody></table>`;
+  const ck = window.ORG_FACTS_CHECKED ? parse(window.ORG_FACTS_CHECKED) : null;
+  document.getElementById("of-foot").textContent = `${ck ? `Checked ${MONTHS[ck.getMonth()]} ${ck.getDate()}, ${ck.getFullYear()} against each organizer's own site. ` : ""}Prices and policies change, so confirm before you book.`;
+}
+document.getElementById("of-type").addEventListener("click", ev => {
+  const b = ev.target.closest("button"); if (!b) return; ofType = b.dataset.v;
+  document.querySelectorAll("#of-type .chip-btn").forEach(x => x.setAttribute("aria-pressed", x === b));
+  renderOrgs();
+});
+function syncAll(){
+  document.querySelectorAll("#f-type .chip-btn").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === state.type));
+  document.querySelectorAll("#f-drive .chip-btn").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === state.drive));
+  document.querySelector("#f-new .chip-btn").setAttribute("aria-pressed", state.fresh);
+  const sel = document.getElementById("f-track"); sel.value = state.track; sel.classList.toggle("set", state.track !== "all");
+  const os = document.getElementById("f-org"); os.value = state.org; os.classList.toggle("set", state.org !== "all");
+  document.querySelectorAll("#mapsvg .pin, #maplist tr[data-t]").forEach(n => n.classList.toggle("on", n.dataset.t === state.track));
+  document.getElementById("share").classList.toggle("on", state.track !== "all");
+  document.getElementById("copied").textContent = "";
+  try { const want = state.track !== "all" ? "#" + state.track : state.fresh ? "#new" : ""; if (location.hash !== want) history.replaceState(null, "", want || location.pathname + location.search); } catch(e) {}
+  renderSchedule(); save();
+}
+function initFilters(){
+  const sel = document.getElementById("f-track");
+  sel.innerHTML = `<option value="all">All tracks</option>` + Object.keys(T).sort((a,b) => T[a].hr - T[b].hr).map(k => `<option value="${k}">${esc(T[k].name)}</option>`).join("");
+  sel.addEventListener("change", () => { state.track = sel.value; syncAll(); });
+  const os = document.getElementById("f-org");
+  os.innerHTML = `<option value="all">All organizers</option>` + [...new Set(upcoming.flatMap(orgsOf))].sort((a,b) => a.localeCompare(b)).map(o => `<option value="${esc(o)}">${esc(o)}</option>`).join("");
+  os.addEventListener("change", () => { state.org = os.value; syncAll(); });
+  document.getElementById("share").addEventListener("click", async () => {
+    const url = SHARE_BASE + "#" + state.track, out = document.getElementById("copied");
+    try { await navigator.clipboard.writeText(url); out.textContent = "Copied"; } catch(e) { out.textContent = url; }
+  });
+  const freshN = upcoming.filter(e => freshOf(e)).length, freshUpd = upcoming.some(e => freshOf(e) === "upd");
+  const nb = document.querySelector("#f-new .chip-btn");
+  if (freshN) { document.getElementById("f-new").hidden = false; nb.textContent = `${freshUpd ? "New and updated" : "New this week"} (${freshN})`; }
+  nb.addEventListener("click", () => { state.fresh = !state.fresh; syncAll(); });
+  const fromHash = () => { const k = location.hash.slice(1); if (T[k]) { state.track = k; return true; }
+    if (k === "new" && freshN) { state.fresh = true; setTimeout(() => document.getElementById("schedule-block").scrollIntoView(), 300); return true; } return false; };
+  fromHash();
+  window.addEventListener("hashchange", () => { if (fromHash()) syncAll(); });
+  document.getElementById("f-type").addEventListener("click", ev => { const b = ev.target.closest("button"); if (!b) return; state.type = b.dataset.v; syncAll(); });
+  document.getElementById("f-drive").addEventListener("click", ev => { const b = ev.target.closest("button"); if (!b) return; state.drive = b.dataset.v; syncAll(); });
+}
+document.getElementById("range").textContent = `${fmtD(TODAY)}, ${TODAY.getFullYear()} to ${MONTHS[END.getMonth()]} ${END.getDate()}, ${END.getFullYear()}`;
+const up = parse(window.UPDATED || "2026-11-20");
+document.getElementById("updated").textContent = `Dates last checked ${MONTHS[up.getMonth()]} ${up.getDate()}, ${up.getFullYear()}.`;
+
+/* ---------- Section bar ---------- */
+function navMonths(){
+  const sel = document.getElementById("snav-month"); if (!sel) return;
+  const ms = [...document.querySelectorAll("#schedule .month")];
+  sel.innerHTML = `<option value="">Month</option>` + ms.map(m => `<option value="${m.id}">${esc(m.dataset.ml)}</option>`).join("");
+  sel.disabled = !ms.length;
+}
+function initNav(){ (() => {
+  const bar = document.getElementById("snav"), head = document.querySelector("header");
+  new IntersectionObserver(([en]) => bar.classList.toggle("on", !en.isIntersecting), { rootMargin: "0px 0px -40% 0px" }).observe(head);
+  bar.querySelectorAll("[data-top]").forEach(a => a.addEventListener("click", ev => { ev.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); }));
+  const links = [...bar.querySelectorAll("#snav-links a")];
+  links.forEach(a => a.addEventListener("click", ev => {
+    const t = document.getElementById(a.dataset.s); if (!t) return; ev.preventDefault();
+    if (t.tagName === "DETAILS") t.open = true;
+    t.scrollIntoView({ behavior: "smooth", block: "start" });
+  }));
+  const sel = document.getElementById("snav-month");
+  sel.addEventListener("change", () => { const m = document.getElementById(sel.value); if (m) m.scrollIntoView({ behavior: "smooth", block: "start" }); });
+  // highlight the section in view and keep the month picker in step
+  const secs = links.map(a => document.getElementById(a.dataset.s)).filter(Boolean);
+  let raf = 0;
+  const spy = () => { raf = 0;
+    const y = 90; let cur = null;
+    secs.forEach(s => { if (s.getBoundingClientRect().top <= y) cur = s; });
+    links.forEach(a => { const on = cur && a.dataset.s === cur.id; if (on !== a.classList.contains("cur")) { a.classList.toggle("cur", on); if (on) { const L = a.parentElement; L.scrollTo({ left: a.offsetLeft - L.offsetLeft - (L.clientWidth - a.offsetWidth) / 2, behavior: "smooth" }); } } });
+    let m = ""; document.querySelectorAll("#schedule .month").forEach(x => { if (x.getBoundingClientRect().top <= y) m = x.id; });
+    const sb = document.getElementById("schedule-block").getBoundingClientRect();
+    if (sb.bottom < y) m = "";
+    if (sel.value !== m && document.activeElement !== sel) sel.value = m;
+  };
+  addEventListener("scroll", () => { if (!raf) raf = requestAnimationFrame(spy); }, { passive: true });
+  spy();
+  // organizer cards on phones
+  document.getElementById("orgs").addEventListener("click", ev => { const b = ev.target.closest(".otog"); if (!b) return; const tr = b.closest("tr"); tr.classList.toggle("open"); b.setAttribute("aria-expanded", tr.classList.contains("open")); });
+})(); }
+renderHero(); renderFeatured(); renderMap(); initFilters(); renderPast(); renderOrgs(); syncAll(); initNav();
+// Reload once a day after the morning refresh if the page or app was left open.
+// Daily refresh publishes about 6:50 AM Arizona; reload on the next view after 7:30 AM (14:30 UTC, Arizona has no DST).
+(() => {
+  const LOADED = Date.now(), DAY = 86400000, MARK = 14.5 * 3600000;
+  const lastMark = t => Math.floor((t - MARK) / DAY) * DAY + MARK;
+  const check = () => {
+    if (document.visibilityState !== "visible") return;
+    if (lastMark(Date.now()) <= LOADED) return;
+    if (document.querySelector("dialog[open]")) return; // don't wipe a form someone is filling in
+    location.reload();
+  };
+  document.addEventListener("visibilitychange", check);
+  addEventListener("pageshow", e => { if (e.persisted) check(); });
+  addEventListener("focus", check);
+  setInterval(check, 30 * 60000);
+})();
+</script>
+<dialog class="contact" id="contact" aria-labelledby="cf-title">
+  <form class="cf" id="cf" novalidate>
+    <div class="cf-h"><h4 id="cf-title">Contact</h4><button type="button" class="cf-x" id="cf-x" aria-label="Close">×</button></div>
+    <div class="cf-topic" role="radiogroup" aria-label="What is this about?">
+      <label><input type="radio" name="topic" value="event" checked>Event update</label>
+      <label><input type="radio" name="topic" value="sponsor">Sponsorship</label>
+      <label><input type="radio" name="topic" value="other">Other</label>
+    </div>
+    <div class="cf-row">
+      <label class="f">Your name<input class="t" name="name" required autocomplete="name"></label>
+      <label class="f">Email<input class="t" type="email" name="email" required autocomplete="email"></label>
+    </div>
+    <div class="grp" data-for="event">
+      <div class="cf-row">
+        <label class="f">Organizer<input class="t" name="organizer"></label>
+        <label class="f">Track<input class="t" name="track" list="cf-tracks"></label>
+      </div>
+      <div class="cf-row" style="margin-top:10px">
+        <label class="f">Date(s)<input class="t" name="dates" placeholder="e.g. Mar 6 to 7, 2027"></label>
+        <label class="f">Event link<input class="t" type="url" name="event_link" placeholder="https://"></label>
+      </div>
+    </div>
+    <div class="grp" data-for="sponsor" hidden>
+      <div class="cf-row">
+        <label class="f">Business<input class="t" name="business" autocomplete="organization"></label>
+        <label class="f">Website<input class="t" type="url" name="website" placeholder="https://"></label>
+      </div>
+    </div>
+    <label class="f"><span id="cf-mlabel">What's missing or wrong?</span><textarea name="message" required></textarea></label>
+    <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off">
+    <button class="cf-send" id="cf-send" type="submit">Send</button>
+    <p class="cf-msg" id="cf-msg" role="status" aria-live="polite"></p>
+    <p class="cf-note">Goes straight to the site owner. Replies come from a real person, usually within a few days.</p>
+  </form>
+  <datalist id="cf-tracks"></datalist>
+</dialog>
+<script>
+(() => {
+  const KEY = "0a497f05-62f8-4d75-bf61-52a42f775663";
+  const dlg = document.getElementById("contact"), f = document.getElementById("cf"), msg = document.getElementById("cf-msg"), send = document.getElementById("cf-send");
+  if (!dlg.showModal) return;
+  const LABEL = { event: "What's missing or wrong?", sponsor: "What are you interested in?", other: "Message" };
+  const TITLE = { event: "Event update", sponsor: "Sponsorship", other: "Contact" };
+  document.getElementById("cf-tracks").innerHTML = Object.values(window.TRACKS || {}).map(t => `<option value="${t.name.replace(/"/g, "&quot;")}">`).join("");
+  const setTopic = v => { f.topic.value = v; f.querySelectorAll(".grp").forEach(g => g.hidden = g.dataset.for !== v);
+    document.getElementById("cf-mlabel").textContent = LABEL[v]; document.getElementById("cf-title").textContent = TITLE[v]; };
+  f.querySelectorAll('input[name="topic"]').forEach(r => r.addEventListener("change", () => setTopic(r.value)));
+  document.querySelectorAll("[data-contact]").forEach(a => a.addEventListener("click", ev => { ev.preventDefault(); msg.textContent = ""; msg.className = "cf-msg"; send.disabled = false; f.hidden = false; setTopic(a.dataset.contact); dlg.showModal(); }));
+  document.getElementById("cf-x").addEventListener("click", () => dlg.close());
+  dlg.addEventListener("click", ev => { if (ev.target === dlg) dlg.close(); });
+  f.addEventListener("submit", async ev => {
+    ev.preventDefault();
+    if (!f.reportValidity()) return;
+    const v = Object.fromEntries(new FormData(f)), t = v.topic;
+    const tag = { event: "Event", sponsor: "Sponsor", other: "Other" }[t];
+    const what = t === "event" ? [v.organizer, v.track, v.dates].filter(Boolean).join(", ") : t === "sponsor" ? v.business : "";
+    const body = { access_key: KEY, subject: `[${tag}] ${what || v.name} (phoenixtrackdays.com/chapelhill)`, from_name: "phoenixtrackdays.com", replyto: v.email, botcheck: v.botcheck ? true : "",
+      Topic: tag, Name: v.name, Email: v.email };
+    if (t === "event") Object.assign(body, { Organizer: v.organizer, Track: v.track, "Date(s)": v.dates, "Event link": v.event_link });
+    if (t === "sponsor") Object.assign(body, { Business: v.business, Website: v.website });
+    body.Message = v.message;
+    send.disabled = true; msg.className = "cf-msg"; msg.textContent = "Sending…";
+    try {
+      const r = await fetch("https://api.web3forms.com/submit", { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(body) });
+      const j = await r.json();
+      if (!j.success) throw new Error(j.message || "Send failed");
+      msg.className = "cf-msg ok"; msg.textContent = "Thanks, got it. We'll take a look."; f.reset(); setTopic(t);
+      setTimeout(() => { if (dlg.open) dlg.close(); }, 2500);
+    } catch (e) {
+      msg.className = "cf-msg err"; msg.textContent = `Couldn't send. Please email ${t === "sponsor" ? "sponsor" : "events"}@phoenixtrackdays.com instead.`;
+    } finally { send.disabled = false; }
+  });
+})();
+</script>
+<div class="appbar" id="appbar" role="dialog" aria-label="Get the app" hidden>
+  <img src="/chapelhill/apple-touch-icon.png?v=1" alt="">
+  <div><b>Get the app</b>Tap <svg class="sh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Share"><path d="M12 3v12"/><path d="M8 7l4-4 4 4"/><path d="M6 11H5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-1"/></svg> Share, then <strong>Add to Home Screen</strong>.</div>
+  <button class="x" id="appbar-x" type="button" aria-label="Close">×</button>
+</div>
+<dialog class="contact" id="appdlg" aria-labelledby="ai-title">
+  <div class="ai">
+    <div class="cf-h"><h4 id="ai-title">Get the app</h4><button type="button" class="cf-x" id="ai-x" aria-label="Close">×</button></div>
+    <div class="tabs"><button type="button" data-os="ios" aria-pressed="true">iPhone</button><button type="button" data-os="android" aria-pressed="false">Android</button><button type="button" data-os="mac" aria-pressed="false">Mac</button></div>
+    <ol data-os="ios"><li>Open phoenixtrackdays.com/chapelhill in Safari.</li><li>Tap <svg class="sh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Share"><path d="M12 3v12"/><path d="M8 7l4-4 4 4"/><path d="M6 11H5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-1"/></svg> <strong>Share</strong> (on newer iPhones it's in the ••• menu).</li><li>Tap <strong>Add to Home Screen</strong>, then <strong>Add</strong>.</li></ol>
+    <ol data-os="android" hidden><li>Open phoenixtrackdays.com/chapelhill in Chrome.</li><li>Tap the <strong>⋮</strong> menu.</li><li>Tap <strong>Install app</strong> (or <strong>Add to Home screen</strong>).</li></ol>
+    <ol data-os="mac" hidden><li>Open phoenixtrackdays.com/chapelhill in Safari (macOS Sonoma or later).</li><li>Choose <strong>File &gt; Add to Dock</strong> (or click <svg class="sh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="Share"><path d="M12 3v12"/><path d="M8 7l4-4 4 4"/><path d="M6 11H5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-1"/></svg> <strong>Share</strong>, then <strong>Add to Dock</strong>), then <strong>Add</strong>.</li><li>Open <strong>CH Track Days</strong> from the Dock.</li></ol>
+    <p>It opens full screen with the pine icon and still shows the last schedule you loaded when you have no signal at the track.</p>
+  </div>
+</dialog>
+<script>
+(() => {
+  const standalone = matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+  const ua = navigator.userAgent, isIOS = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1), isAndroid = /Android/.test(ua);
+  const isMacSafari = /Macintosh/.test(ua) && !isIOS && /Version\/[\d.]+.*Safari\//.test(ua) && !/Chrome|Chromium|Edg|Firefox|OPR/.test(ua);
+  const gc = p => { p = "ch-" + p; try { window.goatcounter && window.goatcounter.count && window.goatcounter.count({ path: p, title: p, event: true }); } catch (e) {} };
+  const ls = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } };
+  if ("serviceWorker" in navigator) addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(() => {}));
+  if (standalone) { try { if (!sessionStorage.getItem("chtd-open")) { sessionStorage.setItem("chtd-open", 1); setTimeout(() => gc("app: open"), 1500); } } catch (e) {} return; }
+  const btn = document.getElementById("getapp"), bar = document.getElementById("appbar"), dlg = document.getElementById("appdlg");
+  let deferred = null;
+  const showBtn = () => { btn.hidden = false; };
+  if (isIOS || isAndroid || isMacSafari) showBtn();
+  addEventListener("beforeinstallprompt", e => { e.preventDefault(); deferred = e; showBtn(); });
+  addEventListener("appinstalled", () => { btn.hidden = true; bar.hidden = true; gc("app: installed"); });
+  const setOS = os => { dlg.querySelectorAll("[data-os]").forEach(el => { if (el.tagName === "BUTTON") el.setAttribute("aria-pressed", el.dataset.os === os); else el.hidden = el.dataset.os !== os; }); };
+  dlg.querySelectorAll(".tabs button").forEach(b => b.addEventListener("click", () => setOS(b.dataset.os)));
+  document.getElementById("ai-x").addEventListener("click", () => dlg.close());
+  dlg.addEventListener("click", ev => { if (ev.target === dlg) dlg.close(); });
+  btn.addEventListener("click", async () => {
+    gc("app: get the app tap");
+    if (deferred) { deferred.prompt(); const r = await deferred.userChoice.catch(() => null); deferred = null; if (r && r.outcome === "accepted") btn.hidden = true; return; }
+    setOS(isAndroid ? "android" : isMacSafari ? "mac" : "ios"); if (dlg.showModal) dlg.showModal();
+  });
+  // iPhone: one small banner from the second visit on, until closed
+  if (isIOS) {
+    let n = 0; try { if (!sessionStorage.getItem("chtd-v")) { sessionStorage.setItem("chtd-v", 1); n = (+ls("chtd-visits") || 0) + 1; ls("chtd-visits", n); } else n = +ls("chtd-visits") || 1; } catch (e) {}
+    if (n >= 2 && !ls("chtd-appbar-x")) setTimeout(() => { bar.hidden = false; }, 3000);
+    document.getElementById("appbar-x").addEventListener("click", () => { bar.hidden = true; ls("chtd-appbar-x", "1"); });
+  }
+})();
+</script>
+<script data-goatcounter="https://phoenixtrackdays.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body></html>

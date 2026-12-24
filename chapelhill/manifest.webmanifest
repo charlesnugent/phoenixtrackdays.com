@@ -1,0 +1,43 @@
+{
+  "name": "Chapel Hill Track Days",
+  "short_name": "CH Track Days",
+  "description": "Public motorcycle track days and schools within 6 hours of Chapel Hill, NC.",
+  "id": "/chapelhill/",
+  "start_url": "/chapelhill/?app=1",
+  "scope": "/chapelhill/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0b0b0b",
+  "theme_color": "#0b0b0b",
+  "categories": [
+    "sports",
+    "travel",
+    "lifestyle"
+  ],
+  "icons": [
+    {
+      "src": "/chapelhill/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/chapelhill/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/chapelhill/icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/chapelhill/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

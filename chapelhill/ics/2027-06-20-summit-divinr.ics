@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//phoenixtrackdays.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Summit Point: Evolve GT
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:2027-06-20-summit-divinr@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Summit Point Shenandoah: Evolve GT
+LOCATION:Summit Point\, Summit Point\, WV
+DESCRIPTION:All levels · 4 groups\nFrom $200\nMotoGladiator races run the 
+ same weekend\nBook: https://evolvegt.com/event?slug=SPC-SHENANDOAH-6-20-2
+ 7\nMore dates: https://phoenixtrackdays.com/chapelhill/
+URL:https://evolvegt.com/event?slug=SPC-SHENANDOAH-6-20-27
+END:VEVENT
+END:VCALENDAR

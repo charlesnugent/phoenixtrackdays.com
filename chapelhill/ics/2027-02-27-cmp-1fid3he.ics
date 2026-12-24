@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//phoenixtrackdays.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Carolina Motorsports Park: Precision Track Days
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:2027-02-27-cmp-1fid3he@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270301
+SUMMARY:Carolina Motorsports Park: Precision Track Days
+LOCATION:Carolina Motorsports Park\, Kershaw\, SC
+DESCRIPTION:All levels · 4 groups\n$249/day\, $499 weekend\nBook: https://
+ precisiontrackday.org/upcoming-track-days/carolina-motorsports-park-track
+ -day-feb-21-22nd-2026-2/\nMore dates: https://phoenixtrackdays.com/chapel
+ hill/
+URL:https://precisiontrackday.org/upcoming-track-days/carolina-motorsports
+ -park-track-day-feb-21-22nd-2026-2/
+END:VEVENT
+END:VCALENDAR

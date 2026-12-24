@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//phoenixtrackdays.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Atlanta Motorsports Park: Precision Track Days
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:2027-04-17-amp-1hrtmm7@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270419
+SUMMARY:Atlanta Motorsports Park: Precision Track Days
+LOCATION:Atlanta Motorsports Park\, Dawsonville\, GA
+DESCRIPTION:All levels · 4 groups\n$249/day\, $499 weekend\nBook: https://
+ precisiontrackday.org/upcoming-track-days/atlanta-motorsports-park-track-
+ day-2-days-apr-17-18th-2027-2/\nMore dates: https://phoenixtrackdays.com/
+ chapelhill/
+URL:https://precisiontrackday.org/upcoming-track-days/atlanta-motorsports-
+ park-track-day-2-days-apr-17-18th-2027-2/
+END:VEVENT
+END:VCALENDAR

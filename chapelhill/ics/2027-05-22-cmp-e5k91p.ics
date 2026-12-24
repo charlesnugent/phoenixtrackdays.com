@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//phoenixtrackdays.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Carolina Motorsports Park: PRE
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:2027-05-22-cmp-e5k91p@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Carolina Motorsports Park: PRE
+LOCATION:Carolina Motorsports Park\, Kershaw\, SC
+DESCRIPTION:All levels · 3 groups\n$80 to $250\nBook: https://ridepre.com/
+ event/carolina-motorsports-park-76/\nMore dates: https://phoenixtrackdays
+ .com/chapelhill/
+URL:https://ridepre.com/event/carolina-motorsports-park-76/
+END:VEVENT
+END:VCALENDAR

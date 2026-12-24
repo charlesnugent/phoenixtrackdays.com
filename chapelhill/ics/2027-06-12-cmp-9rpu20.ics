@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//phoenixtrackdays.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Carolina Motorsports Park: N2 Track Days
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:2027-06-12-cmp-9rpu20@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270614
+SUMMARY:Carolina Motorsports Park: N2 Track Days
+LOCATION:Carolina Motorsports Park\, Kershaw\, SC
+DESCRIPTION:All levels · 3 groups\nBook: https://www.n2td.org/events/carol
+ ina-motorsports-park-8/\nMore dates: https://phoenixtrackdays.com/chapelh
+ ill/
+URL:https://www.n2td.org/events/carolina-motorsports-park-8/
+END:VEVENT
+END:VCALENDAR

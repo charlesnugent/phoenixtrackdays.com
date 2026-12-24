@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//phoenixtrackdays.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:VIR: Precision Track Days
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:2027-07-03-vir-1gt1pu9@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270705
+SUMMARY:VIR North: Precision Track Days
+LOCATION:VIR\, Alton\, VA
+DESCRIPTION:All levels · 4 groups\n$249/day\, $499 weekend\nBook: https://
+ precisiontrackday.org/upcoming-track-days/virginia-international-raceway-
+ track-days-vir-north-jul-3-4th-2026/\nMore dates: https://phoenixtrackday
+ s.com/chapelhill/
+URL:https://precisiontrackday.org/upcoming-track-days/virginia-internation
+ al-raceway-track-days-vir-north-jul-3-4th-2026/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//phoenixtrackdays.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Roebling Road Raceway: Precision Track Days
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:2027-11-13-roebling-9fdxh5@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271115
+SUMMARY:Roebling Road Raceway: Precision Track Days
+LOCATION:Roebling Road Raceway\, Bloomingdale\, GA
+DESCRIPTION:All levels · 4 groups\n$225/day\, $440 weekend\nBook: https://
+ precisiontrackday.org/upcoming-track-days/roebling-road-raceway-track-wee
+ kend-nov-13-14th-2027/\nMore dates: https://phoenixtrackdays.com/chapelhi
+ ll/
+URL:https://precisiontrackday.org/upcoming-track-days/roebling-road-racewa
+ y-track-weekend-nov-13-14th-2027/
+END:VEVENT
+END:VCALENDAR

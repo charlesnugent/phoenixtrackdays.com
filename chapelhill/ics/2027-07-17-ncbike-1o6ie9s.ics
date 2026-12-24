@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//phoenixtrackdays.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NCBike: N2 Track Days
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:2027-07-17-ncbike-1o6ie9s@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270719
+SUMMARY:NCBike: N2 Track Days
+LOCATION:NCBike\, Garysburg\, NC
+DESCRIPTION:All levels · 3 groups\nBook: https://www.n2td.org/events/ncbik
+ e-11/\nMore dates: https://phoenixtrackdays.com/chapelhill/
+URL:https://www.n2td.org/events/ncbike-11/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//phoenixtrackdays.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Summit Point: Evolve GT
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:2027-07-17-summit-yoywm2@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:Summit Point Main: Evolve GT
+LOCATION:Summit Point\, Summit Point\, WV
+DESCRIPTION:All levels · 4 groups\nFrom $250\nBook: https://evolvegt.com/e
+ vent?slug=SPC-MAIN-7-17-27\nMore dates: https://phoenixtrackdays.com/chap
+ elhill/
+URL:https://evolvegt.com/event?slug=SPC-MAIN-7-17-27
+END:VEVENT
+END:VCALENDAR

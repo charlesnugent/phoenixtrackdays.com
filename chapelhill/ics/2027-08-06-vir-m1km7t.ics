@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//phoenixtrackdays.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:VIR: N2 Track Days
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:2027-08-06-vir-m1km7t@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:VIR North: N2 Track Days
+LOCATION:VIR\, Alton\, VA
+DESCRIPTION:All levels · 3 groups\nBook: https://www.n2td.org/events/virgi
+ nia-international-raceway-north-course-copy-2/\nMore dates: https://phoen
+ ixtrackdays.com/chapelhill/
+URL:https://www.n2td.org/events/virginia-international-raceway-north-cours
+ e-copy-2/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//phoenixtrackdays.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Roebling Road Raceway: N2 Track Days
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:2027-07-09-roebling-cz5euh@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+SUMMARY:Roebling Road Raceway: N2 Track Days
+LOCATION:Roebling Road Raceway\, Bloomingdale\, GA
+DESCRIPTION:All levels · 3 groups\nBook: https://www.n2td.org/events/roebl
+ ing-road-raceway-9/\nMore dates: https://phoenixtrackdays.com/chapelhill/
+URL:https://www.n2td.org/events/roebling-road-raceway-9/
+END:VEVENT
+END:VCALENDAR

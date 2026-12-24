@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//phoenixtrackdays.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:VIR: Precision Track Days
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:2027-07-02-vir-l3ovcy@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+SUMMARY:VIR Full: Precision Track Days
+LOCATION:VIR\, Alton\, VA
+DESCRIPTION:All levels · 4 groups\n$299\nBook: https://precisiontrackday.o
+ rg/upcoming-track-days/virginia-international-raceway-track-days-vir-full
+ -jul-2nd-2027/\nMore dates: https://phoenixtrackdays.com/chapelhill/
+URL:https://precisiontrackday.org/upcoming-track-days/virginia-internation
+ al-raceway-track-days-vir-full-jul-2nd-2027/
+END:VEVENT
+END:VCALENDAR

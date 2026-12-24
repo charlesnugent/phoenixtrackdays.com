@@ -1,0 +1,1073 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//phoenixtrackdays.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chapel Hill Area Motorcycle Track Days
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:2027-02-11-roebling-17kiv3i@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Roebling Road Raceway: AHRMA
+LOCATION:Roebling Road Raceway\, Bloomingdale\, GA
+DESCRIPTION:Track day before the AHRMA race weekend\, open to members of a
+ ll organizations\nBook: https://www.ahrma.org/schedules-results/\nMore da
+ tes: https://phoenixtrackdays.com/chapelhill/
+URL:https://www.ahrma.org/schedules-results/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-27-cmp-1fid3he@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270301
+SUMMARY:Carolina Motorsports Park: Precision Track Days
+LOCATION:Carolina Motorsports Park\, Kershaw\, SC
+DESCRIPTION:All levels · 4 groups\n$249/day\, $499 weekend\nBook: https://
+ precisiontrackday.org/upcoming-track-days/carolina-motorsports-park-track
+ -day-feb-21-22nd-2026-2/\nMore dates: https://phoenixtrackdays.com/chapel
+ hill/
+URL:https://precisiontrackday.org/upcoming-track-days/carolina-motorsports
+ -park-track-day-feb-21-22nd-2026-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-06-roebling-1puubqi@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270308
+SUMMARY:Roebling Road Raceway: N2 Track Days
+LOCATION:Roebling Road Raceway\, Bloomingdale\, GA
+DESCRIPTION:All levels · 3 groups\n$205 member\nBook: https://www.n2td.org
+ /events/roebling-road-raceway-13/\nMore dates: https://phoenixtrackdays.c
+ om/chapelhill/
+URL:https://www.n2td.org/events/roebling-road-raceway-13/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-20-amp-92w660@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270322
+SUMMARY:Atlanta Motorsports Park: Precision Track Days
+LOCATION:Atlanta Motorsports Park\, Dawsonville\, GA
+DESCRIPTION:All levels · 4 groups\n$249/day\, $499 weekend\nBook: https://
+ precisiontrackday.org/upcoming-track-days/atlanta-motorsports-park-track-
+ day-2-days-mar-20-21st-2027/\nMore dates: https://phoenixtrackdays.com/ch
+ apelhill/
+URL:https://precisiontrackday.org/upcoming-track-days/atlanta-motorsports-
+ park-track-day-2-days-mar-20-21st-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-25-ratl-j57h9u@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Road Atlanta: Precision Track Days
+LOCATION:Road Atlanta\, Braselton\, GA
+DESCRIPTION:All levels · 4 groups\n$249\nBook: https://precisiontrackday.o
+ rg/upcoming-track-days/michelin-raceway-road-atlanta-mar-25-2027/\nMore d
+ ates: https://phoenixtrackdays.com/chapelhill/
+URL:https://precisiontrackday.org/upcoming-track-days/michelin-raceway-roa
+ d-atlanta-mar-25-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-26-ratl-kdjbrq@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Road Atlanta: PRE
+LOCATION:Road Atlanta\, Braselton\, GA
+DESCRIPTION:All levels · 3 groups\n$320\nBook: https://ridepre.com/event/m
+ ichelin-raceway-road-atlanta-12/\nMore dates: https://phoenixtrackdays.co
+ m/chapelhill/
+URL:https://ridepre.com/event/michelin-raceway-road-atlanta-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-27-ratl-1posh7b@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Road Atlanta: PRE
+LOCATION:Road Atlanta\, Braselton\, GA
+DESCRIPTION:All levels · 3 groups\n$320\nBook: https://ridepre.com/event/m
+ ichelin-raceway-road-atlanta-13/\nMore dates: https://phoenixtrackdays.co
+ m/chapelhill/
+URL:https://ridepre.com/event/michelin-raceway-road-atlanta-13/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-29-vir-c3sf6n@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:VIR North: N2 Track Days
+LOCATION:VIR\, Alton\, VA
+DESCRIPTION:All levels · 3 groups\nBook: https://www.n2td.org/events/virgi
+ nia-international-raceway/\nMore dates: https://phoenixtrackdays.com/chap
+ elhill/
+URL:https://www.n2td.org/events/virginia-international-raceway/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-03-ncbike-2mty7s@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:NCBike: Evolve GT
+LOCATION:NCBike\, Garysburg\, NC
+DESCRIPTION:All levels · 4 groups\nFrom $195\nBook: https://evolvegt.com/e
+ vent?slug=NCBIKE-4-3-27\nMore dates: https://phoenixtrackdays.com/chapelh
+ ill/
+URL:https://evolvegt.com/event?slug=NCBIKE-4-3-27
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-03-cmp-45uokp@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Carolina Motorsports Park: PRE
+LOCATION:Carolina Motorsports Park\, Kershaw\, SC
+DESCRIPTION:All levels · 3 groups\n$80 to $250\nBook: https://ridepre.com/
+ event/carolina-motorsports-park-74/\nMore dates: https://phoenixtrackdays
+ .com/chapelhill/
+URL:https://ridepre.com/event/carolina-motorsports-park-74/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-04-ncbike-1np61ix@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:NCBike: Evolve GT
+LOCATION:NCBike\, Garysburg\, NC
+DESCRIPTION:All levels · 4 groups\nFrom $195\nBook: https://evolvegt.com/e
+ vent?slug=NCBIKE-4-4-27\nMore dates: https://phoenixtrackdays.com/chapelh
+ ill/
+URL:https://evolvegt.com/event?slug=NCBIKE-4-4-27
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-04-cmp-wups8@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Carolina Motorsports Park: PRE
+LOCATION:Carolina Motorsports Park\, Kershaw\, SC
+DESCRIPTION:All levels · 3 groups\n$80 to $250\nBook: https://ridepre.com/
+ event/carolina-motorsports-park-75/\nMore dates: https://phoenixtrackdays
+ .com/chapelhill/
+URL:https://ridepre.com/event/carolina-motorsports-park-75/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-10-ncbike-1klmk64@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270412
+SUMMARY:NCBike: N2 Track Days
+LOCATION:NCBike\, Garysburg\, NC
+DESCRIPTION:All levels · 3 groups\n$210 member\nBook: https://www.n2td.org
+ /events/ncbike-9/\nMore dates: https://phoenixtrackdays.com/chapelhill/
+URL:https://www.n2td.org/events/ncbike-9/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-17-amp-1hrtmm7@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270419
+SUMMARY:Atlanta Motorsports Park: Precision Track Days
+LOCATION:Atlanta Motorsports Park\, Dawsonville\, GA
+DESCRIPTION:All levels · 4 groups\n$249/day\, $499 weekend\nBook: https://
+ precisiontrackday.org/upcoming-track-days/atlanta-motorsports-park-track-
+ day-2-days-apr-17-18th-2027-2/\nMore dates: https://phoenixtrackdays.com/
+ chapelhill/
+URL:https://precisiontrackday.org/upcoming-track-days/atlanta-motorsports-
+ park-track-day-2-days-apr-17-18th-2027-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-18-summit-tgogrm@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Summit Point Shenandoah: Evolve GT
+LOCATION:Summit Point\, Summit Point\, WV
+DESCRIPTION:All levels · 4 groups\nFrom $200\nBook: https://evolvegt.com/e
+ vent?slug=SPC-SHENANDOAH-4-18-27\nMore dates: https://phoenixtrackdays.co
+ m/chapelhill/
+URL:https://evolvegt.com/event?slug=SPC-SHENANDOAH-4-18-27
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-19-vir-10wkyoq@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:VIR North: PRE
+LOCATION:VIR\, Alton\, VA
+DESCRIPTION:All levels · 3 groups\n$270\nBook: https://ridepre.com/event/v
+ ir-north-63/\nMore dates: https://phoenixtrackdays.com/chapelhill/
+URL:https://ridepre.com/event/vir-north-63/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-19-summit-3anidb@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:Summit Point Main: Evolve GT
+LOCATION:Summit Point\, Summit Point\, WV
+DESCRIPTION:All levels · 4 groups\nFrom $250\nBook: https://evolvegt.com/e
+ vent?slug=SPC-MAIN-4-19-27\nMore dates: https://phoenixtrackdays.com/chap
+ elhill/
+URL:https://evolvegt.com/event?slug=SPC-MAIN-4-19-27
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-26-summit-1xg84pv@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:Summit Point Main: N2 Track Days
+LOCATION:Summit Point\, Summit Point\, WV
+DESCRIPTION:All levels · 3 groups\nBook: https://www.n2td.org/events/summi
+ t-point-motorsports-park-main-copy/\nMore dates: https://phoenixtrackdays
+ .com/chapelhill/
+URL:https://www.n2td.org/events/summit-point-motorsports-park-main-copy/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-01-roebling-1fuv2jj@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270503
+SUMMARY:Roebling Road Raceway: Precision Track Days
+LOCATION:Roebling Road Raceway\, Bloomingdale\, GA
+DESCRIPTION:All levels · 4 groups\n$225/day\, $449 weekend\nBook: https://
+ precisiontrackday.org/upcoming-track-days/roebling-road-raceway-track-wee
+ kend-may-1-2nd-2027/\nMore dates: https://phoenixtrackdays.com/chapelhill
+ /
+URL:https://precisiontrackday.org/upcoming-track-days/roebling-road-racewa
+ y-track-weekend-may-1-2nd-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-03-vir-1uscobl@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:VIR South: N2 Track Days
+LOCATION:VIR\, Alton\, VA
+DESCRIPTION:All levels · 3 groups\n$280 member\nBook: https://www.n2td.org
+ /events/virginia-international-raceway-south-course/\nMore dates: https:/
+ /phoenixtrackdays.com/chapelhill/
+URL:https://www.n2td.org/events/virginia-international-raceway-south-cours
+ e/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-03-vir-1ld1uj5@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:VIR North: California Superbike School
+LOCATION:VIR\, Alton\, VA
+DESCRIPTION:School · coaching\nSingle day\nBook: https://superbikeschool.c
+ om/schedule/\nMore dates: https://phoenixtrackdays.com/chapelhill/
+URL:https://superbikeschool.com/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-04-vir-163pjbm@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:VIR North: California Superbike School
+LOCATION:VIR\, Alton\, VA
+DESCRIPTION:School · coaching\nSingle day\nBook: https://superbikeschool.c
+ om/schedule/\nMore dates: https://phoenixtrackdays.com/chapelhill/
+URL:https://superbikeschool.com/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-05-vir-qud843@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270507
+SUMMARY:VIR North: California Superbike School
+LOCATION:VIR\, Alton\, VA
+DESCRIPTION:School · coaching\nTwo day camp\nBook: https://superbikeschool
+ .com/schedule/\nMore dates: https://phoenixtrackdays.com/chapelhill/
+URL:https://superbikeschool.com/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-07-summit-mxp4ed@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270509
+SUMMARY:Summit Point Main: N2 Track Days
+LOCATION:Summit Point\, Summit Point\, WV
+DESCRIPTION:All levels · 3 groups\n$310 member\nBook: https://www.n2td.org
+ /events/summit-point-motorsports-park-main-2/\nMore dates: https://phoeni
+ xtrackdays.com/chapelhill/
+URL:https://www.n2td.org/events/summit-point-motorsports-park-main-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-08-cmp-5db6bm@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270510
+SUMMARY:Carolina Motorsports Park: Precision Track Days
+LOCATION:Carolina Motorsports Park\, Kershaw\, SC
+DESCRIPTION:All levels · 4 groups\n$249/day\, $499 weekend\nBook: https://
+ precisiontrackday.org/upcoming-track-days/carolina-motorsports-park-track
+ -day-may-8-9th-2026/\nMore dates: https://phoenixtrackdays.com/chapelhill
+ /
+URL:https://precisiontrackday.org/upcoming-track-days/carolina-motorsports
+ -park-track-day-may-8-9th-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-15-ncbike-59kxrs@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:NCBike: Evolve GT
+LOCATION:NCBike\, Garysburg\, NC
+DESCRIPTION:All levels · 4 groups\nFrom $195\nMotoGladiator races run the 
+ same weekend\nBook: https://evolvegt.com/event?slug=NCBIKE-5-15-27\nMore 
+ dates: https://phoenixtrackdays.com/chapelhill/
+URL:https://evolvegt.com/event?slug=NCBIKE-5-15-27
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-16-ncbike-1qbx12x@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:NCBike: Evolve GT
+LOCATION:NCBike\, Garysburg\, NC
+DESCRIPTION:All levels · 4 groups\nFrom $195\nMotoGladiator races run the 
+ same weekend\nBook: https://evolvegt.com/event?slug=NCBIKE-5-16-27\nMore 
+ dates: https://phoenixtrackdays.com/chapelhill/
+URL:https://evolvegt.com/event?slug=NCBIKE-5-16-27
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-22-ncbike-q5afbw@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270524
+SUMMARY:NCBike: N2 Track Days
+LOCATION:NCBike\, Garysburg\, NC
+DESCRIPTION:All levels · 3 groups\nBook: https://www.n2td.org/events/ncbik
+ e-16/\nMore dates: https://phoenixtrackdays.com/chapelhill/
+URL:https://www.n2td.org/events/ncbike-16/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-22-cmp-e5k91p@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Carolina Motorsports Park: PRE
+LOCATION:Carolina Motorsports Park\, Kershaw\, SC
+DESCRIPTION:All levels · 3 groups\n$80 to $250\nBook: https://ridepre.com/
+ event/carolina-motorsports-park-76/\nMore dates: https://phoenixtrackdays
+ .com/chapelhill/
+URL:https://ridepre.com/event/carolina-motorsports-park-76/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-22-summit-nqxo6@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Summit Point Main: Evolve GT
+LOCATION:Summit Point\, Summit Point\, WV
+DESCRIPTION:All levels · 4 groups\nFrom $250\nBook: https://evolvegt.com/e
+ vent?slug=SPC-MAIN-5-22-27\nMore dates: https://phoenixtrackdays.com/chap
+ elhill/
+URL:https://evolvegt.com/event?slug=SPC-MAIN-5-22-27
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-23-cmp-awka98@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Carolina Motorsports Park: PRE
+LOCATION:Carolina Motorsports Park\, Kershaw\, SC
+DESCRIPTION:All levels · 3 groups\n$80 to $250\nBook: https://ridepre.com/
+ event/carolina-motorsports-park-77/\nMore dates: https://phoenixtrackdays
+ .com/chapelhill/
+URL:https://ridepre.com/event/carolina-motorsports-park-77/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-23-summit-l8uk3b@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Summit Point Main: Evolve GT
+LOCATION:Summit Point\, Summit Point\, WV
+DESCRIPTION:All levels · 4 groups\nFrom $250\nBook: https://evolvegt.com/e
+ vent?slug=SPC-MAIN-5-23-27\nMore dates: https://phoenixtrackdays.com/chap
+ elhill/
+URL:https://evolvegt.com/event?slug=SPC-MAIN-5-23-27
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-24-vir-tdfhw3@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY:VIR North: PRE
+LOCATION:VIR\, Alton\, VA
+DESCRIPTION:All levels · 3 groups\n$270\nBook: https://ridepre.com/event/v
+ ir-north-64/\nMore dates: https://phoenixtrackdays.com/chapelhill/
+URL:https://ridepre.com/event/vir-north-64/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-24-summit-11tx81s@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY:Summit Point Main: N2 Track Days
+LOCATION:Summit Point\, Summit Point\, WV
+DESCRIPTION:All levels · 3 groups\nBook: https://www.n2td.org/events/summi
+ t-point-motorsports-park-main-4/\nMore dates: https://phoenixtrackdays.co
+ m/chapelhill/
+URL:https://www.n2td.org/events/summit-point-motorsports-park-main-4/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-05-cmp-99uhoc@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Carolina Motorsports Park: Evolve GT
+LOCATION:Carolina Motorsports Park\, Kershaw\, SC
+DESCRIPTION:All levels · 4 groups\nFrom $235\nMotoGladiator races run the 
+ same weekend\nBook: https://evolvegt.com/event?slug=CMP-6-5-27\nMore date
+ s: https://phoenixtrackdays.com/chapelhill/
+URL:https://evolvegt.com/event?slug=CMP-6-5-27
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-05-amp-qjx5i4@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270607
+SUMMARY:Atlanta Motorsports Park: Precision Track Days
+LOCATION:Atlanta Motorsports Park\, Dawsonville\, GA
+DESCRIPTION:All levels · 4 groups\n$249/day\, $499 weekend\nBook: https://
+ precisiontrackday.org/upcoming-track-days/atlanta-motorsports-park-track-
+ day-2-days-june-5-6th-2027/\nMore dates: https://phoenixtrackdays.com/cha
+ pelhill/
+URL:https://precisiontrackday.org/upcoming-track-days/atlanta-motorsports-
+ park-track-day-2-days-june-5-6th-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-06-cmp-tvyzf@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Carolina Motorsports Park: Evolve GT
+LOCATION:Carolina Motorsports Park\, Kershaw\, SC
+DESCRIPTION:All levels · 4 groups\nFrom $235\nMotoGladiator races run the 
+ same weekend\nBook: https://evolvegt.com/event?slug=CMP-6-6-27\nMore date
+ s: https://phoenixtrackdays.com/chapelhill/
+URL:https://evolvegt.com/event?slug=CMP-6-6-27
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-12-cmp-9rpu20@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270614
+SUMMARY:Carolina Motorsports Park: N2 Track Days
+LOCATION:Carolina Motorsports Park\, Kershaw\, SC
+DESCRIPTION:All levels · 3 groups\nBook: https://www.n2td.org/events/carol
+ ina-motorsports-park-8/\nMore dates: https://phoenixtrackdays.com/chapelh
+ ill/
+URL:https://www.n2td.org/events/carolina-motorsports-park-8/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-14-vir-snot7c@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:VIR North: N2 Track Days
+LOCATION:VIR\, Alton\, VA
+DESCRIPTION:All levels · 3 groups\nBook: https://www.n2td.org/events/virgi
+ nia-international-raceway-north-course-copy/\nMore dates: https://phoenix
+ trackdays.com/chapelhill/
+URL:https://www.n2td.org/events/virginia-international-raceway-north-cours
+ e-copy/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-18-vir-1p6mnjx@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:VIR Full: PRE
+LOCATION:VIR\, Alton\, VA
+DESCRIPTION:All levels · 3 groups\n$335\nBook: https://ridepre.com/event/v
+ ir-full-course-7/\nMore dates: https://phoenixtrackdays.com/chapelhill/
+URL:https://ridepre.com/event/vir-full-course-7/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-19-vir-3xbis8@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:VIR North: PRE
+LOCATION:VIR\, Alton\, VA
+DESCRIPTION:All levels · 3 groups\n$310\nBook: https://ridepre.com/event/v
+ ir-north-course-24/\nMore dates: https://phoenixtrackdays.com/chapelhill/
+URL:https://ridepre.com/event/vir-north-course-24/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-19-summit-19gx3c1@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:Summit Point Shenandoah: Evolve GT
+LOCATION:Summit Point\, Summit Point\, WV
+DESCRIPTION:All levels · 4 groups\nFrom $200\nMotoGladiator races run the 
+ same weekend\nBook: https://evolvegt.com/event?slug=SPC-SHENANDOAH-6-19-2
+ 7\nMore dates: https://phoenixtrackdays.com/chapelhill/
+URL:https://evolvegt.com/event?slug=SPC-SHENANDOAH-6-19-27
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-20-summit-divinr@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Summit Point Shenandoah: Evolve GT
+LOCATION:Summit Point\, Summit Point\, WV
+DESCRIPTION:All levels · 4 groups\nFrom $200\nMotoGladiator races run the 
+ same weekend\nBook: https://evolvegt.com/event?slug=SPC-SHENANDOAH-6-20-2
+ 7\nMore dates: https://phoenixtrackdays.com/chapelhill/
+URL:https://evolvegt.com/event?slug=SPC-SHENANDOAH-6-20-27
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-21-summit-1fm889g@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:Summit Point Main: Evolve GT
+LOCATION:Summit Point\, Summit Point\, WV
+DESCRIPTION:All levels · 4 groups\nFrom $250\nBook: https://evolvegt.com/e
+ vent?slug=SPC-MAIN-6-21-27-M\nMore dates: https://phoenixtrackdays.com/ch
+ apelhill/
+URL:https://evolvegt.com/event?slug=SPC-MAIN-6-21-27-M
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-26-ncbike-11z1q2n@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270628
+SUMMARY:NCBike: N2 Track Days
+LOCATION:NCBike\, Garysburg\, NC
+DESCRIPTION:All levels · 3 groups\nBook: https://www.n2td.org/events/ncbik
+ e-10/\nMore dates: https://phoenixtrackdays.com/chapelhill/
+URL:https://www.n2td.org/events/ncbike-10/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-02-vir-l3ovcy@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+SUMMARY:VIR Full: Precision Track Days
+LOCATION:VIR\, Alton\, VA
+DESCRIPTION:All levels · 4 groups\n$299\nBook: https://precisiontrackday.o
+ rg/upcoming-track-days/virginia-international-raceway-track-days-vir-full
+ -jul-2nd-2027/\nMore dates: https://phoenixtrackdays.com/chapelhill/
+URL:https://precisiontrackday.org/upcoming-track-days/virginia-internation
+ al-raceway-track-days-vir-full-jul-2nd-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-03-vir-1gt1pu9@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270705
+SUMMARY:VIR North: Precision Track Days
+LOCATION:VIR\, Alton\, VA
+DESCRIPTION:All levels · 4 groups\n$249/day\, $499 weekend\nBook: https://
+ precisiontrackday.org/upcoming-track-days/virginia-international-raceway-
+ track-days-vir-north-jul-3-4th-2026/\nMore dates: https://phoenixtrackday
+ s.com/chapelhill/
+URL:https://precisiontrackday.org/upcoming-track-days/virginia-internation
+ al-raceway-track-days-vir-north-jul-3-4th-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-03-ratl-vwvnos@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270705
+SUMMARY:Road Atlanta: N2 Track Days
+LOCATION:Road Atlanta\, Braselton\, GA
+DESCRIPTION:All levels · 3 groups\nBook: https://www.n2td.org/events/road-
+ atlanta-8/\nMore dates: https://phoenixtrackdays.com/chapelhill/
+URL:https://www.n2td.org/events/road-atlanta-8/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-05-ratl-jfbrqs@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270707
+SUMMARY:Road Atlanta: Precision Track Days
+LOCATION:Road Atlanta\, Braselton\, GA
+DESCRIPTION:All levels · 4 groups\n$249/day\, $499 both days\nBook: https:
+ //precisiontrackday.org/upcoming-track-days/michelin-raceway-road-atlanta
+ -jul-5-6th-2027/\nMore dates: https://phoenixtrackdays.com/chapelhill/
+URL:https://precisiontrackday.org/upcoming-track-days/michelin-raceway-roa
+ d-atlanta-jul-5-6th-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-09-roebling-cz5euh@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+SUMMARY:Roebling Road Raceway: N2 Track Days
+LOCATION:Roebling Road Raceway\, Bloomingdale\, GA
+DESCRIPTION:All levels · 3 groups\nBook: https://www.n2td.org/events/roebl
+ ing-road-raceway-9/\nMore dates: https://phoenixtrackdays.com/chapelhill/
+URL:https://www.n2td.org/events/roebling-road-raceway-9/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-12-summit-am0qxp@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+SUMMARY:Summit Point Main: N2 Track Days
+LOCATION:Summit Point\, Summit Point\, WV
+DESCRIPTION:All levels · 3 groups\nBook: https://www.n2td.org/events/summi
+ t-point-motorsports-park-main-9/\nMore dates: https://phoenixtrackdays.co
+ m/chapelhill/
+URL:https://www.n2td.org/events/summit-point-motorsports-park-main-9/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-17-ncbike-1o6ie9s@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270719
+SUMMARY:NCBike: N2 Track Days
+LOCATION:NCBike\, Garysburg\, NC
+DESCRIPTION:All levels · 3 groups\nBook: https://www.n2td.org/events/ncbik
+ e-11/\nMore dates: https://phoenixtrackdays.com/chapelhill/
+URL:https://www.n2td.org/events/ncbike-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-17-summit-yoywm2@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:Summit Point Main: Evolve GT
+LOCATION:Summit Point\, Summit Point\, WV
+DESCRIPTION:All levels · 4 groups\nFrom $250\nBook: https://evolvegt.com/e
+ vent?slug=SPC-MAIN-7-17-27\nMore dates: https://phoenixtrackdays.com/chap
+ elhill/
+URL:https://evolvegt.com/event?slug=SPC-MAIN-7-17-27
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-18-summit-1ja2j17@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:Summit Point Main: Evolve GT
+LOCATION:Summit Point\, Summit Point\, WV
+DESCRIPTION:All levels · 4 groups\nFrom $250\nBook: https://evolvegt.com/e
+ vent?slug=SPC-MAIN-7-18-27\nMore dates: https://phoenixtrackdays.com/chap
+ elhill/
+URL:https://evolvegt.com/event?slug=SPC-MAIN-7-18-27
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-18-summit-ri0lb@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:Summit Point Shenandoah: Evolve GT
+LOCATION:Summit Point\, Summit Point\, WV
+DESCRIPTION:All levels · 4 groups\nFrom $200\nMotoGladiator races run the 
+ same day\nBook: https://evolvegt.com/event?slug=SPC-SHENANDOAH-7-18-27\nM
+ ore dates: https://phoenixtrackdays.com/chapelhill/
+URL:https://evolvegt.com/event?slug=SPC-SHENANDOAH-7-18-27
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-19-summit-4u23h8@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:Summit Point Main: Evolve GT
+LOCATION:Summit Point\, Summit Point\, WV
+DESCRIPTION:All levels · 4 groups\nFrom $250\nBook: https://evolvegt.com/e
+ vent?slug=SPC-MAIN-7-19-27-M\nMore dates: https://phoenixtrackdays.com/ch
+ apelhill/
+URL:https://evolvegt.com/event?slug=SPC-MAIN-7-19-27-M
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-23-cmp-1nv2yux@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270726
+SUMMARY:Carolina Motorsports Park: Precision Track Days
+LOCATION:Carolina Motorsports Park\, Kershaw\, SC
+DESCRIPTION:All levels · 4 groups\n$249/day\, $749 all 3\nBook: https://pr
+ ecisiontrackday.org/upcoming-track-days/carolina-motorsports-park-track-d
+ ay-july-23-24-25th-2027/\nMore dates: https://phoenixtrackdays.com/chapel
+ hill/
+URL:https://precisiontrackday.org/upcoming-track-days/carolina-motorsports
+ -park-track-day-july-23-24-25th-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-02-summit-f0f6hp@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:Summit Point Main: N2 Track Days
+LOCATION:Summit Point\, Summit Point\, WV
+DESCRIPTION:All levels · 3 groups\nBook: https://www.n2td.org/events/summi
+ t-point-motorsports-park-main-10/\nMore dates: https://phoenixtrackdays.c
+ om/chapelhill/
+URL:https://www.n2td.org/events/summit-point-motorsports-park-main-10/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-06-vir-m1km7t@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:VIR North: N2 Track Days
+LOCATION:VIR\, Alton\, VA
+DESCRIPTION:All levels · 3 groups\nBook: https://www.n2td.org/events/virgi
+ nia-international-raceway-north-course-copy-2/\nMore dates: https://phoen
+ ixtrackdays.com/chapelhill/
+URL:https://www.n2td.org/events/virginia-international-raceway-north-cours
+ e-copy-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-07-roebling-91b8yk@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270809
+SUMMARY:Roebling Road Raceway: Precision Track Days
+LOCATION:Roebling Road Raceway\, Bloomingdale\, GA
+DESCRIPTION:All levels · 4 groups\n$225/day\, $449 weekend\nBook: https://
+ precisiontrackday.org/upcoming-track-days/roebling-road-raceway-track-wee
+ kend-aug-7-8th-2027/\nMore dates: https://phoenixtrackdays.com/chapelhill
+ /
+URL:https://precisiontrackday.org/upcoming-track-days/roebling-road-racewa
+ y-track-weekend-aug-7-8th-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-14-vir-kb42fy@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270816
+SUMMARY:VIR South: N2 Track Days
+LOCATION:VIR\, Alton\, VA
+DESCRIPTION:All levels · 3 groups\nBook: https://www.n2td.org/events/virgi
+ nia-international-raceway-south-course-2/\nMore dates: https://phoenixtra
+ ckdays.com/chapelhill/
+URL:https://www.n2td.org/events/virginia-international-raceway-south-cours
+ e-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-14-roebling-12zbaw2@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270816
+SUMMARY:Roebling Road Raceway: N2 Track Days
+LOCATION:Roebling Road Raceway\, Bloomingdale\, GA
+DESCRIPTION:All levels · 3 groups\nBook: https://www.n2td.org/events/roebl
+ ing-road-raceway-10/\nMore dates: https://phoenixtrackdays.com/chapelhill
+ /
+URL:https://www.n2td.org/events/roebling-road-raceway-10/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-16-vir-15zkn14@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270818
+SUMMARY:VIR South: California Superbike School
+LOCATION:VIR\, Alton\, VA
+DESCRIPTION:School · coaching\nTwo day camp\nBook: https://superbikeschool
+ .com/schedule/\nMore dates: https://phoenixtrackdays.com/chapelhill/
+URL:https://superbikeschool.com/schedule/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-21-cmp-1p75l3g@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270823
+SUMMARY:Carolina Motorsports Park: N2 Track Days
+LOCATION:Carolina Motorsports Park\, Kershaw\, SC
+DESCRIPTION:All levels · 3 groups\n$210 member\nBook: https://www.n2td.org
+ /events/carolina-motorsports-park-9/\nMore dates: https://phoenixtrackday
+ s.com/chapelhill/
+URL:https://www.n2td.org/events/carolina-motorsports-park-9/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-27-summit-y3jkwo@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+SUMMARY:Summit Point Main: Evolve GT
+LOCATION:Summit Point\, Summit Point\, WV
+DESCRIPTION:All levels · 4 groups\nFrom $250\nBook: https://evolvegt.com/e
+ vent?slug=SPC-MAIN-8-27-27\nMore dates: https://phoenixtrackdays.com/chap
+ elhill/
+URL:https://evolvegt.com/event?slug=SPC-MAIN-8-27-27
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-28-summit-1ion7bt@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:Summit Point Main: Evolve GT
+LOCATION:Summit Point\, Summit Point\, WV
+DESCRIPTION:All levels · 4 groups\nFrom $250\nBook: https://evolvegt.com/e
+ vent?slug=SPC-MAIN-8-28-27\nMore dates: https://phoenixtrackdays.com/chap
+ elhill/
+URL:https://evolvegt.com/event?slug=SPC-MAIN-8-28-27
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-29-summit-48mrru@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:Summit Point Main: Evolve GT
+LOCATION:Summit Point\, Summit Point\, WV
+DESCRIPTION:All levels · 4 groups\nFrom $250\nBook: https://evolvegt.com/e
+ vent?slug=SPC-MAIN-8-29-27\nMore dates: https://phoenixtrackdays.com/chap
+ elhill/
+URL:https://evolvegt.com/event?slug=SPC-MAIN-8-29-27
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-03-ratl-tp3a7e@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+SUMMARY:Road Atlanta: N2 Track Days
+LOCATION:Road Atlanta\, Braselton\, GA
+DESCRIPTION:All levels · 3 groups\nBook: https://www.n2td.org/events/road-
+ atlanta-9/\nMore dates: https://phoenixtrackdays.com/chapelhill/
+URL:https://www.n2td.org/events/road-atlanta-9/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-04-ncbike-x8d1zo@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:NCBike: Evolve GT
+LOCATION:NCBike\, Garysburg\, NC
+DESCRIPTION:All levels · 4 groups\nFrom $195\nBook: https://evolvegt.com/e
+ vent?slug=NCBIKE-9-4-27\nMore dates: https://phoenixtrackdays.com/chapelh
+ ill/
+URL:https://evolvegt.com/event?slug=NCBIKE-9-4-27
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-04-cmp-djai4a@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270907
+SUMMARY:Carolina Motorsports Park: Precision Track Days
+LOCATION:Carolina Motorsports Park\, Kershaw\, SC
+DESCRIPTION:All levels · 4 groups\n$249/day\, $749 all 3\nLabor Day weeken
+ d\nBook: https://precisiontrackday.org/upcoming-track-days/carolina-motor
+ sports-park-track-day-sept-4-5-6th-2027/\nMore dates: https://phoenixtrac
+ kdays.com/chapelhill/
+URL:https://precisiontrackday.org/upcoming-track-days/carolina-motorsports
+ -park-track-day-sept-4-5-6th-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-05-ncbike-j9l3bp@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:NCBike: Evolve GT
+LOCATION:NCBike\, Garysburg\, NC
+DESCRIPTION:All levels · 4 groups\nFrom $195\nBook: https://evolvegt.com/e
+ vent?slug=NCBIKE-9-5-27\nMore dates: https://phoenixtrackdays.com/chapelh
+ ill/
+URL:https://evolvegt.com/event?slug=NCBIKE-9-5-27
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-13-summit-qw0k7w@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270914
+SUMMARY:Summit Point Main: N2 Track Days
+LOCATION:Summit Point\, Summit Point\, WV
+DESCRIPTION:All levels · 3 groups\nBook: https://www.n2td.org/events/summi
+ t-point-motorsports-park-main-11/\nMore dates: https://phoenixtrackdays.c
+ om/chapelhill/
+URL:https://www.n2td.org/events/summit-point-motorsports-park-main-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-18-ncbike-arfosf@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270920
+SUMMARY:NCBike: N2 Track Days
+LOCATION:NCBike\, Garysburg\, NC
+DESCRIPTION:All levels · 3 groups\nBook: https://www.n2td.org/events/ncbik
+ e-12/\nMore dates: https://phoenixtrackdays.com/chapelhill/
+URL:https://www.n2td.org/events/ncbike-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-02-ncbike-ty3wjg@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:NCBike: Evolve GT
+LOCATION:NCBike\, Garysburg\, NC
+DESCRIPTION:All levels · 4 groups\nFrom $195\nMotoGladiator races run the 
+ same weekend\nBook: https://evolvegt.com/event?slug=NCBIKE-10-2-27\nMore 
+ dates: https://phoenixtrackdays.com/chapelhill/
+URL:https://evolvegt.com/event?slug=NCBIKE-10-2-27
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-03-ncbike-fzbxvh@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:NCBike: Evolve GT
+LOCATION:NCBike\, Garysburg\, NC
+DESCRIPTION:All levels · 4 groups\nFrom $195\nMotoGladiator races run the 
+ same weekend\nBook: https://evolvegt.com/event?slug=NCBIKE-10-3-27\nMore 
+ dates: https://phoenixtrackdays.com/chapelhill/
+URL:https://evolvegt.com/event?slug=NCBIKE-10-3-27
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-04-summit-1f4f52g@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271005
+SUMMARY:Summit Point Main: N2 Track Days
+LOCATION:Summit Point\, Summit Point\, WV
+DESCRIPTION:All levels · 3 groups\nBook: https://www.n2td.org/events/summi
+ t-point-motorsports-park-main-12/\nMore dates: https://phoenixtrackdays.c
+ om/chapelhill/
+URL:https://www.n2td.org/events/summit-point-motorsports-park-main-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-10-summit-yme3j3@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:Summit Point Shenandoah: Evolve GT
+LOCATION:Summit Point\, Summit Point\, WV
+DESCRIPTION:All levels · 4 groups\nFrom $200\nBook: https://evolvegt.com/e
+ vent?slug=SPC-SHENANDOAH-10-10-27\nMore dates: https://phoenixtrackdays.c
+ om/chapelhill/
+URL:https://evolvegt.com/event?slug=SPC-SHENANDOAH-10-10-27
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-11-summit-1tjtyws@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:Summit Point Main: Evolve GT
+LOCATION:Summit Point\, Summit Point\, WV
+DESCRIPTION:All levels · 4 groups\nFrom $250\nBook: https://evolvegt.com/e
+ vent?slug=SPC-MAIN-10-11-27-M\nMore dates: https://phoenixtrackdays.com/c
+ hapelhill/
+URL:https://evolvegt.com/event?slug=SPC-MAIN-10-11-27-M
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-16-cmp-5txkt@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271018
+SUMMARY:Carolina Motorsports Park: N2 Track Days
+LOCATION:Carolina Motorsports Park\, Kershaw\, SC
+DESCRIPTION:All levels · 3 groups\nBook: https://www.n2td.org/events/carol
+ ina-motorsports-park-10/\nMore dates: https://phoenixtrackdays.com/chapel
+ hill/
+URL:https://www.n2td.org/events/carolina-motorsports-park-10/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-16-roebling-n80hp1@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271018
+SUMMARY:Roebling Road Raceway: Precision Track Days
+LOCATION:Roebling Road Raceway\, Bloomingdale\, GA
+DESCRIPTION:All levels · 4 groups\n$225/day\, $449 weekend\nBook: https://
+ precisiontrackday.org/upcoming-track-days/roebling-road-raceway-track-wee
+ kend-oct-16-17th-2027/\nMore dates: https://phoenixtrackdays.com/chapelhi
+ ll/
+URL:https://precisiontrackday.org/upcoming-track-days/roebling-road-racewa
+ y-track-weekend-oct-16-17th-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-23-ncbike-1o2kgoz@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271025
+SUMMARY:NCBike: N2 Track Days
+LOCATION:NCBike\, Garysburg\, NC
+DESCRIPTION:All levels · 3 groups\nBook: https://www.n2td.org/events/ncbik
+ e-13/\nMore dates: https://phoenixtrackdays.com/chapelhill/
+URL:https://www.n2td.org/events/ncbike-13/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-30-amp-a3viez@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271101
+SUMMARY:Atlanta Motorsports Park: Precision Track Days
+LOCATION:Atlanta Motorsports Park\, Dawsonville\, GA
+DESCRIPTION:All levels · 4 groups\n$249/day\, $499 weekend\nBook: https://
+ precisiontrackday.org/upcoming-track-days/atlanta-motorsports-park-track-
+ day-2-days-oct-23-24th-2027/\nMore dates: https://phoenixtrackdays.com/ch
+ apelhill/
+URL:https://precisiontrackday.org/upcoming-track-days/atlanta-motorsports-
+ park-track-day-2-days-oct-23-24th-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-01-vir-lo49r0@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:VIR North: N2 Track Days
+LOCATION:VIR\, Alton\, VA
+DESCRIPTION:All levels · 3 groups\nBook: https://www.n2td.org/events/virgi
+ nia-international-raceway-north-course/\nMore dates: https://phoenixtrack
+ days.com/chapelhill/
+URL:https://www.n2td.org/events/virginia-international-raceway-north-cours
+ e/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-06-ncbike-bephjz@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:NCBike: Evolve GT
+LOCATION:NCBike\, Garysburg\, NC
+DESCRIPTION:All levels · 4 groups\nFrom $195\nBook: https://evolvegt.com/e
+ vent?slug=NCBIKE-11-6-27\nMore dates: https://phoenixtrackdays.com/chapel
+ hill/
+URL:https://evolvegt.com/event?slug=NCBIKE-11-6-27
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-07-ncbike-1wh1kv4@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:NCBike: Evolve GT
+LOCATION:NCBike\, Garysburg\, NC
+DESCRIPTION:All levels · 4 groups\nFrom $195\nBook: https://evolvegt.com/e
+ vent?slug=NCBIKE-11-7-27\nMore dates: https://phoenixtrackdays.com/chapel
+ hill/
+URL:https://evolvegt.com/event?slug=NCBIKE-11-7-27
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-13-roebling-9fdxh5@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271115
+SUMMARY:Roebling Road Raceway: Precision Track Days
+LOCATION:Roebling Road Raceway\, Bloomingdale\, GA
+DESCRIPTION:All levels · 4 groups\n$225/day\, $440 weekend\nBook: https://
+ precisiontrackday.org/upcoming-track-days/roebling-road-raceway-track-wee
+ kend-nov-13-14th-2027/\nMore dates: https://phoenixtrackdays.com/chapelhi
+ ll/
+URL:https://precisiontrackday.org/upcoming-track-days/roebling-road-racewa
+ y-track-weekend-nov-13-14th-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-20-cmp-gtydz1@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271122
+SUMMARY:Carolina Motorsports Park: Precision Track Days
+LOCATION:Carolina Motorsports Park\, Kershaw\, SC
+DESCRIPTION:All levels · 4 groups\n$249/day\, $499 weekend\nBook: https://
+ precisiontrackday.org/upcoming-track-days/carolina-motorsports-park-track
+ -day-nov-20-21st-2027/\nMore dates: https://phoenixtrackdays.com/chapelhi
+ ll/
+URL:https://precisiontrackday.org/upcoming-track-days/carolina-motorsports
+ -park-track-day-nov-20-21st-2027/
+END:VEVENT
+END:VCALENDAR

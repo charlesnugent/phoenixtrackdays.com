@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//phoenixtrackdays.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:VIR: PRE
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:2027-04-19-vir-10wkyoq@chapelhill.phoenixtrackdays.com
+DTSTAMP:20261224T184640Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:VIR North: PRE
+LOCATION:VIR\, Alton\, VA
+DESCRIPTION:All levels · 3 groups\n$270\nBook: https://ridepre.com/event/v
+ ir-north-63/\nMore dates: https://phoenixtrackdays.com/chapelhill/
+URL:https://ridepre.com/event/vir-north-63/
+END:VEVENT
+END:VCALENDAR
