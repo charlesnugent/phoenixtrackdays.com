@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-25T07:42:10.476Z",
+ "updated": "2026-12-25T13:54:28.174Z",
  "today": "2026-12-25",
  "since": "2026-11-20",
  "since30": "2026-11-26",
  "visits": {
-  "all": 353,
-  "last7": 12,
+  "all": 355,
+  "last7": 14,
   "prev7": 37,
-  "last30": 183
+  "last30": 185
  },
  "daily": [
   {
@@ -128,15 +128,15 @@
   },
   {
    "d": "2026-12-25",
-   "n": 0
+   "n": 2
   }
  ],
  "clicks": {
-  "booking": 14,
-  "book": 12,
+  "booking": 15,
+  "book": 13,
   "featured": 2,
   "org": 4,
-  "sent": 18,
+  "sent": 19,
   "byOrg": [
    [
     "Brake Free",
@@ -145,6 +145,10 @@
    [
     "TrackXperience",
     2
+   ],
+   [
+    "SoCal Supermoto",
+    1
    ],
    [
     "Apex Assassins",
@@ -191,6 +195,12 @@
     "n": 2
    },
    {
+    "org": "SoCal Supermoto",
+    "track": "Apex Motorsports Park",
+    "d": "2026-12-27",
+    "n": 1
+   },
+   {
     "org": "Apex Assassins",
     "track": "Chuckwalla",
     "d": "2027-02-12",
@@ -223,7 +233,7 @@
   ],
   [
    "Google",
-   28
+   30
   ],
   [
    "phoenixtrackdays.com",
@@ -235,14 +245,14 @@
   ]
  ],
  "devices": {
-  "phone": 109,
+  "phone": 111,
   "tablet": 16,
   "desktop": 83
  },
  "locations": [
   [
    "United States",
-   204
+   206
   ],
   [
    "Canada",
