@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-25T19:41:46.252Z",
+ "updated": "2026-12-26T01:42:00.842Z",
  "today": "2026-12-25",
  "since": "2026-11-20",
  "since30": "2026-11-26",
  "visits": {
-  "all": 355,
-  "last7": 14,
+  "all": 356,
+  "last7": 15,
   "prev7": 37,
-  "last30": 185
+  "last30": 186
  },
  "daily": [
   {
@@ -128,7 +128,7 @@
   },
   {
    "d": "2026-12-25",
-   "n": 2
+   "n": 3
   }
  ],
  "clicks": {
@@ -242,17 +242,21 @@
   [
    "facebook.com",
    3
+  ],
+  [
+   "gemini.google.com",
+   1
   ]
  ],
  "devices": {
   "phone": 111,
   "tablet": 16,
-  "desktop": 83
+  "desktop": 84
  },
  "locations": [
   [
    "United States",
-   206
+   207
   ],
   [
    "Canada",
