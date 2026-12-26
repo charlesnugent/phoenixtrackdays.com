@@ -1,19 +1,15 @@
 {
- "updated": "2026-12-26T01:42:00.842Z",
- "today": "2026-12-25",
+ "updated": "2026-12-26T07:42:06.812Z",
+ "today": "2026-12-26",
  "since": "2026-11-20",
- "since30": "2026-11-26",
+ "since30": "2026-11-27",
  "visits": {
-  "all": 356,
-  "last7": 15,
-  "prev7": 37,
-  "last30": 186
+  "all": 357,
+  "last7": 16,
+  "prev7": 32,
+  "last30": 137
  },
  "daily": [
-  {
-   "d": "2026-11-26",
-   "n": 12
-  },
   {
    "d": "2026-11-27",
    "n": 4
@@ -128,15 +124,19 @@
   },
   {
    "d": "2026-12-25",
-   "n": 3
+   "n": 4
+  },
+  {
+   "d": "2026-12-26",
+   "n": 0
   }
  ],
  "clicks": {
-  "booking": 15,
-  "book": 13,
+  "booking": 13,
+  "book": 11,
   "featured": 2,
-  "org": 4,
-  "sent": 19,
+  "org": 3,
+  "sent": 16,
   "byOrg": [
    [
     "Brake Free",
@@ -157,27 +157,19 @@
    [
     "Musselman Honda Circuit",
     1
-   ],
-   [
-    "2 Wheels Track Days",
-    1
-   ],
-   [
-    "Racers Edge",
-    1
    ]
   ],
   "site": [
-   [
-    "Southwest Supermoto",
-    2
-   ],
    [
     "ASMA",
     1
    ],
    [
     "IMR Riders Club",
+    1
+   ],
+   [
+    "Southwest Supermoto",
     1
    ]
   ],
@@ -211,25 +203,13 @@
     "track": "Musselman Honda Circuit",
     "d": "2026-12-20",
     "n": 1
-   },
-   {
-    "org": "2 Wheels Track Days",
-    "track": "Chuckwalla",
-    "d": "2026-12-14",
-    "n": 1
-   },
-   {
-    "org": "Racers Edge",
-    "track": "Chuckwalla",
-    "d": "2026-12-09",
-    "n": 1
    }
   ]
  },
  "refs": [
   [
    "Direct or unknown",
-   144
+   96
   ],
   [
    "Google",
@@ -241,7 +221,7 @@
   ],
   [
    "facebook.com",
-   3
+   2
   ],
   [
    "gemini.google.com",
@@ -249,14 +229,14 @@
   ]
  ],
  "devices": {
-  "phone": 111,
-  "tablet": 16,
-  "desktop": 84
+  "phone": 91,
+  "tablet": 13,
+  "desktop": 83
  },
  "locations": [
   [
    "United States",
-   207
+   183
   ],
   [
    "Canada",
