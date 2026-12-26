@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-26T13:52:34.428Z",
+ "updated": "2026-12-26T19:41:55.668Z",
  "today": "2026-12-26",
  "since": "2026-11-20",
  "since30": "2026-11-27",
  "visits": {
-  "all": 357,
-  "last7": 16,
+  "all": 361,
+  "last7": 20,
   "prev7": 32,
-  "last30": 137
+  "last30": 141
  },
  "daily": [
   {
@@ -128,15 +128,15 @@
   },
   {
    "d": "2026-12-26",
-   "n": 0
+   "n": 4
   }
  ],
  "clicks": {
-  "booking": 13,
-  "book": 11,
+  "booking": 14,
+  "book": 12,
   "featured": 2,
   "org": 3,
-  "sent": 16,
+  "sent": 17,
   "byOrg": [
    [
     "Brake Free",
@@ -145,6 +145,10 @@
    [
     "TrackXperience",
     2
+   ],
+   [
+    "Yamaha ChampSchool",
+    1
    ],
    [
     "SoCal Supermoto",
@@ -187,6 +191,12 @@
     "n": 2
    },
    {
+    "org": "Yamaha ChampSchool",
+    "track": "Las Vegas Motor Speedway",
+    "d": "2027-03-26",
+    "n": 1
+   },
+   {
     "org": "SoCal Supermoto",
     "track": "Apex Motorsports Park",
     "d": "2026-12-27",
@@ -209,11 +219,11 @@
  "refs": [
   [
    "Direct or unknown",
-   96
+   98
   ],
   [
    "Google",
-   30
+   32
   ],
   [
    "phoenixtrackdays.com",
@@ -229,14 +239,14 @@
   ]
  ],
  "devices": {
-  "phone": 91,
+  "phone": 92,
   "tablet": 13,
-  "desktop": 83
+  "desktop": 86
  },
  "locations": [
   [
    "United States",
-   183
+   187
   ],
   [
    "Canada",
