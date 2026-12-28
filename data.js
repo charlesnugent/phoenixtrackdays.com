@@ -2,7 +2,7 @@
 // Refreshed daily. Window: past 6 months + next 12 months.
 // Fields: d start (YYYY-MM-DD), e end (optional), t track key, cfg, org, type (day|school|moto), price, url, note
 // added: date first listed on the site (omitted for launch, Nov 20, 2026). changed: date the event last moved or changed config or end date. Both drive the NEW / UPDATED tags (7 days).
-window.UPDATED = "2026-12-27";
+window.UPDATED = "2026-12-28";
 
 // Featured events: named special events (not regular track days or schools). An event is featured when its note starts with one of these names.
 window.FEATURED = ["Trackday Massacre", "MOTOFest", "End of Year Track Day"];
@@ -99,7 +99,6 @@ window.EVENTS = [
   { d: "2026-12-19", t: "perris", org: "SoCal Supermoto", type: "school", note: "Supermoto school", url: "https://www.socalsupermoto.com/calendar", added: "2026-11-23" },
   { d: "2026-12-27", t: "pkra", org: "Southwest Supermoto", type: "moto", price: "$50", note: pkNote, url: PK },
   { d: "2026-12-27", t: "perris", org: "SoCal Supermoto", type: "school", price: "$359", note: "Supermoto school. Bike, gear loan and lunch included", url: "https://www.socalsupermoto.com/calendar", added: "2026-11-23" },
-  { d: "2027-01-03", t: "pkra", org: "Southwest Supermoto", type: "moto", price: "$50", note: pkNote, url: PK },
   { d: "2027-01-06", e: "2027-01-07", t: "chuckwalla", org: "Racers Edge", type: "day", price: "$500 Wed / $350 Thu", note: "Ride only", url: "https://racersedgeperformance.com/products/dec-4-ride-only-private-track-day-at-chuckwalla-valley-raceway" },
   { d: "2027-01-09", t: "whp", cfg: "West CCW", org: "Brake Free", type: "day", price: "$179", url: BF, added: "2026-11-22" },
   { d: "2027-01-10", t: "whp", cfg: "West CCW", org: "Brake Free", type: "day", price: "$179", url: BF, added: "2026-11-22" },

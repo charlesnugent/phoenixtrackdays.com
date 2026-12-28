@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-28T07:42:00.561Z",
+ "updated": "2026-12-28T13:52:07.660Z",
  "today": "2026-12-28",
  "since": "2026-11-20",
  "since30": "2026-11-29",
  "visits": {
-  "all": 364,
-  "last7": 20,
+  "all": 366,
+  "last7": 22,
   "prev7": 20,
-  "last30": 127
+  "last30": 129
  },
  "daily": [
   {
@@ -128,15 +128,15 @@
   },
   {
    "d": "2026-12-28",
-   "n": 0
+   "n": 2
   }
  ],
  "clicks": {
-  "booking": 14,
-  "book": 12,
+  "booking": 15,
+  "book": 13,
   "featured": 2,
   "org": 3,
-  "sent": 17,
+  "sent": 18,
   "byOrg": [
    [
     "Brake Free",
@@ -145,6 +145,10 @@
    [
     "TrackXperience",
     2
+   ],
+   [
+    "Southwest Supermoto",
+    1
    ],
    [
     "Yamaha ChampSchool",
@@ -191,6 +195,12 @@
     "n": 2
    },
    {
+    "org": "Southwest Supermoto",
+    "track": "PKRA",
+    "d": "2027-01-03",
+    "n": 1
+   },
+   {
     "org": "Yamaha ChampSchool",
     "track": "Las Vegas Motor Speedway",
     "d": "2027-03-26",
@@ -223,7 +233,7 @@
   ],
   [
    "Google",
-   31
+   33
   ],
   [
    "phoenixtrackdays.com",
@@ -239,14 +249,14 @@
   ]
  ],
  "devices": {
-  "phone": 74,
+  "phone": 76,
   "tablet": 11,
   "desktop": 57
  },
  "locations": [
   [
    "United States",
-   138
+   140
   ],
   [
    "Canada",
