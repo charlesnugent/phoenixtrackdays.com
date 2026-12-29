@@ -2,7 +2,7 @@
 // Refreshed daily. Window: past 6 months + next 12 months.
 // Fields: d start (YYYY-MM-DD), e end (optional), t track key, cfg, org, type (day|school|moto), price, url, note
 // added: date first listed on the site (omitted for launch, Nov 20, 2026). changed: date the event last moved or changed config or end date. Both drive the NEW / UPDATED tags (7 days).
-window.UPDATED = "2026-12-28";
+window.UPDATED = "2026-12-29";
 
 // Featured events: named special events (not regular track days or schools). An event is featured when its note starts with one of these names.
 window.FEATURED = ["Trackday Massacre", "MOTOFest", "End of Year Track Day"];
@@ -99,22 +99,32 @@ window.EVENTS = [
   { d: "2026-12-19", t: "perris", org: "SoCal Supermoto", type: "school", note: "Supermoto school", url: "https://www.socalsupermoto.com/calendar", added: "2026-11-23" },
   { d: "2026-12-27", t: "pkra", org: "Southwest Supermoto", type: "moto", price: "$50", note: pkNote, url: PK },
   { d: "2026-12-27", t: "perris", org: "SoCal Supermoto", type: "school", price: "$359", note: "Supermoto school. Bike, gear loan and lunch included", url: "https://www.socalsupermoto.com/calendar", added: "2026-11-23" },
+  { d: "2027-01-03", t: "perris", org: "SoCal Supermoto", type: "school", note: "Supermoto school", url: "https://www.socalsupermoto.com/calendar", added: "2026-12-29" },
   { d: "2027-01-06", e: "2027-01-07", t: "chuckwalla", org: "Racers Edge", type: "day", price: "$500 Wed / $350 Thu", note: "Ride only", url: "https://racersedgeperformance.com/products/dec-4-ride-only-private-track-day-at-chuckwalla-valley-raceway" },
   { d: "2027-01-09", t: "whp", cfg: "West CCW", org: "Brake Free", type: "day", price: "$179", url: BF, added: "2026-11-22" },
   { d: "2027-01-10", t: "whp", cfg: "West CCW", org: "Brake Free", type: "day", price: "$179", url: BF, added: "2026-11-22" },
+  { d: "2027-01-11", t: "perris", org: "SoCal Supermoto", type: "school", note: "Semi private supermoto school", url: "https://www.socalsupermoto.com/calendar", added: "2026-12-29" },
   { d: "2027-01-16", e: "2027-01-17", t: "chuckwalla", cfg: "CW", org: "Race Pace", type: "day", price: "~$295/day", url: "https://racepace.motorsportreg.com/events/january-saturday-chuckwalla-cw-valley-raceway-race-pace-track-days-089119" },
+  { d: "2027-01-18", t: "perris", org: "SoCal Supermoto", type: "school", note: "Supermoto school", url: "https://www.socalsupermoto.com/calendar", added: "2026-12-29" },
   { d: "2027-01-22", t: "chuckwalla", cfg: "CCW", org: "2 Wheels Track Days", type: "day", price: "$265", note: "9 AM to 5 PM", url: "https://www.2wheelstrackdays.com/calendar", added: "2026-12-18" },
+  { d: "2027-01-23", t: "perris", org: "SoCal Supermoto", type: "school", note: "Supermoto school", url: "https://www.socalsupermoto.com/calendar", added: "2026-12-29" },
   { d: "2027-01-24", t: "whp", cfg: "West", org: "XCEL", type: "day", price: "$179", note: "9 AM to 5 PM", url: "https://xceltrackdays.trackrabbit.com/event/details/10023379-XCEL-Motorcycle-Track-Day---Jan-24th-West-2027-01-24" },
   { d: "2027-01-24", t: "pkra", org: "Southwest Supermoto", type: "moto", price: "$50", note: pkNote, url: PK },
+  { d: "2027-01-25", t: "perris", org: "SoCal Supermoto", type: "school", note: "Semi private supermoto school", url: "https://www.socalsupermoto.com/calendar", added: "2026-12-29" },
   { d: "2027-01-31", t: "pkra", org: "Southwest Supermoto", type: "moto", price: "$50", note: pkNote, url: PK },
+  { d: "2027-02-04", t: "perris", org: "SoCal Supermoto", type: "school", note: "Semi private supermoto school", url: "https://www.socalsupermoto.com/calendar", added: "2026-12-29" },
   { d: "2027-02-06", e: "2027-02-07", t: "chuckwalla", cfg: "Sat CW, Sun CCW", org: "TrackXperience", type: "day", note: "Registration opens Jan 1, 2027", url: "https://www.txptrackdays.com/event-pages", added: "2026-12-01" },
   { d: "2027-02-07", t: "podium", org: "Brake Free", type: "day", note: "8 AM to 5 PM. Listed on Podium Club's calendar", url: "https://www.podiumclub.com/event-details/brake-free-track-time-feb-7", changed: "2026-11-21" },
+  { d: "2027-02-07", t: "perris", org: "SoCal Supermoto", type: "school", note: "Supermoto school", url: "https://www.socalsupermoto.com/calendar", added: "2026-12-29" },
   { d: "2027-02-09", e: "2027-02-10", t: "chuckwalla", org: "Yamaha ChampSchool", type: "school", note: "Two day school", url: "https://ridelikeachampion.com/chuckwalla-2027/" },
   { d: "2027-02-12", t: "chuckwalla", cfg: "CCW", org: "Apex Assassins", type: "day", price: "$280", url: "https://apexassassins.com/?view=registration-2027#event-16431137128529", changed: "2026-11-29" },
   { d: "2027-02-13", e: "2027-02-14", t: "chuckwalla", cfg: "CCW", org: "Race Pace", type: "day", price: "~$295/day", url: "https://racepace.motorsportreg.com/events/february-saturday-chuckwalla-ccw-valley-raceway-race-pace-track-days-388813" },
+  { d: "2027-02-13", t: "perris", org: "SoCal Supermoto", type: "school", note: "Supermoto school", url: "https://www.socalsupermoto.com/calendar", added: "2026-12-29" },
   { d: "2027-02-14", t: "pkra", org: "Southwest Supermoto", type: "moto", price: "$50", note: pkNote, url: PK },
+  { d: "2027-02-15", t: "perris", org: "SoCal Supermoto", type: "school", note: "Supermoto school", url: "https://www.socalsupermoto.com/calendar", added: "2026-12-29" },
   { d: "2027-02-17", e: "2027-02-18", t: "chuckwalla", org: "Racers Edge", type: "day", price: "$500 Wed / $350 Thu", note: "Thu with training $800", url: "https://racersedgeperformance.com/products/january-14th-ride-only-private-track-day-at-chuckwalla-valley-raceway-copy" },
   { d: "2027-02-21", t: "whp", cfg: "West", org: "XCEL", type: "day", note: "9 AM to 5 PM", url: "https://xceltrackdays.trackrabbit.com/event/details/10023380-XCEL-Motorcycle-Track-Day---Feb-21st-West-2027-02-21" },
+  { d: "2027-02-21", t: "perris", org: "SoCal Supermoto", type: "school", note: "Supermoto school", url: "https://www.socalsupermoto.com/calendar", added: "2026-12-29" },
   { d: "2027-02-23", e: "2027-02-24", t: "inde", org: "Yamaha ChampSchool", type: "school", note: "Two day school", url: "https://ridelikeachampion.com/inde-feb-2027/" },
   { d: "2027-02-27", e: "2027-02-28", t: "inde", org: "IMR Riders Club", type: "day", price: "$300/day, $500 weekend", note: "9 AM to 5 PM. Lunch included, Sat dinner with weekend", url: "https://www.trackrabbit.com/event/details/10026586-IMR-Riders-Club-2027-02-27", added: "2026-12-09" },
   { d: "2027-02-28", t: "pkra", org: "Southwest Supermoto", type: "moto", price: "$50", note: pkNote, url: PK },
