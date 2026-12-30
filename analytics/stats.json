@@ -1,19 +1,15 @@
 {
- "updated": "2026-12-30T01:41:55.455Z",
- "today": "2026-12-29",
+ "updated": "2026-12-30T07:41:56.885Z",
+ "today": "2026-12-30",
  "since": "2026-11-20",
- "since30": "2026-11-30",
+ "since30": "2026-12-01",
  "visits": {
   "all": 367,
-  "last7": 19,
-  "prev7": 16,
-  "last30": 127
+  "last7": 16,
+  "prev7": 15,
+  "last30": 113
  },
  "daily": [
-  {
-   "d": "2026-11-30",
-   "n": 18
-  },
   {
    "d": "2026-12-01",
    "n": 11
@@ -129,18 +125,22 @@
   {
    "d": "2026-12-29",
    "n": 0
+  },
+  {
+   "d": "2026-12-30",
+   "n": 0
   }
  ],
  "clicks": {
-  "booking": 15,
-  "book": 13,
+  "booking": 14,
+  "book": 12,
   "featured": 2,
   "org": 3,
-  "sent": 18,
+  "sent": 17,
   "byOrg": [
    [
     "Brake Free",
-    8
+    7
    ],
    [
     "TrackXperience",
@@ -186,7 +186,7 @@
     "org": "Brake Free",
     "track": "End of Year Track Day at Podium Club",
     "d": "2026-12-12",
-    "n": 8
+    "n": 7
    },
    {
     "org": "TrackXperience",
@@ -229,7 +229,7 @@
  "refs": [
   [
    "Direct or unknown",
-   85
+   71
   ],
   [
    "Google",
@@ -249,14 +249,14 @@
   ]
  ],
  "devices": {
-  "phone": 69,
+  "phone": 66,
   "tablet": 9,
   "desktop": 52
  },
  "locations": [
   [
    "United States",
-   127
+   124
   ],
   [
    "Canada",
