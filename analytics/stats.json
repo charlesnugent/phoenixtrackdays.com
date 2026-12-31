@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-30T19:42:01.647Z",
+ "updated": "2026-12-31T01:41:51.512Z",
  "today": "2026-12-30",
  "since": "2026-11-20",
  "since30": "2026-12-01",
  "visits": {
-  "all": 370,
-  "last7": 19,
+  "all": 375,
+  "last7": 24,
   "prev7": 15,
-  "last30": 116
+  "last30": 121
  },
  "daily": [
   {
@@ -128,15 +128,15 @@
   },
   {
    "d": "2026-12-30",
-   "n": 3
+   "n": 8
   }
  ],
  "clicks": {
-  "booking": 15,
-  "book": 13,
+  "booking": 17,
+  "book": 15,
   "featured": 2,
   "org": 3,
-  "sent": 18,
+  "sent": 20,
   "byOrg": [
    [
     "Brake Free",
@@ -239,7 +239,7 @@
  "refs": [
   [
    "Direct or unknown",
-   74
+   79
   ],
   [
    "Google",
@@ -259,14 +259,14 @@
   ]
  ],
  "devices": {
-  "phone": 69,
+  "phone": 74,
   "tablet": 9,
   "desktop": 52
  },
  "locations": [
   [
    "United States",
-   127
+   132
   ],
   [
    "Canada",
