@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//phoenixtrackdays.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Musselman Honda Circuit: Musselman Honda Circuit
+X-WR-TIMEZONE:America/Phoenix
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:2027-01-17-musselman-1f3bw95@phoenixtrackdays.com
+DTSTAMP:20270101T135341Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Musselman Honda Circuit: Musselman Honda Circuit
+LOCATION:Musselman Honda Circuit\, Tucson\, AZ
+DESCRIPTION:$100\nMotorcycle Day\, 10 AM to 4 PM. Shared with open karting
+ \nBook: https://mhcircuit.com/event/motorcycle-open-karting/\nMore dates:
+  https://phoenixtrackdays.com/
+URL:https://mhcircuit.com/event/motorcycle-open-karting/
+END:VEVENT
+END:VCALENDAR

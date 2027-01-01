@@ -9,13 +9,14 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:2027-09-25-spring-1mx49df@phoenixtrackdays.com
-DTSTAMP:20261231T134727Z
+DTSTAMP:20270101T135341Z
 DTSTART;VALUE=DATE:20270925
 DTEND;VALUE=DATE:20270927
 SUMMARY:Spring Mountain North/South 2.4: TrackXperience
 LOCATION:Spring Mountain\, Pahrump\, NV
-DESCRIPTION:All levels\nRegistration opens Jan 1\, 2027\nBook: https://www
- .txptrackdays.com/event-pages\nMore dates: https://phoenixtrackdays.com/
-URL:https://www.txptrackdays.com/event-pages
+DESCRIPTION:All levels\n$295/day\n8 AM to 4 PM. On sale for $250.75\nBook:
+  https://www.txptrackdays.com/spring-mountain-sept-25-26\nMore dates: htt
+ ps://phoenixtrackdays.com/
+URL:https://www.txptrackdays.com/spring-mountain-sept-25-26
 END:VEVENT
 END:VCALENDAR
