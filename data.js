@@ -2,7 +2,7 @@
 // Refreshed daily. Window: past 6 months + next 12 months.
 // Fields: d start (YYYY-MM-DD), e end (optional), t track key, cfg, org, type (day|school|moto), price, url, note
 // added: date first listed on the site (omitted for launch, Nov 20, 2026). changed: date the event last moved or changed config or end date. Both drive the NEW / UPDATED tags (7 days).
-window.UPDATED = "2027-01-01";
+window.UPDATED = "2027-01-02";
 
 // Featured events: named special events (not regular track days or schools). An event is featured when its note starts with one of these names.
 window.FEATURED = ["Trackday Massacre", "MOTOFest", "End of Year Track Day"];
@@ -230,7 +230,8 @@ window.EVENTS = [
   { d: "2027-12-13", t: "chuckwalla", cfg: "CW", org: "2 Wheels Track Days", type: "day", price: "$265", note: "9 AM to 5 PM", url: "https://www.2wheelstrackdays.com/calendar", added: "2026-12-22" },
   { d: "2027-12-18", e: "2027-12-19", t: "podium", org: "Apex Assassins", type: "day", price: "$260/day", url: "https://apexassassins.com/?view=registration-2027#event-16431139455057", added: "2026-11-22" },
   { d: "2027-12-19", t: "pkra", org: "Southwest Supermoto", type: "moto", price: "$50", note: pkNote, url: PK, added: "2026-11-22" },
-  { d: "2027-12-26", t: "pkra", org: "Southwest Supermoto", type: "moto", price: "$50", note: pkNote, url: PK, added: "2026-11-22" }
+  { d: "2027-12-26", t: "pkra", org: "Southwest Supermoto", type: "moto", price: "$50", note: pkNote, url: PK, added: "2026-11-22" },
+  { d: "2028-01-02", t: "pkra", org: "Southwest Supermoto", type: "moto", price: "$50", note: pkNote, url: PK, added: "2027-01-02" }
 ];
 
 // Bike limits shown on each event, by organizer (keep brief, general audience)
